@@ -1,9 +1,9 @@
 /* MColoTV : effets propres au projet. Le socle gère l'ouverture, le voile (forme « essuie-glace », voile.js),
    l'en-tête, les mesures et la bibliothèque d'effets posés par attributs dans les pages.
    Effets du plan (data-effet) : essuie-glace, pluie, dashcam, convoi, phares, ligne-blanche, portrait, neon,
-   tableau-de-bord, viseur, ruban-miniatures, vapeur, ticket, gps, cb. */
-import { demarrer, boucle, quand, suivre, lacher, bloquerDefilement, debloquerDefilement } from './socle/index.js?v=1';
-import { secteur } from './socle/voile.js?v=1';
+   tableau-de-bord, verdict, viseur, ruban-miniatures, vapeur, ticket, gps, cb. */
+import { demarrer, boucle, quand, suivre, lacher, bloquerDefilement, debloquerDefilement } from './socle/index.js?v=2';
+import { secteur } from './socle/voile.js?v=2';
 
 const gsap = window.gsap;
 const ST = window.ScrollTrigger;
@@ -82,9 +82,13 @@ function pluieAccueil() {
   if (!d) return;
   boucle(c, (dt) => d(Math.min(dt, 0.05)));
   quand('pret', () => d.planifier(0.4));
-  /* Un clic ou un toucher sur le pare-brise (hors liens et boutons) déclenche un coup d'essuie-glace. */
+  /* Un clic ou un toucher sur le pare-brise (hors liens et boutons) déclenche un coup d'essuie-glace ;
+     le bouton « Touchez le pare-brise » le dit et le fait aussi au clavier. */
   const hero = c.closest('section');
-  hero.addEventListener('click', (e) => { if (!e.target.closest('a, button')) d.balayer(); });
+  const indice = $('[data-essuie-glace]', hero);
+  const coup = () => { d.balayer(); if (indice) indice.classList.add('utilise'); };
+  hero.addEventListener('click', (e) => { if (!e.target.closest('a, button')) coup(); });
+  if (indice) indice.addEventListener('click', coup);
 }
 
 /* ---------- Ligne blanche dans la marge : les tirets défilent, le camion avance avec la lecture ---------- */
@@ -110,41 +114,51 @@ function dashcam() {
   if (!el || !t || !ST) return;
   const total = 20 * 60 + 3;
   const f = (s) => { const v = Math.round(s * total); return `${String(Math.floor(v / 60)).padStart(2, '0')}:${String(v % 60).padStart(2, '0')}`; };
-  ST.create({ trigger: el, start: 'top 85%', end: 'bottom 30%', onUpdate: (s) => { t.textContent = f(s.progress); }, onLeave: () => { t.textContent = f(1); } });
+  const barre = $('[data-dashcam-progres]', el);
+  const poser = (p) => { t.textContent = f(p); if (barre) barre.style.setProperty('--lu', p.toFixed(3)); };
+  ST.create({ trigger: el, start: 'top 85%', end: 'bottom 30%', onUpdate: (s) => poser(s.progress), onLeave: () => poser(1) });
   gsap.fromTo(el, { y: 40 }, { y: -20, ease: 'none', scrollTrigger: { trigger: el, start: 'top bottom', end: 'bottom top', scrub: true } });
 }
 
-/* ---------- Épisodes : le convoi glisse à l'horizontale pendant que la section passe, les phares le balaient ---------- */
+/* ---------- Épisodes : la rangée se fait défiler au doigt, à la molette ou avec les flèches ; une barre montre
+   où l'on en est. Le convoi glisse un peu avec la page et les phares le balaient. ---------- */
 function convoi() {
-  const sec = $('[data-effet="convoi"]');
+  const sec = $('#episodes');
   const piste = sec && $('.convoi-piste', sec);
+  const liste = sec && $('[data-effet="convoi"]', sec);
   const phares = sec && $('.phares', sec);
   if (!sec || !piste || !ST) return;
-  const mm = gsap.matchMedia();
-  mm.add('(min-width: 761px)', () => {
-    const t = gsap.fromTo(piste, { x: () => window.innerWidth * 0.04 }, {
-      x: () => -Math.max(0, piste.scrollWidth - document.documentElement.clientWidth) - window.innerWidth * 0.02,
-      ease: 'none', scrollTrigger: { trigger: sec, start: 'top 85%', end: 'bottom 15%', scrub: 0.4, invalidateOnRefresh: true },
-    });
-    return () => t.scrollTrigger && t.scrollTrigger.kill();
-  });
-  /* Téléphone : la rangée défile au doigt ; le convoi glisse un peu avec la page. */
-  mm.add('(max-width: 760px)', () => {
-    const liste = $('.convoi-liste', sec);
-    const t = gsap.fromTo(liste, { x: 16 }, { x: -16, ease: 'none', scrollTrigger: { trigger: sec, start: 'top bottom', end: 'bottom top', scrub: true } });
-    return () => t.scrollTrigger && t.scrollTrigger.kill();
-  });
+  const progres = $('[data-convoi-progres]', sec);
+  const fleches = $$('[data-convoi]', sec);
+  let max = 1, pas = 300;
+  const mesurer = () => {
+    max = Math.max(1, piste.scrollWidth - piste.clientWidth);
+    const carte = $('.carte-video', piste);
+    pas = carte ? carte.getBoundingClientRect().width + 20 : 300;
+  };
+  const maj = () => {
+    const x = piste.scrollLeft, p = Math.min(1, x / max);
+    if (progres) progres.style.setProperty('--p', (0.12 + 0.88 * p).toFixed(3));
+    fleches.forEach((b) => { b.disabled = b.dataset.convoi === '-1' ? x <= 2 : x >= max - 2; });
+  };
+  mesurer(); maj();
+  piste.addEventListener('scroll', maj, { passive: true });
+  window.addEventListener('resize', () => { mesurer(); maj(); });
+  fleches.forEach((b) => b.addEventListener('click', () => {
+    const n = Math.max(1, Math.floor(piste.clientWidth / pas) - 1);
+    piste.scrollBy({ left: Number(b.dataset.convoi) * pas * n, behavior: window.matchMedia('(prefers-reduced-motion: reduce)').matches ? 'auto' : 'smooth' });
+  }));
+  if (liste) gsap.fromTo(liste, { x: 28 }, { x: -28, ease: 'none', scrollTrigger: { trigger: sec, start: 'top bottom', end: 'bottom top', scrub: true } });
   if (phares) gsap.fromTo(phares, { '--phares': '-40vw' }, { '--phares': '110vw', ease: 'none', scrollTrigger: { trigger: sec, start: 'top bottom', end: 'bottom top', scrub: true } });
 }
 
-/* ---------- Qui conduit : trois plans qui glissent à des vitesses différentes ---------- */
+/* ---------- Qui conduit : le portrait monte dans sa fenêtre, la signature glisse ---------- */
 function portrait() {
   const el = $('[data-effet="portrait"]');
   if (!el || !ST) return;
   const st = { trigger: el, start: 'top bottom', end: 'bottom top', scrub: true };
-  gsap.fromTo($('.qui-avatar', el), { y: 50, rotate: -7 }, { y: -40, rotate: -2, ease: 'none', scrollTrigger: st });
-  gsap.fromTo($('.qui-nicolas', el), { y: 30 }, { y: -10, ease: 'none', scrollTrigger: { ...st } });
-  gsap.fromTo($('.qui-signature', el), { x: -30 }, { x: 20, ease: 'none', scrollTrigger: { ...st } });
+  gsap.fromTo($('.qui-nicolas', el), { y: 36, scale: 0.96 }, { y: 0, scale: 1, ease: 'none', scrollTrigger: st });
+  gsap.fromTo($('.qui-signature', el), { x: -30, rotate: -6 }, { x: 16, rotate: 0, ease: 'none', scrollTrigger: { ...st } });
 }
 
 /* ---------- Enseigne néon : elle s'allume en grésillant à son arrivée (deux éclats en plus d'une seconde) ---------- */
@@ -200,7 +214,38 @@ function gps() {
   gsap.fromTo(el, { '--gps': 0.15 }, { '--gps': 1, ease: 'none', scrollTrigger: { trigger: el.parentElement, start: 'top top', end: 'bottom top', scrub: true } });
 }
 
-/* ---------- Visionneuse vidéo : ouverte depuis chaque miniature, lien propre (?v=ID), lecteur chargé au clic ---------- */
+/* ---------- Le verdict du bitume : les véhicules avancent au défilement, le visiteur répond, l'avis (simulé)
+   de la communauté s'affiche avec l'explication et le lien vers l'épisode ---------- */
+function verdict() {
+  const sec = $('[data-verdict]');
+  if (!sec) return;
+  const svg = $('[data-effet="verdict"]', sec);
+  const camion = svg && $('[data-camion]', svg), voiture = svg && $('[data-voiture]', svg), alertes = svg ? $$('[data-alerte]', svg) : [];
+  if (camion && voiture && ST) {
+    const tl = gsap.timeline({ scrollTrigger: { trigger: svg, start: 'top 90%', end: 'bottom 45%', scrub: 0.5 } });
+    tl.fromTo(camion, { x: 70, y: 205 }, { x: 220, y: 205, ease: 'none', duration: 1 }, 0)
+      .fromTo(voiture, { x: 60, y: 275 }, { x: 300, y: 275, ease: 'none', duration: 0.55 }, 0)
+      .to(voiture, { x: 424, y: 205, ease: 'power1.inOut', duration: 0.4 }, 0.55)
+      .fromTo(voiture, { rotation: 0 }, { rotation: -14, transformOrigin: '50% 50%', duration: 0.2, ease: 'power1.out', immediateRender: false }, 0.57)
+      .to(voiture, { rotation: 0, duration: 0.2, ease: 'power1.in' }, 0.77)
+      .fromTo(alertes, { opacity: 0 }, { opacity: 1, duration: 0.08 }, 0.9);
+  }
+  const boutons = $$('.reponse', sec);
+  const titre = $('[data-verdict-titre]', sec), annonce = $('[data-verdict-annonce]', sec), res = $('.verdict-resultat', sec);
+  boutons.forEach((b) => b.addEventListener('click', () => {
+    if (sec.classList.contains('repondu')) return;
+    const ok = b.hasAttribute('data-juste');
+    titre.textContent = ok ? titre.dataset.juste : titre.dataset.faux;
+    boutons.forEach((x) => { x.setAttribute('aria-disabled', 'true'); if (x.hasAttribute('data-juste')) x.classList.add('juste'); });
+    b.classList.add('choisie'); b.setAttribute('aria-pressed', 'true');
+    sec.classList.add('repondu');
+    annonce.textContent = `${titre.textContent} ${$('[data-verdict-explication]', sec).textContent}`;
+    gsap.fromTo(res, { opacity: 0, y: 12 }, { opacity: 1, y: 0, duration: 0.45, ease: 'power2.out' });
+    if (ST) requestAnimationFrame(() => ST.refresh());
+  }));
+}
+
+/* ---------- Visionneuse vidéo : ouverte depuis chaque miniature (lecture lancée tout de suite), lien propre (?v=ID) ---------- */
 function lecteur() {
   const f = $('[data-lecteur-fenetre]');
   if (!f) return;
@@ -218,7 +263,14 @@ function lecteur() {
     const u = new URL(location.href); if (u.searchParams.has('v')) { u.searchParams.delete('v'); history.replaceState(history.state, '', u.pathname + u.search + u.hash); }
     if (retour && retour.focus) retour.focus();
   };
-  const ouvrir = (id, depuis) => {
+  const lire = () => {
+    if (!courant || $('iframe', ecran)) return;
+    const ifr = document.createElement('iframe');
+    ifr.src = `https://www.youtube-nocookie.com/embed/${courant.id}?autoplay=1&rel=0`;
+    ifr.title = courant.titre; ifr.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; ifr.allowFullscreen = true;
+    ecran.appendChild(ifr); img.hidden = true; lancer.hidden = true;
+  };
+  const ouvrir = (id, depuis, lecture = false) => {
     const d = parId[id]; if (!d) return false;
     courant = d; retour = depuis || document.activeElement;
     $('[data-lecteur-num]', f).textContent = d.numero + (d.duree ? ` · ${d.duree}` : '');
@@ -230,24 +282,19 @@ function lecteur() {
     gsap.fromTo($('.lecteur-boite', f), { y: 30, opacity: 0, scale: 0.97 }, { y: 0, opacity: 1, scale: 1, duration: 0.45, ease: 'power3.out' });
     gsap.fromTo($('.lecteur-fond', f), { opacity: 0 }, { opacity: 1, duration: 0.3 });
     $('.lecteur-x', f).focus();
+    if (lecture) lire();
     return true;
   };
   document.addEventListener('click', (e) => {
     const a = e.target.closest('[data-lecteur]');
     if (!a || e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return;
-    if (ouvrir(a.dataset.lecteur, a)) {
+    if (ouvrir(a.dataset.lecteur, a, true)) {
       e.preventDefault(); e.stopPropagation();
       const u = new URL(location.href);
       if (u.pathname.replace(/\.html$/, '') === '/videos') { u.searchParams.set('v', a.dataset.lecteur); history.replaceState(history.state, '', u.pathname + u.search); }
     }
   }, true);
-  lancer.addEventListener('click', () => {
-    if (!courant) return;
-    const ifr = document.createElement('iframe');
-    ifr.src = `https://www.youtube-nocookie.com/embed/${courant.id}?autoplay=1&rel=0`;
-    ifr.title = courant.titre; ifr.allow = 'autoplay; encrypted-media; picture-in-picture; fullscreen'; ifr.allowFullscreen = true;
-    ecran.appendChild(ifr); img.hidden = true; lancer.hidden = true;
-  });
+  lancer.addEventListener('click', lire);
   $$('[data-lecteur-fermer]', f).forEach((b) => b.addEventListener('click', fermer));
   f.addEventListener('keydown', (e) => {
     if (e.key === 'Escape') { e.preventDefault(); fermer(); return; }
@@ -264,7 +311,7 @@ function lecteur() {
 }
 const html = () => document.documentElement;
 
-/* ---------- Fil des vidéos : filtres (gardés dans l'adresse) et recherche sans accents ni majuscules ---------- */
+/* ---------- Fil des vidéos : filtres par thème (gardés dans l'adresse) et recherche sans accents ni majuscules ---------- */
 function fil() {
   const grille = $('[data-fil-grille]');
   if (!grille) return;
@@ -272,29 +319,29 @@ function fil() {
   const champ = $('[data-fil-recherche]'), statut = $('[data-fil-statut]'), vide = $('[data-fil-vide]');
   const norm = (s) => s.normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase().replace(/s\b/g, '');
   const params = new URLSearchParams(location.search);
-  let serie = params.get('serie') || 'tout';
+  let theme = params.get('theme') || 'tout';
   if (params.get('q')) champ.value = params.get('q');
   const appliquer = (anime) => {
     const q = norm(champ.value.trim());
     let n = 0;
     cartes.forEach((c) => {
-      const ok = (serie === 'tout' || c.dataset.serie === serie) && (!q || norm(c.dataset.texte).includes(q));
+      const ok = (theme === 'tout' || c.dataset.themes.split(' ').includes(theme)) && (!q || norm(c.dataset.texte).includes(q));
       c.hidden = !ok; if (ok) n++;
     });
-    $$('[data-fil-filtre]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.filFiltre === serie)));
+    $$('[data-fil-filtre]').forEach((b) => b.setAttribute('aria-pressed', String(b.dataset.filFiltre === theme)));
     statut.textContent = statut.dataset.modele.replace('{n}', n);
     vide.hidden = n > 0;
     if (anime) gsap.fromTo(cartes.filter((c) => !c.hidden), { opacity: 0, y: 14 }, { opacity: 1, y: 0, duration: 0.4, stagger: 0.03, ease: 'power2.out', clearProps: 'transform,opacity' });
     const u = new URL(location.href);
-    serie === 'tout' ? u.searchParams.delete('serie') : u.searchParams.set('serie', serie);
+    theme === 'tout' ? u.searchParams.delete('theme') : u.searchParams.set('theme', theme);
     champ.value.trim() ? u.searchParams.set('q', champ.value.trim()) : u.searchParams.delete('q');
     history.replaceState(history.state, '', u.pathname + u.search + u.hash);
     if (ST) requestAnimationFrame(() => ST.refresh());
   };
-  $$('[data-fil-filtre]').forEach((b) => b.addEventListener('click', () => { serie = b.dataset.filFiltre; appliquer(true); }));
+  $$('[data-fil-filtre]').forEach((b) => b.addEventListener('click', () => { theme = b.dataset.filFiltre; appliquer(true); }));
   let t = 0;
   champ.addEventListener('input', () => { clearTimeout(t); t = setTimeout(() => appliquer(true), 160); });
-  if (serie !== 'tout' || champ.value) appliquer(false);
+  if (theme !== 'tout' || champ.value) appliquer(false);
 }
 
 /* ---------- Café Bitume : formulaire en quatre étapes et ticket de comptoir rempli en direct ---------- */
@@ -390,7 +437,7 @@ function entree(tl, t0) {
 demarrer({
   preparer() {
     if (!gsap) return;
-    pluieAccueil(); ligneBlanche(); dashcam(); convoi(); portrait(); neon(); tableauDeBord();
+    pluieAccueil(); ligneBlanche(); dashcam(); convoi(); portrait(); neon(); tableauDeBord(); verdict();
     viseur(); vapeur(); cb(); gps(); lecteur(); fil(); histoire(); copier();
     $$('.vapeur, .ondes').forEach((x) => x.setAttribute('data-boucle-css', ''));
   },

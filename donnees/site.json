@@ -2,7 +2,7 @@
   "nom": "MColoTV",
   "adresse": "https://mcolotv-maquette.vercel.app",
   "siteActuel": "www.mcolotv.fr",
-  "version": 1,
+  "version": 2,
   "langues": ["fr"],
   "navigation": ["accueil", "videos", "cafe-bitume", "euro-truck-simulator-2", "contact"],
   "couleurs": { "fond": "#111316", "texte": "#F2F0EB", "voile": "#16181C", "ouverture": "#0C0E10", "menu": "#16181C", "theme": "#111316" },
@@ -18,5 +18,6 @@
   },
   "polices": ["/assets/fonts/big-shoulders-800.woff2", "/assets/fonts/barlow-400.woff2"],
   "imagePartage": "grok/accueil-ouverture-1280.webp",
-  "curseur": false
+  "curseur": false,
+  "giveaway": { "ouvert": false }
 }

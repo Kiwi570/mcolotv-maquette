@@ -1,17 +1,35 @@
-/* Parcours propres à MColoTV : filtres et recherche du fil, visionneuse (ouverture, lien propre, Échap),
-   formulaire en étapes du Café Bitume (erreur, étapes, ticket, double envoi), rôle prérempli. */
+/* Parcours propres à MColoTV : filtres par thème et recherche du fil, visionneuse (lecture en un clic, lien propre, Échap),
+   verdict du bitume (réponse, résultats), flèches des épisodes, formulaire en étapes du Café Bitume
+   (erreur, étapes, ticket, double envoi), rôle prérempli. */
 export default async function ({ contexte, attendrePret, attendre, BASE, R, T }) {
   for (const taille of ['390×844', '1366×768']) {
     const { ctx, page } = await contexte({ taille: T(taille) });
     try {
-      /* Fil des vidéos : filtre Dashcam, recherche sans accents. */
+      /* Accueil : verdict du bitume (une réponse affiche les votes et l'explication), flèches des épisodes. */
+      await page.goto(BASE + '/', { waitUntil: 'load' });
+      await attendrePret(page);
+      await page.locator('#verdict').scrollIntoViewIfNeeded();
+      await page.click('[data-reponse="voiture"]');
+      await attendre(700);
+      if (!(await page.locator('.verdict-resultat').isVisible())) R.echec('verdict du bitume', 'aucun résultat après une réponse', { page: '/', taille });
+      if (!/Bonne/.test((await page.locator('[data-verdict-titre]').textContent()) || '')) R.echec('verdict du bitume', 'la bonne réponse n’est pas reconnue', { page: '/', taille });
+      if (taille === '1366×768') {
+        await page.locator('#episodes').scrollIntoViewIfNeeded();
+        const x0 = await page.locator('.convoi-piste').evaluate((e) => e.scrollLeft);
+        await page.click('[data-convoi="1"]');
+        await attendre(900);
+        const x1 = await page.locator('.convoi-piste').evaluate((e) => e.scrollLeft);
+        if (!(x1 > x0)) R.echec('épisodes', 'la flèche ne fait pas avancer la rangée', { page: '/', taille });
+      }
+
+      /* Fil des vidéos : filtre par thème, recherche sans accents. */
       await page.goto(BASE + '/videos', { waitUntil: 'load' });
       await attendrePret(page);
-      await page.click('[data-fil-filtre="materiel"]');
+      await page.click('[data-fil-filtre="solidarite"]');
       await attendre(500);
       let n = await page.locator('.carte-video--fil:not([hidden])').count();
-      if (n !== 1) R.echec('fil des vidéos', `filtre Matériel : ${n} vidéo(s) au lieu de 1`, { page: '/videos', taille });
-      if (!/serie=materiel/.test(page.url())) R.echec('fil des vidéos', 'le filtre n’est pas gardé dans l’adresse', { page: '/videos', taille });
+      if (n !== 4) R.echec('fil des vidéos', `thème Partage de la route : ${n} vidéo(s) au lieu de 4`, { page: '/videos', taille });
+      if (!/theme=solidarite/.test(page.url())) R.echec('fil des vidéos', 'le filtre n’est pas gardé dans l’adresse', { page: '/videos', taille });
       await page.click('[data-fil-filtre="tout"]');
       await page.fill('[data-fil-recherche]', 'NEIGE');
       await attendre(600);
@@ -20,10 +38,11 @@ export default async function ({ contexte, attendrePret, attendre, BASE, R, T })
       await page.fill('[data-fil-recherche]', '');
       await attendre(400);
 
-      /* Visionneuse : ouverte depuis une carte, fermée par Échap, focus rendu. */
+      /* Visionneuse : ouverte depuis une carte avec la lecture lancée (1 clic), fermée par Échap, focus rendu. */
       await page.locator('.carte-video--fil a').first().click();
       await attendre(600);
       if (await page.locator('[data-lecteur-fenetre]').isHidden()) R.echec('visionneuse', 'ne s’ouvre pas depuis la carte', { page: '/videos', taille });
+      if (!(await page.locator('[data-lecteur-ecran] iframe').count())) R.echec('visionneuse', 'la lecture ne se lance pas au clic sur la miniature', { page: '/videos', taille });
       await page.keyboard.press('Escape');
       await attendre(400);
       if (await page.locator('[data-lecteur-fenetre]').isVisible()) R.echec('visionneuse', 'ne se ferme pas avec Échap', { page: '/videos', taille });
@@ -34,6 +53,7 @@ export default async function ({ contexte, attendrePret, attendre, BASE, R, T })
       await attendre(800);
       const titre = await page.locator('[data-lecteur-titre]').textContent();
       if (!(await page.locator('[data-lecteur-fenetre]').isVisible()) || !/Police/.test(titre || '')) R.echec('visionneuse', 'le lien ?v=ID n’ouvre pas la bonne vidéo', { page: '/videos?v=…', taille });
+      if (await page.locator('[data-lecteur-ecran] iframe').count()) R.echec('visionneuse', 'le lien ?v=ID charge YouTube sans geste du visiteur', { page: '/videos?v=…', taille });
 
       /* Café Bitume : rôle prérempli, champ obligatoire, étapes, ticket, double envoi. */
       await page.goto(BASE + '/cafe-bitume?role=motard#histoire', { waitUntil: 'load' });

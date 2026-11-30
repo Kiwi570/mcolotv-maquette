@@ -27,9 +27,10 @@
     "lecteurFermer": "Fermer le lecteur",
     "lecteurYoutube": "Voir sur YouTube",
     "lecteurLancer": "Lancer la vidéo",
-    "lecteurNote": "La vidéo se charge depuis YouTube quand vous lancez la lecture.",
+    "lecteurNote": "La vidéo se lit depuis YouTube.",
     "duree": "Durée",
-    "regarder": "Regarder"
+    "regarder": "Regarder",
+    "collaborer": "Collaborer"
   },
   "pages": {
     "accueil": {
@@ -84,7 +85,8 @@
       "action": "Regarder DASHCAM 25",
       "secondaire": "Toutes les vidéos",
       "info": "Dernière vidéo · DASHCAM 25 · 20:03",
-      "alt": "La route de nuit vue depuis la cabine d'un poids lourd, pare-brise mouillé"
+      "alt": "La route de nuit vue depuis la cabine d'un poids lourd, pare-brise mouillé",
+      "indice": "Touchez le pare-brise"
     },
     "derniere": {
       "sur": "Dernière sortie",
@@ -96,18 +98,43 @@
     "liste": {
       "titre": "Les épisodes précédents",
       "texte": "La série DASHCAM raconte ce qui se passe vraiment sur la route : chauffards, solidarité, police, neige et canicule.",
-      "tout": "Toutes les vidéos",
-      "region": "Épisodes précédents, à faire défiler"
+      "region": "Épisodes précédents, à faire défiler",
+      "precedent": "Épisodes plus récents",
+      "suivant": "Épisodes plus anciens",
+      "toutTitre": "Les {n} vidéos",
+      "toutLien": "Toute la vidéothèque"
     },
     "qui": {
       "sur": "Qui conduit ?",
       "titre": "Un routier, un volant, une caméra",
-      "texte": "Nicolas, 26 ans, est routier depuis 2024. Il part à la semaine et consacre son temps libre, le week-end, à ce qu'il aime : le jeu vidéo et la création de vidéos.",
+      "texte": "Nicolas, 26 ans, est routier depuis 2024. Il part à la semaine et consacre son temps libre, le week-end, à ce qu'il aime : le jeu vidéo et la création de vidéos. Les vidéos sortent sur YouTube, les coulisses sur Instagram.",
       "chaines": "Ses chaînes",
       "mcolotv": "La chaîne principale",
       "mcolo": "La seconde chaîne",
       "instagram": "Les coulisses",
-      "altAvatar": "Portrait illustré de MColo dans une ambiance néon"
+      "altAvatar": "Portrait illustré de MColo dans une ambiance néon",
+      "cabineTitre": "Dans sa cabine",
+      "cabineTexte": "Ses indispensables sur la route. Aucun partenariat.",
+      "altPortrait": "Nicolas, le routier derrière MColoTV",
+      "cabineRegion": "Le Kit PL de Nicolas, à faire défiler"
+    },
+    "verdict": {
+      "sur": "Le verdict du bitume",
+      "titre": "Qui est en tort ?",
+      "situation": "Le camion roule sur la voie de droite de l'autoroute. La voiture arrive par la bretelle d'insertion, ne ralentit pas et se rabat juste devant lui. Le camion doit freiner fort.",
+      "question": "Votre verdict",
+      "camion": "Le camion",
+      "voiture": "La voiture",
+      "deux": "Les deux",
+      "juste": "Bonne réponse.",
+      "faux": "Pas tout à fait.",
+      "explication": "Sur une bretelle d'insertion, c'est à celui qui arrive de céder le passage aux véhicules qui circulent déjà sur l'autoroute (article R421-3 du Code de la route). Le camion peut faciliter l'insertion quand il le peut, mais il a la priorité.",
+      "note": "Votes simulés : dans la vraie version, ce sont ceux de la communauté.",
+      "episode": "Les refus de priorité dans DASHCAM 3",
+      "proposer": "Proposer une situation",
+      "legende": "Croquis de la situation · A : le camion · B : la voiture",
+      "alt": "Croquis vu du dessus : le camion A roule sur la voie de droite, la voiture B sort de la bretelle d'insertion et se rabat juste devant lui.",
+      "votes": "{n} % des votes"
     },
     "cafe": {
       "titre": "Vos histoires de route, racontées en vidéo",
@@ -117,18 +144,10 @@
       "info": "Pseudo ou anonymat, au choix",
       "alt": "Un café fumant sur le comptoir d'un relais routier"
     },
-    "cabine": {
-      "sur": "Kit PL",
-      "titre": "Dans la cabine",
-      "texte": "Mes indispensables sur la route. Il n'y a aucun partenariat."
-    },
     "ets": {
       "sur": "Le week-end",
-      "mot1": "La route",
-      "mot2": "continue",
       "titre": "Euro Truck Simulator 2",
       "texte": "Les skins de MrKalash62, notre skinneur préféré, les DLC au meilleur prix chez Eneba, les cartes Grand Utopia et les mods de L7CFox.",
-      "legende": "Les skins de MrKalash62, en jeu.",
       "skins": "Skins",
       "dlc": "DLC au meilleur prix",
       "cartes": "Grand Utopia Maps",
@@ -136,8 +155,6 @@
       "action": "Le coin ETS2"
     },
     "communaute": {
-      "titre": "La communauté",
-      "texte": "Les vidéos sortent sur YouTube, les coulisses sur Instagram, et les histoires de route arrivent au Café Bitume.",
       "giveaway": "Giveaway",
       "giveawayTexte": "Aucun giveaway en ce moment. Au dernier, le gagnant a reçu un code pour son portefeuille Steam.",
       "giveawayCode": "Code gagné ? Dans Steam : Jeux, puis « Activer un code de porte-monnaie Steam », et colle ton code (format ABCD-1234-EFGH).",
@@ -145,7 +162,7 @@
     },
     "partenaires": {
       "sur": "Partenaires",
-      "titre": "Ils roulent avec MColoTV",
+      "titre": "Les partenaires de la chaîne",
       "eneba": "Partenaire officiel de la chaîne : les jeux et les DLC au meilleur prix.",
       "enebaLien": "Aller sur Eneba",
       "gu": "Les cartes Grand Utopia pour Euro Truck Simulator 2.",
@@ -164,24 +181,29 @@
   "videos": {
     "sur": "La vidéothèque",
     "titre": "Toutes les vidéos",
-    "texte": "La série DASHCAM, les vlogs et le matériel, de la plus récente à la plus ancienne. Touchez une miniature pour la regarder ici.",
+    "texte": "La série DASHCAM, les vlogs et le matériel, de la plus récente à la plus ancienne. Touchez une miniature : la vidéo se lance ici.",
     "info": "Dernière : DASHCAM 25 · 20:03",
     "compte": "{n} vidéos",
     "alt": "L'intérieur d'une cabine de camion au crépuscule, une dashcam fixée sous le rétroviseur",
     "chercher": "Chercher une vidéo",
     "chercherAide": "Un mot du titre : neige, police, moto…",
-    "filtres": "Filtrer par série",
-    "tout": "Tout",
-    "dashcam": "Dashcam",
-    "vlog": "Vlog et moto",
-    "materiel": "Matériel",
+    "filtres": "Filtrer par thème",
     "aucune": "Aucune vidéo ne correspond. Essayez un autre mot.",
     "resultats": "{n} vidéo(s) affichée(s)",
     "fin": {
       "titre": "Une histoire à raconter ?",
       "texte": "Les meilleures anecdotes de la communauté finissent en vidéo. Envoie la tienne au Café Bitume.",
       "action": "Raconter mon histoire"
-    }
+    },
+    "themes": {
+      "tout": "Tout",
+      "saisons": "Météo et saisons",
+      "chauffards": "Chauffards et police",
+      "solidarite": "Partage de la route",
+      "vie": "Vie de routier"
+    },
+    "une": "À la une · dernière sortie",
+    "uneTexte": "Vingt minutes de route d'automne filmées depuis la cabine, avec un passage en République Tchèque."
   },
   "cafe": {
     "sur": "Café Bitume",
@@ -292,7 +314,12 @@
       "titre": "Une anecdote de route ?",
       "texte": "Le Café Bitume est fait pour ça.",
       "action": "Raconter mon histoire"
-    }
+    },
+    "devenirTitre": "Devenir partenaire",
+    "devenirTexte": "Une marque, un jeu, un projet pour les routiers ? Les formats possibles :",
+    "format1": "Un produit essayé sur la route et présenté en vidéo",
+    "format2": "Un lien ou un code partenaire, comme avec Eneba",
+    "format3": "Un projet Euro Truck Simulator 2 mis en avant, comme les cartes Grand Utopia"
   },
   "erreur": {
     "sur": "Erreur 404",

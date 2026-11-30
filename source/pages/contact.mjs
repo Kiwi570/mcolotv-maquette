@@ -44,6 +44,16 @@ export default (c) => {
       </form>
     </div>
     <aside class="contact-cote">
+      <div class="contact-bloc contact-bloc--partenaire" id="collaborer" data-anime>
+        <h3>${c.t('contact.devenirTitre')}</h3>
+        <p>${c.t('contact.devenirTexte')}</p>
+        <ul class="formats">
+          <li><span class="mono">01</span><span>${c.t('contact.format1')}</span></li>
+          <li><span class="mono">02</span><span>${c.t('contact.format2')}</span></li>
+          <li><span class="mono">03</span><span>${c.t('contact.format3')}</span></li>
+        </ul>
+        <p><span class="selection">${c.site.contact.emailCollab}</span></p>
+      </div>
       <div class="contact-bloc" data-anime>
         <h3>${c.t('contact.partenairesTitre')}</h3>
         <p class="bloc-ets-logo bloc-ets-logo--sombre"><img src="/assets/images/partenaires/eneba-300.webp" alt="Eneba" width="200" height="62" loading="lazy"></p>
@@ -58,7 +68,7 @@ export default (c) => {
           <li>${ext(r.instagram, 'Instagram @mcolooff', 'lien-fleche')}</li>
         </ul>
       </div>
-      <figure class="contact-avatar" data-anime="rideau">${c.media({ nom: 'avatar', alt: 'Portrait illustré de MColo dans une ambiance néon', classe: 'contact-avatar-media', sizes: '(max-width: 760px) 60vw, 20vw' })}</figure>
+
     </aside>
   </div>
 </section>

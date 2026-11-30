@@ -7,8 +7,8 @@ Adresse de présentation : https://mcolotv-maquette.vercel.app
 
 | Page | Ouverture | Contenu |
 |---|---|---|
-| Accueil | La route de nuit derrière le pare-brise ; intro à l'essuie-glace | Dernière vidéo dans un écran de dashcam, épisodes précédents, qui conduit, Café Bitume, dans la cabine (Kit PL), Euro Truck Simulator 2, communauté et giveaway, partenaires, appel final |
-| Vidéos | Titre et cabine filmée côte à côte, ruban de miniatures | Fil de 24 vidéos filtrable (Dashcam, Vlog et moto, Matériel), recherche, visionneuse avec lien propre (`/videos?v=ID`) |
+| Accueil | La route de nuit derrière le pare-brise (« Touchez le pare-brise ») ; intro à l'essuie-glace | Dernière vidéo dans un écran de dashcam, qui conduit (chaînes et Kit PL), épisodes précédents (flèches), le verdict du bitume (jeu), Café Bitume, Euro Truck Simulator 2, partenaires, appel final |
+| Vidéos | Titre et cabine filmée côte à côte, ruban de miniatures | Vidéo à la une, fil de 24 vidéos filtrable par thème (`?theme=`), recherche, visionneuse qui lance la vidéo en un clic, lien propre (`/videos?v=ID`) |
 | Café Bitume | Enseigne, titre, gobelet qui fume | Formulaire en quatre étapes (simulé) et ticket de comptoir rempli en direct ; `?role=motard` préremplit le rôle |
 | Euro Truck Simulator 2 | Capture des skins de MrKalash62 en plein cadre | Skins, DLC chez Eneba, Grand Utopia Maps, mods de L7CFox, dernières actus ETS |
 | Contact | Micro de la CB et ses ondes | Adresses à copier, formulaire simulé (`?sujet=partenariat`), partenaires, réseaux |
@@ -33,11 +33,13 @@ Pages du site actuel non reprises dans cette version (disponibles en v2) : MConn
 
 - Retirer : `noindex` (balise robots dans `source/gabarits/commun.mjs` et en-tête X-Robots-Tag dans `vercel.json`), les formulaires simulés (Café Bitume, contact), les mentions « à compléter » du pied de page une fois les pages légales écrites.
 - Garder : la mention « Illustration générée » sur les images créées par IA.
-- La visionneuse charge le lecteur YouTube (youtube-nocookie.com) seulement quand le visiteur lance la vidéo.
+- La visionneuse charge le lecteur YouTube (youtube-nocookie.com) seulement quand le visiteur lance la vidéo : clic sur une miniature, ou bouton « Lancer la vidéo » quand il arrive par un lien `/videos?v=ID`.
+- Le verdict du bitume affiche des votes simulés : à brancher sur un vrai vote (ou à retirer) à la mise en ligne définitive.
+- Le giveaway n'apparaît sur l'accueil que quand il est ouvert : `giveaway.ouvert` dans `donnees/site.json`.
 
 ## Travailler sur la maquette
 
-- Textes : `donnees/textes/fr.json` ; vidéos : `donnees/videos.json` ; Kit PL : `donnees/kit.json` ; ETS2 : `donnees/ets.json`.
+- Textes : `donnees/textes/fr.json` ; vidéos : `donnees/videos.json` (thèmes du filtre dans `themes`) ; Kit PL : `donnees/kit.json` ; ETS2 : `donnees/ets.json`.
 - Générer les pages : `node outils/generer.mjs` (ne jamais modifier les pages `.html` à la main).
 - Images : `plan-images.json`, puis le pipeline de la bibliothèque (`produire.mjs`, `partage.mjs`).
 - Audit : `node _audit/audit.mjs` (standard), `--complet` pour la version finale.

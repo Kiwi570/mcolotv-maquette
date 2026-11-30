@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,14 +35,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/big-shoulders-800.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#111316">
 <link rel="icon" href="/assets/images/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -75,7 +75,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <img src="/assets/images/logo-240.webp" srcset="/assets/images/logo-240.webp 240w, /assets/images/logo-480.webp 480w" sizes="140px" alt="" width="140" height="40">
     </a>
     <nav data-nav aria-label="Navigation principale">
-      <ul><li><a href="/videos" data-libelle="Vidéos">Vidéos</a></li><li><a href="/cafe-bitume" data-libelle="Café Bitume">Café Bitume</a></li><li><a href="/euro-truck-simulator-2" data-libelle="ETS2" aria-current="page">ETS2</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+      <ul><li><a href="/videos" data-libelle="Vidéos">Vidéos</a></li><li><a href="/cafe-bitume" data-libelle="Café Bitume">Café Bitume</a></li><li><a href="/euro-truck-simulator-2" data-libelle="ETS2" aria-current="page">ETS2</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li><li><a href="/contact?sujet=partenariat#ecrire" data-libelle="Contact">Collaborer</a></li></ul>
     </nav>
     <div class="entete-actions">
       <a class="bouton bouton--rec" href="https://www.youtube.com/@mcolotv?sub_confirmation=1" target="_blank" rel="noopener"><span class="rec-point" aria-hidden="true"></span>S&#39;abonner</a>
@@ -102,12 +102,12 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 <span id="menu-ferme" aria-hidden="true"></span>
 <div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
   <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
-  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/videos" class="menu-lien" data-libelle="Vidéos">Vidéos</a></li><li style="--i:2"><a href="/cafe-bitume" class="menu-lien" data-libelle="Café Bitume">Café Bitume</a></li><li style="--i:3"><a href="/euro-truck-simulator-2" class="menu-lien" data-libelle="ETS2" aria-current="page">ETS2</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/videos" class="menu-lien" data-libelle="Vidéos">Vidéos</a></li><li style="--i:2"><a href="/cafe-bitume" class="menu-lien" data-libelle="Café Bitume">Café Bitume</a></li><li style="--i:3"><a href="/euro-truck-simulator-2" class="menu-lien" data-libelle="ETS2" aria-current="page">ETS2</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li><li style="--i:5"><a href="/contact?sujet=partenariat#ecrire" class="menu-lien" data-libelle="Contact">Collaborer</a></li></ul>
   <p class="menu-actions"><a class="bouton" href="https://www.youtube.com/@mcolotv?sub_confirmation=1" target="_blank" rel="noopener">S&#39;abonner à MColoTV</a></p>
   <p class="menu-reseaux"><a href="https://www.youtube.com/@mcolotv" target="_blank" rel="noopener">YouTube @mcolotv</a> <a href="https://www.instagram.com/mcolooff/" target="_blank" rel="noopener">Instagram @mcolooff</a></p>
 </div>
 <main id="contenu" tabindex="-1">
-<section class="page-ouverture ouverture-ets" id="debut">
+<section class="page-ouverture ouverture-ets univers-jeu" id="debut">
   <figure class="media ouverture-ets-media" data-fx="parallaxe" data-fx-force="8" style="--cadrage:55% 70%;--cadrage-mobile:60% 70%">
   <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/ets/skins-alignes-mobile-640.webp 640w, /assets/images/ets/skins-alignes-mobile-1080.webp 1080w" sizes="100vw">
     <img src="/assets/images/ets/skins-alignes-1280.webp" srcset="/assets/images/ets/skins-alignes-640.webp 640w, /assets/images/ets/skins-alignes-1280.webp 1280w, /assets/images/ets/skins-alignes-1920.webp 1920w" sizes="100vw" alt="Camions aux skins de MrKalash62 alignés devant un entrepôt, dans Euro Truck Simulator 2" width="1280" height="720" fetchpriority="high" loading="eager" decoding="async">
@@ -122,7 +122,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </div>
   <div class="ets-compteur" aria-hidden="true" data-effet="gps" data-audit-ignorer><span class="gps-trace"></span></div>
 </section>
-<section class="skins clair" id="skins">
+<section class="skins clair univers-jeu" id="skins">
   <div class="conteneur">
     <div class="section-tete">
       <h2 data-anime="lignes">Les skins de MrKalash62</h2>
@@ -157,7 +157,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     </ul>
   </div>
 </section>
-<section class="ets-blocs" id="dlc">
+<section class="ets-blocs univers-jeu" id="dlc">
   <div class="conteneur ets-blocs-grille">
     <article class="bloc-ets">
       <p class="bloc-ets-logo bloc-ets-logo--sombre"><img src="/assets/images/partenaires/eneba-300.webp" alt="Eneba" width="200" height="62" loading="lazy"></p>
@@ -183,52 +183,52 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     </article>
   </div>
 </section>
-<section class="actus clair" id="actus">
+<section class="actus clair univers-jeu" id="actus">
   <div class="conteneur">
     <div class="section-tete">
       <h2 data-anime="lignes">Dernières actus ETS</h2>
       <p data-anime>Mises à jour, DLC, cartes et matériel : les sujets du blog.</p>
     </div>
-    <ul class="actus-grille" data-anime="cascade">
+    <ul class="actus-liste" data-anime="cascade">
       <li class="actu">
         <figure class="media actu-media" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/actus/gu-118-960.webp" srcset="/assets/images/actus/gu-118-480.webp 480w, /assets/images/actus/gu-118-960.webp 960w" sizes="(max-width: 760px) 92vw, 30vw" alt="" width="960" height="540" loading="lazy" decoding="async">
+    <img src="/assets/images/actus/gu-118-960.webp" srcset="/assets/images/actus/gu-118-480.webp 480w, /assets/images/actus/gu-118-960.webp 960w" sizes="120px" alt="" width="960" height="540" loading="lazy" decoding="async">
   </picture>
 </figure>
         <h3>La version 1.18.1 de Grand Utopia est disponible, et c&#39;est une masterclass !</h3>
       </li><li class="actu">
         <figure class="media actu-media" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/actus/ets2-156-960.webp" srcset="/assets/images/actus/ets2-156-480.webp 480w, /assets/images/actus/ets2-156-960.webp 960w" sizes="(max-width: 760px) 92vw, 30vw" alt="" width="960" height="540" loading="lazy" decoding="async">
+    <img src="/assets/images/actus/ets2-156-960.webp" srcset="/assets/images/actus/ets2-156-480.webp 480w, /assets/images/actus/ets2-156-960.webp 960w" sizes="120px" alt="" width="960" height="540" loading="lazy" decoding="async">
   </picture>
 </figure>
         <h3>Euro Truck Simulator 2 : sortie de la mise à jour 1.56</h3>
       </li><li class="actu">
         <figure class="media actu-media" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/actus/nordic-960.webp" srcset="/assets/images/actus/nordic-480.webp 480w, /assets/images/actus/nordic-960.webp 960w" sizes="(max-width: 760px) 92vw, 30vw" alt="" width="960" height="540" loading="lazy" decoding="async">
+    <img src="/assets/images/actus/nordic-960.webp" srcset="/assets/images/actus/nordic-480.webp 480w, /assets/images/actus/nordic-960.webp 960w" sizes="120px" alt="" width="960" height="540" loading="lazy" decoding="async">
   </picture>
 </figure>
         <h3>Euro Truck Simulator 2 dévoile Nordic Horizons lors de l&#39;événement « Find Your Next Game »</h3>
       </li><li class="actu">
         <figure class="media actu-media" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/actus/consoles-960.webp" srcset="/assets/images/actus/consoles-480.webp 480w, /assets/images/actus/consoles-960.webp 960w" sizes="(max-width: 760px) 92vw, 30vw" alt="" width="960" height="540" loading="lazy" decoding="async">
+    <img src="/assets/images/actus/consoles-960.webp" srcset="/assets/images/actus/consoles-480.webp 480w, /assets/images/actus/consoles-960.webp 960w" sizes="120px" alt="" width="960" height="540" loading="lazy" decoding="async">
   </picture>
 </figure>
         <h3>ETS2 et ATS annoncés sur PlayStation et Xbox !?</h3>
       </li><li class="actu">
         <figure class="media actu-media" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/actus/grece-960.webp" srcset="/assets/images/actus/grece-480.webp 480w, /assets/images/actus/grece-960.webp 960w" sizes="(max-width: 760px) 92vw, 30vw" alt="" width="960" height="540" loading="lazy" decoding="async">
+    <img src="/assets/images/actus/grece-960.webp" srcset="/assets/images/actus/grece-480.webp 480w, /assets/images/actus/grece-960.webp 960w" sizes="120px" alt="" width="960" height="540" loading="lazy" decoding="async">
   </picture>
 </figure>
         <h3>Mods utilisés pour la carrière Grèce (West Balkans)</h3>
       </li><li class="actu">
         <figure class="media actu-media" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/actus/volant-hori-960.webp" srcset="/assets/images/actus/volant-hori-480.webp 480w, /assets/images/actus/volant-hori-960.webp 960w" sizes="(max-width: 760px) 92vw, 30vw" alt="" width="960" height="540" loading="lazy" decoding="async">
+    <img src="/assets/images/actus/volant-hori-960.webp" srcset="/assets/images/actus/volant-hori-480.webp 480w, /assets/images/actus/volant-hori-960.webp 960w" sizes="120px" alt="" width="960" height="540" loading="lazy" decoding="async">
   </picture>
 </figure>
         <h3>Review du volant Hori Force Feedback Truck System par L7CFox</h3>
@@ -243,19 +243,19 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <p data-anime>La série DASHCAM, filmée depuis la cabine.</p>
       <p data-anime><a href="/videos" class="bouton" data-libelle="Vidéos">Voir les vidéos</a></p>
     </div>
-    <ul class="appel-miniatures" data-anime="cascade"><li><figure class="media appel-miniature" style="--cadrage:50% 50%">
+    <ul class="appel-miniatures" data-anime="cascade"><li><a href="/videos?v=BOLKyAV_XbM" data-libelle="Vidéos" data-lecteur="BOLKyAV_XbM" aria-label="MultiVlog : Les beaux jours reviennent ! (Dashcam 21, GoPro POV, moto)"><span class="vignette"><figure class="media appel-miniature" style="--cadrage:50% 50%">
   <picture>
     <img src="/assets/images/videos/multivlog-1280.webp" srcset="/assets/images/videos/multivlog-480.webp 480w, /assets/images/videos/multivlog-960.webp 960w, /assets/images/videos/multivlog-1280.webp 1280w" sizes="(max-width: 760px) 30vw, 14vw" alt="" width="1280" height="720" loading="lazy" decoding="async">
   </picture>
-</figure></li><li><figure class="media appel-miniature" style="--cadrage:50% 50%">
+</figure><span class="vignette-lecture" aria-hidden="true"><span class="icone-lecture"></span></span></span></a></li><li><a href="/videos?v=WB0VP2kjTZE" data-libelle="Vidéos" data-lecteur="WB0VP2kjTZE" aria-label="DASHCAM 20 : N4 vol de fret, A4 pas de miracle"><span class="vignette"><figure class="media appel-miniature" style="--cadrage:50% 50%">
   <picture>
     <img src="/assets/images/videos/dashcam-20-1280.webp" srcset="/assets/images/videos/dashcam-20-480.webp 480w, /assets/images/videos/dashcam-20-960.webp 960w, /assets/images/videos/dashcam-20-1280.webp 1280w" sizes="(max-width: 760px) 30vw, 14vw" alt="" width="1280" height="720" loading="lazy" decoding="async">
   </picture>
-</figure></li><li><figure class="media appel-miniature" style="--cadrage:50% 50%">
+</figure><span class="vignette-lecture" aria-hidden="true"><span class="icone-lecture"></span></span></span></a></li><li><a href="/videos?v=5WFDQEoMM98" data-libelle="Vidéos" data-lecteur="5WFDQEoMM98" aria-label="DASHCAM 19 : Et paf !"><span class="vignette"><figure class="media appel-miniature" style="--cadrage:50% 50%">
   <picture>
     <img src="/assets/images/videos/dashcam-19-1280.webp" srcset="/assets/images/videos/dashcam-19-480.webp 480w, /assets/images/videos/dashcam-19-960.webp 960w, /assets/images/videos/dashcam-19-1280.webp 1280w" sizes="(max-width: 760px) 30vw, 14vw" alt="" width="1280" height="720" loading="lazy" decoding="async">
   </picture>
-</figure></li></ul>
+</figure><span class="vignette-lecture" aria-hidden="true"><span class="icone-lecture"></span></span></span></a></li></ul>
   </div>
 </section>
 </main>
@@ -268,7 +268,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     </div>
     <nav aria-label="Sommaire">
       <p class="pied-titre">Sommaire</p>
-      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/videos" data-libelle="Vidéos">Vidéos</a></li><li><a href="/cafe-bitume" data-libelle="Café Bitume">Café Bitume</a></li><li><a href="/euro-truck-simulator-2" data-libelle="ETS2" aria-current="page">ETS2</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/videos" data-libelle="Vidéos">Vidéos</a></li><li><a href="/cafe-bitume" data-libelle="Café Bitume">Café Bitume</a></li><li><a href="/euro-truck-simulator-2" data-libelle="ETS2" aria-current="page">ETS2</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li><li><a href="/contact?sujet=partenariat#ecrire" data-libelle="Contact">Collaborer</a></li></ul>
     </nav>
     <div>
       <p class="pied-titre">Réseaux</p>

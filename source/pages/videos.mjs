@@ -1,13 +1,15 @@
-/* Vidéos : fil filtrable (série dans l'adresse), recherche sans accents, visionneuse avec lien propre (?v=ID). */
+/* Vidéos : la vidéo à la une, puis le fil filtrable par thème (dans l'adresse : ?theme=), recherche sans accents,
+   visionneuse qui lance la vidéo en un clic, lien propre (?v=ID). */
 import { html, brut } from '../../outils/gabarit.mjs';
-import { lecteur } from './accueil.mjs';
+import { lecteur, vignette } from './accueil.mjs';
 
 export const page = { cle: 'videos', fichier: 'videos', imagePartage: 'grok/videos-ouverture-1024.webp' };
 
-const SERIES = ['tout', 'dashcam', 'vlog', 'materiel'];
+const THEMES = ['tout', 'saisons', 'chauffards', 'solidarite', 'vie'];
 
 export default (c) => {
   const v = c.donnees.videos;
+  const une = v[0];
   return html`
 <section class="page-ouverture ouverture-videos" id="debut">
   <div class="conteneur ouverture-videos-grille">
@@ -27,8 +29,17 @@ export default (c) => {
   </div>
 </section>
 
-<section class="fil" id="fil">
+<section class="fil clair" id="fil">
   <div class="conteneur">
+    <article class="une">
+      <a class="une-ecran" href="${c.url('videos', '', `v=${une.id}`)}" data-lecteur="${une.id}" data-sans-transition aria-label="${c.s('commun.regarder')} ${une.numero}">${vignette(c, une, '(max-width: 760px) 92vw, 54vw', 'une-media')}</a>
+      <div class="une-texte">
+        <p class="surtitre" data-anime>${c.t('videos.une')}</p>
+        <h2 class="titre-3" data-anime="lignes">${une.numero} · ${une.titre}</h2>
+        <p data-anime>${c.t('videos.uneTexte')}</p>
+        <p class="une-actions" data-anime><a class="bouton" href="${c.url('videos', '', `v=${une.id}`)}" data-lecteur="${une.id}" data-sans-transition><span class="icone-lecture" aria-hidden="true"></span>${c.t('commun.regarder')} · ${une.duree}</a></p>
+      </div>
+    </article>
     <div class="fil-outils">
       <h2 class="visuellement-cache">${c.t('videos.titre')}</h2>
       <div class="fil-recherche">
@@ -36,14 +47,14 @@ export default (c) => {
         <input id="recherche" type="search" placeholder="${c.s('videos.chercherAide')}" autocomplete="off" data-fil-recherche>
       </div>
       <div class="fil-filtres" role="group" aria-label="${c.s('videos.filtres')}">
-        ${SERIES.map((s) => html`<button type="button" class="filtre" data-fil-filtre="${s}" aria-pressed="${s === 'tout' ? 'true' : 'false'}">${c.t(`videos.${s}`)} <span class="filtre-n mono">${s === 'tout' ? v.length : v.filter((x) => x.serie === s).length}</span></button>`)}
+        ${THEMES.map((t) => html`<button type="button" class="filtre" data-fil-filtre="${t}" aria-pressed="${t === 'tout' ? 'true' : 'false'}">${c.t(`videos.themes.${t}`)} <span class="filtre-n mono">${t === 'tout' ? v.length : v.filter((x) => x.themes.includes(t)).length}</span></button>`)}
       </div>
       <p class="fil-statut mono" role="status" data-fil-statut data-modele="${c.s('videos.resultats')}">${c.t('videos.resultats', { n: v.length })}</p>
     </div>
     <ul class="fil-grille" data-fil-grille data-anime="cascade">
-      ${v.map((x) => html`<li class="carte-video carte-video--fil" data-serie="${x.serie}" data-texte="${x.numero} ${x.titre}">
+      ${v.map((x) => html`<li class="carte-video carte-video--fil" data-themes="${x.themes.join(' ')}" data-texte="${x.numero} ${x.titre}">
         <a href="${c.url('videos', '', `v=${x.id}`)}" data-lecteur="${x.id}" data-sans-transition>
-          ${c.media({ nom: `videos/${x.image}`, alt: '', classe: 'carte-video-media', sizes: '(max-width: 760px) 92vw, (max-width: 1100px) 45vw, 30vw' })}
+          ${vignette(c, x, '(max-width: 560px) 46vw, (max-width: 1100px) 45vw, 30vw')}
           <span class="carte-video-num mono">${x.numero}${x.duree ? html` · ${x.duree}` : ''}</span>
           <span class="carte-video-titre">${x.titre}</span>
         </a>

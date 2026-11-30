@@ -3,6 +3,8 @@
 import { html, brut } from '../../outils/gabarit.mjs';
 
 const navigation = (c) => c.site.navigation.filter((cle) => c.pages[cle] && (c.pages[cle].langues || c.langues).includes(c.l));
+/* Lien « Collaborer » : les marques trouvent leur entrée dès l'en-tête (page Contact, sujet partenariat). */
+const collaborer = (c, classe = '') => c.lien('contact', { ancre: 'ecrire', params: 'sujet=partenariat', classe, texte: c.t('commun.collaborer') });
 
 function tete(c) {
   const p = c.page, cle = p.cle;
@@ -56,7 +58,7 @@ function entete(c) {
       <img src="/assets/images/logo-240.webp" srcset="/assets/images/logo-240.webp 240w, /assets/images/logo-480.webp 480w" sizes="140px" alt="" width="140" height="40">
     </a>
     <nav data-nav aria-label="${c.s('commun.navigation')}">
-      <ul>${navigation(c).filter((k) => k !== 'accueil').map((k) => html`<li>${c.lien(k)}</li>`)}</ul>
+      <ul>${navigation(c).filter((k) => k !== 'accueil').map((k) => html`<li>${c.lien(k)}</li>`)}<li>${collaborer(c)}</li></ul>
     </nav>
     <div class="entete-actions">
       <a class="bouton bouton--rec" href="${sub}" target="_blank" rel="noopener"><span class="rec-point" aria-hidden="true"></span>${c.t('commun.sabonner')}</a>
@@ -83,7 +85,7 @@ function entete(c) {
 <span id="menu-ferme" aria-hidden="true"></span>
 <div id="menu" data-menu role="dialog" aria-modal="true" aria-label="${c.s('commun.menu')}">
   <p class="menu-sansjs-fermer"><a href="#menu-ferme">${c.t('commun.fermer')}</a></p>
-  <ul>${navigation(c).map((k, i) => html`<li style="--i:${i}">${c.lien(k, { classe: 'menu-lien' })}</li>`)}</ul>
+  <ul>${navigation(c).map((k, i) => html`<li style="--i:${i}">${c.lien(k, { classe: 'menu-lien' })}</li>`)}<li style="--i:${navigation(c).length}">${collaborer(c, 'menu-lien')}</li></ul>
   <p class="menu-actions"><a class="bouton" href="${sub}" target="_blank" rel="noopener">${c.t('commun.sabonnerLong')}</a></p>
   <p class="menu-reseaux"><a href="${c.site.reseaux.youtube}" target="_blank" rel="noopener">YouTube @mcolotv</a> <a href="${c.site.reseaux.instagram}" target="_blank" rel="noopener">Instagram @mcolooff</a></p>
 </div>`;
@@ -100,7 +102,7 @@ function pied(c) {
     </div>
     <nav aria-label="${c.s('commun.sommaire')}">
       <p class="pied-titre">${c.t('commun.sommaire')}</p>
-      <ul>${navigation(c).map((k) => html`<li>${c.lien(k)}</li>`)}</ul>
+      <ul>${navigation(c).map((k) => html`<li>${c.lien(k)}</li>`)}<li>${collaborer(c)}</li></ul>
     </nav>
     <div>
       <p class="pied-titre">${c.t('commun.reseaux')}</p>

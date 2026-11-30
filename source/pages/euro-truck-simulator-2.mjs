@@ -1,5 +1,6 @@
 /* Euro Truck Simulator 2 : skins de MrKalash62, DLC (Eneba), Grand Utopia Maps, mods de L7CFox, actus du blog. */
 import { html, brut } from '../../outils/gabarit.mjs';
+import { vignette } from './accueil.mjs';
 
 export const page = { cle: 'euro-truck-simulator-2', fichier: 'euro-truck-simulator-2', imagePartage: 'ets/skins-alignes-1280.webp' };
 const ext = (href, contenu, classe = '') => html`<a href="${href}" target="_blank" rel="noopener"${classe ? brut(` class="${classe}"`) : ''}>${contenu}</a>`;
@@ -7,7 +8,7 @@ const ext = (href, contenu, classe = '') => html`<a href="${href}" target="_blan
 export default (c) => {
   const e = c.donnees.ets, r = c.site.reseaux;
   return html`
-<section class="page-ouverture ouverture-ets" id="debut">
+<section class="page-ouverture ouverture-ets univers-jeu" id="debut">
   ${c.media({ nom: 'ets/skins-alignes', alt: c.s('ets.alt'), cadrage: '55% 70%', cadrageMobile: '60% 70%', priorite: true, classe: 'ouverture-ets-media', sizes: '100vw', attrs: 'data-fx="parallaxe" data-fx-force="8"' })}
   <div class="conteneur ouverture-ets-texte" data-iris-centre>
     <p class="ouverture-ets-logo" data-anime="gsap"><img src="/assets/images/ets/logo-250.webp" srcset="/assets/images/ets/logo-250.webp 250w, /assets/images/ets/logo-500.webp 500w" sizes="170px" alt="Euro Truck Simulator 2" width="170" height="93"></p>
@@ -19,7 +20,7 @@ export default (c) => {
   <div class="ets-compteur" aria-hidden="true" data-effet="gps" data-audit-ignorer><span class="gps-trace"></span></div>
 </section>
 
-<section class="skins clair" id="skins">
+<section class="skins clair univers-jeu" id="skins">
   <div class="conteneur">
     <div class="section-tete">
       <h2 data-anime="lignes">${c.t('ets.skinsTitre')}</h2>
@@ -35,7 +36,7 @@ export default (c) => {
   </div>
 </section>
 
-<section class="ets-blocs" id="dlc">
+<section class="ets-blocs univers-jeu" id="dlc">
   <div class="conteneur ets-blocs-grille">
     <article class="bloc-ets">
       <p class="bloc-ets-logo bloc-ets-logo--sombre"><img src="/assets/images/partenaires/eneba-300.webp" alt="Eneba" width="200" height="62" loading="lazy"></p>
@@ -58,15 +59,15 @@ export default (c) => {
   </div>
 </section>
 
-<section class="actus clair" id="actus">
+<section class="actus clair univers-jeu" id="actus">
   <div class="conteneur">
     <div class="section-tete">
       <h2 data-anime="lignes">${c.t('ets.actusTitre')}</h2>
       <p data-anime>${c.t('ets.actusTexte')}</p>
     </div>
-    <ul class="actus-grille" data-anime="cascade">
+    <ul class="actus-liste" data-anime="cascade">
       ${e.actus.map((a) => html`<li class="actu">
-        ${c.media({ nom: a.image, alt: '', classe: 'actu-media', sizes: '(max-width: 760px) 92vw, 30vw' })}
+        ${c.media({ nom: a.image, alt: '', classe: 'actu-media', sizes: '120px' })}
         <h3>${a.titre}</h3>
       </li>`)}
     </ul>
@@ -80,7 +81,7 @@ export default (c) => {
       <p data-anime>${c.t('ets.fin.texte')}</p>
       <p data-anime>${c.lien('videos', { classe: 'bouton', texte: c.t('ets.fin.action') })}</p>
     </div>
-    <ul class="appel-miniatures" data-anime="cascade">${c.donnees.videos.slice(5, 8).map((x) => html`<li>${c.media({ nom: `videos/${x.image}`, alt: '', classe: 'appel-miniature', sizes: '(max-width: 760px) 30vw, 14vw' })}</li>`)}</ul>
+    <ul class="appel-miniatures" data-anime="cascade">${c.donnees.videos.slice(5, 8).map((x) => html`<li><a href="${c.url('videos', '', `v=${x.id}`)}" data-libelle="${c.libelle('videos')}" data-lecteur="${x.id}" aria-label="${x.numero} : ${x.titre}">${vignette(c, x, '(max-width: 760px) 30vw, 14vw', 'appel-miniature')}</a></li>`)}</ul>
   </div>
 </section>
 `;

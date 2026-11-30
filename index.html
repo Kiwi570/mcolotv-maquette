@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="fr" data-v="1">
+<html lang="fr" data-v="2">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
@@ -35,14 +35,14 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 })();</script>
 <link rel="preload" href="/assets/fonts/big-shoulders-800.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="/assets/css/socle.css?v=1">
-<link rel="stylesheet" href="/assets/css/site.css?v=1">
-<link rel="modulepreload" href="/assets/js/site.js?v=1">
-<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<link rel="stylesheet" href="/assets/css/socle.css?v=2">
+<link rel="stylesheet" href="/assets/css/site.css?v=2">
+<link rel="modulepreload" href="/assets/js/site.js?v=2">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=2">
 <script src="/assets/vendor/gsap.min.js" defer></script>
 <script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/vendor/SplitText.min.js" defer></script>
-<script type="module" src="/assets/js/site.js?v=1"></script>
+<script type="module" src="/assets/js/site.js?v=2"></script>
 <meta name="theme-color" content="#111316">
 <link rel="icon" href="/assets/images/favicon.png" type="image/png">
 <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
@@ -75,7 +75,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <img src="/assets/images/logo-240.webp" srcset="/assets/images/logo-240.webp 240w, /assets/images/logo-480.webp 480w" sizes="140px" alt="" width="140" height="40">
     </a>
     <nav data-nav aria-label="Navigation principale">
-      <ul><li><a href="/videos" data-libelle="Vidéos">Vidéos</a></li><li><a href="/cafe-bitume" data-libelle="Café Bitume">Café Bitume</a></li><li><a href="/euro-truck-simulator-2" data-libelle="ETS2">ETS2</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+      <ul><li><a href="/videos" data-libelle="Vidéos">Vidéos</a></li><li><a href="/cafe-bitume" data-libelle="Café Bitume">Café Bitume</a></li><li><a href="/euro-truck-simulator-2" data-libelle="ETS2">ETS2</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li><li><a href="/contact?sujet=partenariat#ecrire" data-libelle="Contact">Collaborer</a></li></ul>
     </nav>
     <div class="entete-actions">
       <a class="bouton bouton--rec" href="https://www.youtube.com/@mcolotv?sub_confirmation=1" target="_blank" rel="noopener"><span class="rec-point" aria-hidden="true"></span>S&#39;abonner</a>
@@ -102,7 +102,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 <span id="menu-ferme" aria-hidden="true"></span>
 <div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
   <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
-  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil" aria-current="page">Accueil</a></li><li style="--i:1"><a href="/videos" class="menu-lien" data-libelle="Vidéos">Vidéos</a></li><li style="--i:2"><a href="/cafe-bitume" class="menu-lien" data-libelle="Café Bitume">Café Bitume</a></li><li style="--i:3"><a href="/euro-truck-simulator-2" class="menu-lien" data-libelle="ETS2">ETS2</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil" aria-current="page">Accueil</a></li><li style="--i:1"><a href="/videos" class="menu-lien" data-libelle="Vidéos">Vidéos</a></li><li style="--i:2"><a href="/cafe-bitume" class="menu-lien" data-libelle="Café Bitume">Café Bitume</a></li><li style="--i:3"><a href="/euro-truck-simulator-2" class="menu-lien" data-libelle="ETS2">ETS2</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li><li style="--i:5"><a href="/contact?sujet=partenariat#ecrire" class="menu-lien" data-libelle="Contact">Collaborer</a></li></ul>
   <p class="menu-actions"><a class="bouton" href="https://www.youtube.com/@mcolotv?sub_confirmation=1" target="_blank" rel="noopener">S&#39;abonner à MColoTV</a></p>
   <p class="menu-reseaux"><a href="https://www.youtube.com/@mcolotv" target="_blank" rel="noopener">YouTube @mcolotv</a> <a href="https://www.instagram.com/mcolooff/" target="_blank" rel="noopener">Instagram @mcolooff</a></p>
 </div>
@@ -114,6 +114,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
   </picture><figcaption class="mention-ia">Illustration générée</figcaption>
 </figure>
   <canvas class="hero-pluie" data-effet="pluie" aria-hidden="true"></canvas>
+  <button type="button" class="indice-pare-brise" data-essuie-glace><span class="indice-icone" aria-hidden="true"></span>Touchez le pare-brise</button>
   <div class="hero-texte conteneur" data-iris-centre>
     <p class="surtitre hero-sur" data-anime="gsap"><span class="rec-point" aria-hidden="true"></span>Routier à la semaine, vidéaste le week-end</p>
     <h1 class="hero-titre" data-anime="gsap"><span class="hero-ligne-masque"><span class="hero-ligne">Chaque route</span></span><span class="hero-ligne-masque"><span class="hero-ligne accent">a une histoire</span></span></h1>
@@ -138,170 +139,285 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     </div>
     <div class="ecran-dashcam" data-effet="dashcam">
       <a class="ecran-dashcam-lien" href="/videos?v=c3GfmHT946M" data-libelle="Vidéos" data-lecteur="c3GfmHT946M" aria-label="Lancer DASHCAM 25">
-        <figure class="media ecran-dashcam-media" data-fx="zoom" data-fx-force="14" style="--cadrage:50% 50%">
+        <span class="ecran-barre" aria-hidden="true"><span class="hud-rec"><span class="rec-point"></span>REC</span><span class="hud-num">DASHCAM 25</span></span>
+        <div class="ecran-image">
+          <figure class="media ecran-dashcam-media" style="--cadrage:50% 50%">
   <picture>
     <img src="/assets/images/videos/dashcam-25-1280.webp" srcset="/assets/images/videos/dashcam-25-480.webp 480w, /assets/images/videos/dashcam-25-960.webp 960w, /assets/images/videos/dashcam-25-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 58vw" alt="DASHCAM 25 : L&#39;automne et ses dangers (+ République Tchèque)" width="1280" height="720" loading="lazy" decoding="async">
   </picture>
 </figure>
-        <span class="ecran-hud" aria-hidden="true">
-          <span class="hud-rec"><span class="rec-point"></span>REC</span>
-          <span class="hud-num mono">DASHCAM 25</span>
-          <span class="hud-temps mono"><span data-dashcam-temps>00:00</span> / 20:03</span>
-          <span class="hud-lecture"><span class="icone-lecture"></span></span>
-          <span class="hud-coin hud-coin--hg"></span><span class="hud-coin hud-coin--hd"></span><span class="hud-coin hud-coin--bg"></span><span class="hud-coin hud-coin--bd"></span>
-        </span>
+          <span class="hud-lecture" aria-hidden="true"><span class="icone-lecture"></span></span>
+        </div>
+        <span class="ecran-barre ecran-barre--bas" aria-hidden="true"><span class="hud-temps"><span data-dashcam-temps>00:00</span> / 20:03</span><span class="ecran-progres"><span data-dashcam-progres></span></span></span>
       </a>
     </div>
+  </div>
+</section>
+<section class="qui clair" id="qui">
+  <div class="mots-geants" data-fx="mots-geants" aria-hidden="true" data-ruban data-visuel data-audit-ignorer>
+    <p data-fx-rangee>Dashcam · Vlog · Moto · Café Bitume · ETS2 · Dashcam · Vlog · Moto · Café Bitume · ETS2 ·</p>
+    <p data-fx-rangee data-sens="-1" class="contour">Routier · Bitume · Cabine · Route · Routier · Bitume · Cabine · Route ·</p>
+  </div>
+  <div class="conteneur qui-grille">
+    <div class="qui-visuel" data-effet="portrait">
+      <div class="qui-cadre"><figure class="media qui-nicolas" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/nicolas-800.webp" srcset="/assets/images/nicolas-400.webp 400w, /assets/images/nicolas-800.webp 800w" sizes="(max-width: 760px) 70vw, 30vw" alt="Nicolas, le routier derrière MColoTV" width="800" height="1025" loading="lazy" decoding="async">
+  </picture>
+</figure></div>
+      <span class="qui-signature" aria-hidden="true"><img src="/assets/images/mcolo-signature-600.webp" alt="" width="300" height="173" loading="lazy"></span>
+    </div>
+    <div class="qui-texte">
+      <p class="surtitre" data-anime>Qui conduit ?</p>
+      <h2 data-anime="lignes">Un routier, un volant, une caméra</h2>
+      <p data-anime>Nicolas, 26 ans, est routier depuis 2024. Il part à la semaine et consacre son temps libre, le week-end, à ce qu&#39;il aime : le jeu vidéo et la création de vidéos. Les vidéos sortent sur YouTube, les coulisses sur Instagram.</p>
+      <p class="qui-chaines-titre" data-anime>Ses chaînes</p>
+      <ul class="qui-chaines" data-anime="cascade">
+        <li><a href="https://www.youtube.com/@mcolotv" target="_blank" rel="noopener"><span class="chaine-pastille"><figure class="media " style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/avatar-900.webp" srcset="/assets/images/avatar-450.webp 450w, /assets/images/avatar-900.webp 900w" sizes="44px" alt="" width="900" height="900" loading="lazy" decoding="async">
+  </picture>
+</figure></span><span><strong>YouTube @mcolotv</strong><span>La chaîne principale</span></span></a></li>
+        <li><a href="https://www.youtube.com/@mcolo" target="_blank" rel="noopener"><span class="chaine-pastille" aria-hidden="true">YT</span><span><strong>YouTube @mcolo</strong><span>La seconde chaîne</span></span></a></li>
+        <li><a href="https://www.instagram.com/mcolooff/" target="_blank" rel="noopener"><span class="chaine-pastille" aria-hidden="true">IG</span><span><strong>Instagram @mcolooff</strong><span>Les coulisses</span></span></a></li>
+      </ul>
+    </div>
+  </div>
+  <div class="conteneur qui-cabine">
+    <div class="qui-cabine-tete" data-anime>
+      <h3>Dans sa cabine</h3>
+      <p>Ses indispensables sur la route. Aucun partenariat.</p>
+    </div>
+    <div class="cabine-piste" tabindex="0" role="region" aria-label="Le Kit PL de Nicolas, à faire défiler"><ul class="cabine-objets" data-effet="tableau-de-bord">
+      <li class="objet" style="--i:0">
+        <span class="objet-flotte"><figure class="media objet-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/kit/dashcam-640.webp" srcset="/assets/images/kit/dashcam-320.webp 320w, /assets/images/kit/dashcam-640.webp 640w" sizes="(max-width: 760px) 30vw, 132px" alt="" width="640" height="520" loading="lazy" decoding="async">
+  </picture>
+</figure></span>
+        <span class="objet-nom">Dashcam avant et arrière</span>
+      </li><li class="objet" style="--i:1">
+        <span class="objet-flotte"><figure class="media objet-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/kit/gyrophare-640.webp" srcset="/assets/images/kit/gyrophare-320.webp 320w, /assets/images/kit/gyrophare-640.webp 640w" sizes="(max-width: 760px) 30vw, 132px" alt="" width="640" height="494" loading="lazy" decoding="async">
+  </picture>
+</figure></span>
+        <span class="objet-nom">Gyrophare orange</span>
+      </li><li class="objet" style="--i:2">
+        <span class="objet-flotte"><figure class="media objet-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/kit/frontale-640.webp" srcset="/assets/images/kit/frontale-320.webp 320w, /assets/images/kit/frontale-640.webp 640w" sizes="(max-width: 760px) 30vw, 132px" alt="" width="640" height="611" loading="lazy" decoding="async">
+  </picture>
+</figure></span>
+        <span class="objet-nom">Lampe frontale LED</span>
+      </li><li class="objet" style="--i:3">
+        <span class="objet-flotte"><figure class="media objet-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/kit/cafetiere-640.webp" srcset="/assets/images/kit/cafetiere-320.webp 320w, /assets/images/kit/cafetiere-640.webp 640w" sizes="(max-width: 760px) 30vw, 132px" alt="" width="640" height="684" loading="lazy" decoding="async">
+  </picture>
+</figure></span>
+        <span class="objet-nom">Machine à café à dosettes</span>
+      </li><li class="objet" style="--i:4">
+        <span class="objet-flotte"><figure class="media objet-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/kit/ventilateur-640.webp" srcset="/assets/images/kit/ventilateur-320.webp 320w, /assets/images/kit/ventilateur-640.webp 640w" sizes="(max-width: 760px) 30vw, 132px" alt="" width="640" height="689" loading="lazy" decoding="async">
+  </picture>
+</figure></span>
+        <span class="objet-nom">Ventilateur à pince</span>
+      </li><li class="objet" style="--i:5">
+        <span class="objet-flotte"><figure class="media objet-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/kit/station-640.webp" srcset="/assets/images/kit/station-320.webp 320w, /assets/images/kit/station-640.webp 640w" sizes="(max-width: 760px) 30vw, 132px" alt="" width="640" height="662" loading="lazy" decoding="async">
+  </picture>
+</figure></span>
+        <span class="objet-nom">Station d&#39;énergie portable</span>
+      </li><li class="objet" style="--i:6">
+        <span class="objet-flotte"><figure class="media objet-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/kit/aspirateur-640.webp" srcset="/assets/images/kit/aspirateur-320.webp 320w, /assets/images/kit/aspirateur-640.webp 640w" sizes="(max-width: 760px) 30vw, 132px" alt="" width="640" height="627" loading="lazy" decoding="async">
+  </picture>
+</figure></span>
+        <span class="objet-nom">Aspirateur à main</span>
+      </li><li class="objet" style="--i:7">
+        <span class="objet-flotte"><figure class="media objet-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/kit/jerrican-640.webp" srcset="/assets/images/kit/jerrican-320.webp 320w, /assets/images/kit/jerrican-640.webp 640w" sizes="(max-width: 760px) 30vw, 132px" alt="" width="640" height="750" loading="lazy" decoding="async">
+  </picture>
+</figure></span>
+        <span class="objet-nom">Jerrican à robinet</span>
+      </li><li class="objet" style="--i:8">
+        <span class="objet-flotte"><figure class="media objet-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/kit/sweat-640.webp" srcset="/assets/images/kit/sweat-320.webp 320w, /assets/images/kit/sweat-640.webp 640w" sizes="(max-width: 760px) 30vw, 132px" alt="" width="640" height="791" loading="lazy" decoding="async">
+  </picture>
+</figure></span>
+        <span class="objet-nom">Sweat haute visibilité</span>
+      </li>
+    </ul></div>
   </div>
 </section>
 <section class="liste" id="episodes">
   <div class="conteneur liste-tete">
     <h2 data-anime="lignes">Les épisodes précédents</h2>
     <p data-anime>La série DASHCAM raconte ce qui se passe vraiment sur la route : chauffards, solidarité, police, neige et canicule.</p>
+    <div class="convoi-fleches">
+      <button type="button" class="convoi-fleche" data-convoi="-1" aria-label="Épisodes plus récents" aria-controls="convoi-piste"><span aria-hidden="true">←</span></button>
+      <button type="button" class="convoi-fleche" data-convoi="1" aria-label="Épisodes plus anciens" aria-controls="convoi-piste"><span aria-hidden="true">→</span></button>
+    </div>
   </div>
-  <div class="convoi" data-effet="convoi">
-    <div class="convoi-piste" data-galerie tabindex="0" role="region" aria-label="Épisodes précédents, à faire défiler"><ul class="convoi-liste">
-      <li class="carte-video" data-fx="vitesse" data-fx-force="2">
+  <div class="convoi">
+    <div class="convoi-piste" id="convoi-piste" tabindex="0" role="region" aria-label="Épisodes précédents, à faire défiler"><ul class="convoi-liste" data-effet="convoi">
+      <li class="carte-video">
         <a href="/videos?v=JGa-fuqgIc0" data-libelle="Vidéos" data-lecteur="JGa-fuqgIc0">
-          <figure class="media carte-video-media" style="--cadrage:50% 50%">
+          <span class="vignette"><figure class="media carte-video-media" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/videos/nouvelle-dashcam-1280.webp" srcset="/assets/images/videos/nouvelle-dashcam-480.webp 480w, /assets/images/videos/nouvelle-dashcam-960.webp 960w, /assets/images/videos/nouvelle-dashcam-1280.webp 1280w" sizes="(max-width: 760px) 78vw, 30vw" alt="" width="1280" height="720" loading="lazy" decoding="async">
+    <img src="/assets/images/videos/nouvelle-dashcam-1280.webp" srcset="/assets/images/videos/nouvelle-dashcam-480.webp 480w, /assets/images/videos/nouvelle-dashcam-960.webp 960w, /assets/images/videos/nouvelle-dashcam-1280.webp 1280w" sizes="(max-width: 760px) 78vw, 28vw" alt="" width="1280" height="720" loading="lazy" decoding="async">
   </picture>
-</figure>
+</figure><span class="vignette-lecture" aria-hidden="true"><span class="icone-lecture"></span></span></span>
           <span class="carte-video-num mono">Matériel · 07:05</span>
           <span class="carte-video-titre">Ma nouvelle dashcam (Vantrue N4 Pro S)</span>
         </a>
-      </li><li class="carte-video" data-fx="vitesse" data-fx-force="2">
+      </li><li class="carte-video">
         <a href="/videos?v=mysFC-FHMzo" data-libelle="Vidéos" data-lecteur="mysFC-FHMzo">
-          <figure class="media carte-video-media" style="--cadrage:50% 50%">
+          <span class="vignette"><figure class="media carte-video-media" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/videos/dashcam-24-1280.webp" srcset="/assets/images/videos/dashcam-24-480.webp 480w, /assets/images/videos/dashcam-24-960.webp 960w, /assets/images/videos/dashcam-24-1280.webp 1280w" sizes="(max-width: 760px) 78vw, 30vw" alt="" width="1280" height="720" loading="lazy" decoding="async">
+    <img src="/assets/images/videos/dashcam-24-1280.webp" srcset="/assets/images/videos/dashcam-24-480.webp 480w, /assets/images/videos/dashcam-24-960.webp 960w, /assets/images/videos/dashcam-24-1280.webp 1280w" sizes="(max-width: 760px) 78vw, 28vw" alt="" width="1280" height="720" loading="lazy" decoding="async">
   </picture>
-</figure>
+</figure><span class="vignette-lecture" aria-hidden="true"><span class="icone-lecture"></span></span></span>
           <span class="carte-video-num mono">DASHCAM 24 · 16:13</span>
           <span class="carte-video-titre">Police (600 € d&#39;amendes)</span>
         </a>
-      </li><li class="carte-video" data-fx="vitesse" data-fx-force="2">
+      </li><li class="carte-video">
         <a href="/videos?v=regaVC9gRSA" data-libelle="Vidéos" data-lecteur="regaVC9gRSA">
-          <figure class="media carte-video-media" style="--cadrage:50% 50%">
+          <span class="vignette"><figure class="media carte-video-media" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/videos/dashcam-23-1280.webp" srcset="/assets/images/videos/dashcam-23-480.webp 480w, /assets/images/videos/dashcam-23-960.webp 960w, /assets/images/videos/dashcam-23-1280.webp 1280w" sizes="(max-width: 760px) 78vw, 30vw" alt="" width="1280" height="720" loading="lazy" decoding="async">
+    <img src="/assets/images/videos/dashcam-23-1280.webp" srcset="/assets/images/videos/dashcam-23-480.webp 480w, /assets/images/videos/dashcam-23-960.webp 960w, /assets/images/videos/dashcam-23-1280.webp 1280w" sizes="(max-width: 760px) 78vw, 28vw" alt="" width="1280" height="720" loading="lazy" decoding="async">
   </picture>
-</figure>
+</figure><span class="vignette-lecture" aria-hidden="true"><span class="icone-lecture"></span></span></span>
           <span class="carte-video-num mono">DASHCAM 23 · 18:50</span>
           <span class="carte-video-titre">Chasse aux mouches et chauffards</span>
         </a>
-      </li><li class="carte-video" data-fx="vitesse" data-fx-force="2">
+      </li><li class="carte-video">
         <a href="/videos?v=w-2psrlqKQw" data-libelle="Vidéos" data-lecteur="w-2psrlqKQw">
-          <figure class="media carte-video-media" style="--cadrage:50% 50%">
+          <span class="vignette"><figure class="media carte-video-media" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/videos/dashcam-22-1280.webp" srcset="/assets/images/videos/dashcam-22-480.webp 480w, /assets/images/videos/dashcam-22-960.webp 960w, /assets/images/videos/dashcam-22-1280.webp 1280w" sizes="(max-width: 760px) 78vw, 30vw" alt="" width="1280" height="720" loading="lazy" decoding="async">
+    <img src="/assets/images/videos/dashcam-22-1280.webp" srcset="/assets/images/videos/dashcam-22-480.webp 480w, /assets/images/videos/dashcam-22-960.webp 960w, /assets/images/videos/dashcam-22-1280.webp 1280w" sizes="(max-width: 760px) 78vw, 28vw" alt="" width="1280" height="720" loading="lazy" decoding="async">
   </picture>
-</figure>
+</figure><span class="vignette-lecture" aria-hidden="true"><span class="icone-lecture"></span></span></span>
           <span class="carte-video-num mono">DASHCAM 22 · 28:59</span>
           <span class="carte-video-titre">La chaleur sur la route et ses ravages</span>
         </a>
-      </li><li class="carte-video" data-fx="vitesse" data-fx-force="2">
+      </li><li class="carte-video">
         <a href="/videos?v=BOLKyAV_XbM" data-libelle="Vidéos" data-lecteur="BOLKyAV_XbM">
-          <figure class="media carte-video-media" style="--cadrage:50% 50%">
+          <span class="vignette"><figure class="media carte-video-media" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/videos/multivlog-1280.webp" srcset="/assets/images/videos/multivlog-480.webp 480w, /assets/images/videos/multivlog-960.webp 960w, /assets/images/videos/multivlog-1280.webp 1280w" sizes="(max-width: 760px) 78vw, 30vw" alt="" width="1280" height="720" loading="lazy" decoding="async">
+    <img src="/assets/images/videos/multivlog-1280.webp" srcset="/assets/images/videos/multivlog-480.webp 480w, /assets/images/videos/multivlog-960.webp 960w, /assets/images/videos/multivlog-1280.webp 1280w" sizes="(max-width: 760px) 78vw, 28vw" alt="" width="1280" height="720" loading="lazy" decoding="async">
   </picture>
-</figure>
+</figure><span class="vignette-lecture" aria-hidden="true"><span class="icone-lecture"></span></span></span>
           <span class="carte-video-num mono">MultiVlog · 47:21</span>
           <span class="carte-video-titre">Les beaux jours reviennent ! (Dashcam 21, GoPro POV, moto)</span>
         </a>
-      </li><li class="carte-video" data-fx="vitesse" data-fx-force="2">
+      </li><li class="carte-video">
         <a href="/videos?v=WB0VP2kjTZE" data-libelle="Vidéos" data-lecteur="WB0VP2kjTZE">
-          <figure class="media carte-video-media" style="--cadrage:50% 50%">
+          <span class="vignette"><figure class="media carte-video-media" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/videos/dashcam-20-1280.webp" srcset="/assets/images/videos/dashcam-20-480.webp 480w, /assets/images/videos/dashcam-20-960.webp 960w, /assets/images/videos/dashcam-20-1280.webp 1280w" sizes="(max-width: 760px) 78vw, 30vw" alt="" width="1280" height="720" loading="lazy" decoding="async">
+    <img src="/assets/images/videos/dashcam-20-1280.webp" srcset="/assets/images/videos/dashcam-20-480.webp 480w, /assets/images/videos/dashcam-20-960.webp 960w, /assets/images/videos/dashcam-20-1280.webp 1280w" sizes="(max-width: 760px) 78vw, 28vw" alt="" width="1280" height="720" loading="lazy" decoding="async">
   </picture>
-</figure>
+</figure><span class="vignette-lecture" aria-hidden="true"><span class="icone-lecture"></span></span></span>
           <span class="carte-video-num mono">DASHCAM 20 · 13:57</span>
           <span class="carte-video-titre">N4 vol de fret, A4 pas de miracle</span>
         </a>
-      </li><li class="carte-video" data-fx="vitesse" data-fx-force="2">
+      </li><li class="carte-video">
         <a href="/videos?v=5WFDQEoMM98" data-libelle="Vidéos" data-lecteur="5WFDQEoMM98">
-          <figure class="media carte-video-media" style="--cadrage:50% 50%">
+          <span class="vignette"><figure class="media carte-video-media" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/videos/dashcam-19-1280.webp" srcset="/assets/images/videos/dashcam-19-480.webp 480w, /assets/images/videos/dashcam-19-960.webp 960w, /assets/images/videos/dashcam-19-1280.webp 1280w" sizes="(max-width: 760px) 78vw, 30vw" alt="" width="1280" height="720" loading="lazy" decoding="async">
+    <img src="/assets/images/videos/dashcam-19-1280.webp" srcset="/assets/images/videos/dashcam-19-480.webp 480w, /assets/images/videos/dashcam-19-960.webp 960w, /assets/images/videos/dashcam-19-1280.webp 1280w" sizes="(max-width: 760px) 78vw, 28vw" alt="" width="1280" height="720" loading="lazy" decoding="async">
   </picture>
-</figure>
+</figure><span class="vignette-lecture" aria-hidden="true"><span class="icone-lecture"></span></span></span>
           <span class="carte-video-num mono">DASHCAM 19 · 12:04</span>
           <span class="carte-video-titre">Et paf !</span>
         </a>
-      </li><li class="carte-video" data-fx="vitesse" data-fx-force="2">
+      </li><li class="carte-video">
         <a href="/videos?v=m0_OiJhPdBQ" data-libelle="Vidéos" data-lecteur="m0_OiJhPdBQ">
-          <figure class="media carte-video-media" style="--cadrage:50% 50%">
+          <span class="vignette"><figure class="media carte-video-media" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/videos/dashcam-18-1280.webp" srcset="/assets/images/videos/dashcam-18-480.webp 480w, /assets/images/videos/dashcam-18-960.webp 960w, /assets/images/videos/dashcam-18-1280.webp 1280w" sizes="(max-width: 760px) 78vw, 30vw" alt="" width="1280" height="720" loading="lazy" decoding="async">
+    <img src="/assets/images/videos/dashcam-18-1280.webp" srcset="/assets/images/videos/dashcam-18-480.webp 480w, /assets/images/videos/dashcam-18-960.webp 960w, /assets/images/videos/dashcam-18-1280.webp 1280w" sizes="(max-width: 760px) 78vw, 28vw" alt="" width="1280" height="720" loading="lazy" decoding="async">
   </picture>
-</figure>
+</figure><span class="vignette-lecture" aria-hidden="true"><span class="icone-lecture"></span></span></span>
           <span class="carte-video-num mono">DASHCAM 18 · 13:33</span>
           <span class="carte-video-titre">Solidarité sur la route (et égoïsme forcément)</span>
         </a>
-      </li><li class="carte-video" data-fx="vitesse" data-fx-force="2">
+      </li><li class="carte-video">
         <a href="/videos?v=mu0S7phGRxY" data-libelle="Vidéos" data-lecteur="mu0S7phGRxY">
-          <figure class="media carte-video-media" style="--cadrage:50% 50%">
+          <span class="vignette"><figure class="media carte-video-media" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/videos/dashcam-17-1280.webp" srcset="/assets/images/videos/dashcam-17-480.webp 480w, /assets/images/videos/dashcam-17-960.webp 960w, /assets/images/videos/dashcam-17-1280.webp 1280w" sizes="(max-width: 760px) 78vw, 30vw" alt="" width="1280" height="720" loading="lazy" decoding="async">
+    <img src="/assets/images/videos/dashcam-17-1280.webp" srcset="/assets/images/videos/dashcam-17-480.webp 480w, /assets/images/videos/dashcam-17-960.webp 960w, /assets/images/videos/dashcam-17-1280.webp 1280w" sizes="(max-width: 760px) 78vw, 28vw" alt="" width="1280" height="720" loading="lazy" decoding="async">
   </picture>
-</figure>
+</figure><span class="vignette-lecture" aria-hidden="true"><span class="icone-lecture"></span></span></span>
           <span class="carte-video-num mono">DASHCAM 17 · 14:09</span>
           <span class="carte-video-titre">Accidents, courtoisie, bienveillance… (et patience)</span>
         </a>
-      </li><li class="carte-video" data-fx="vitesse" data-fx-force="2">
+      </li><li class="carte-video">
         <a href="/videos?v=lj7YQG1yCTM" data-libelle="Vidéos" data-lecteur="lj7YQG1yCTM">
-          <figure class="media carte-video-media" style="--cadrage:50% 50%">
+          <span class="vignette"><figure class="media carte-video-media" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/videos/dashcam-16-1280.webp" srcset="/assets/images/videos/dashcam-16-480.webp 480w, /assets/images/videos/dashcam-16-960.webp 960w, /assets/images/videos/dashcam-16-1280.webp 1280w" sizes="(max-width: 760px) 78vw, 30vw" alt="" width="1280" height="720" loading="lazy" decoding="async">
+    <img src="/assets/images/videos/dashcam-16-1280.webp" srcset="/assets/images/videos/dashcam-16-480.webp 480w, /assets/images/videos/dashcam-16-960.webp 960w, /assets/images/videos/dashcam-16-1280.webp 1280w" sizes="(max-width: 760px) 78vw, 28vw" alt="" width="1280" height="720" loading="lazy" decoding="async">
   </picture>
-</figure>
+</figure><span class="vignette-lecture" aria-hidden="true"><span class="icone-lecture"></span></span></span>
           <span class="carte-video-num mono">DASHCAM 16 · 10:27</span>
           <span class="carte-video-titre">Glissades !</span>
         </a>
-      </li><li class="carte-video" data-fx="vitesse" data-fx-force="2">
+      </li><li class="carte-video">
         <a href="/videos?v=IxfzxA5nGXQ" data-libelle="Vidéos" data-lecteur="IxfzxA5nGXQ">
-          <figure class="media carte-video-media" style="--cadrage:50% 50%">
+          <span class="vignette"><figure class="media carte-video-media" style="--cadrage:50% 50%">
   <picture>
-    <img src="/assets/images/videos/dashcam-15-1280.webp" srcset="/assets/images/videos/dashcam-15-480.webp 480w, /assets/images/videos/dashcam-15-960.webp 960w, /assets/images/videos/dashcam-15-1280.webp 1280w" sizes="(max-width: 760px) 78vw, 30vw" alt="" width="1280" height="720" loading="lazy" decoding="async">
+    <img src="/assets/images/videos/dashcam-15-1280.webp" srcset="/assets/images/videos/dashcam-15-480.webp 480w, /assets/images/videos/dashcam-15-960.webp 960w, /assets/images/videos/dashcam-15-1280.webp 1280w" sizes="(max-width: 760px) 78vw, 28vw" alt="" width="1280" height="720" loading="lazy" decoding="async">
   </picture>
-</figure>
+</figure><span class="vignette-lecture" aria-hidden="true"><span class="icone-lecture"></span></span></span>
           <span class="carte-video-num mono">DASHCAM 15 · 14:09</span>
           <span class="carte-video-titre">Premières neiges</span>
         </a>
       </li>
+      <li class="carte-video carte-video--tout"><a href="/videos" data-libelle="Vidéos"><strong>Les 24 vidéos</strong><span>Toute la vidéothèque →</span></a></li>
     </ul></div>
+    <div class="convoi-progres" aria-hidden="true"><span data-convoi-progres></span></div>
     <span class="phares" aria-hidden="true" data-effet="phares" data-audit-ignorer></span>
   </div>
-  <p class="conteneur liste-action" data-anime><a href="/videos" class="bouton bouton--contour" data-libelle="Vidéos">Toutes les vidéos</a></p>
 </section>
-<section class="qui" id="qui">
-  <div class="conteneur qui-grille">
-    <div class="qui-visuel" data-effet="portrait">
-      <figure class="media qui-avatar" style="--cadrage:50% 50%">
-  <picture>
-    <img src="/assets/images/avatar-900.webp" srcset="/assets/images/avatar-450.webp 450w, /assets/images/avatar-900.webp 900w" sizes="(max-width: 760px) 60vw, 26vw" alt="Portrait illustré de MColo dans une ambiance néon" width="900" height="900" loading="lazy" decoding="async">
-  </picture>
-</figure>
-      <figure class="media qui-nicolas" style="--cadrage:50% 50%">
-  <picture>
-    <img src="/assets/images/nicolas-800.webp" srcset="/assets/images/nicolas-400.webp 400w, /assets/images/nicolas-800.webp 800w" sizes="(max-width: 760px) 60vw, 24vw" alt="Nicolas, le routier derrière MColoTV" width="800" height="1025" loading="lazy" decoding="async">
-  </picture>
-</figure>
-      <span class="qui-signature" aria-hidden="true"><img src="/assets/images/mcolo-signature-600.webp" alt="" width="300" height="173" loading="lazy"></span>
-    </div>
-    <div class="qui-texte">
-      <p class="surtitre" data-anime>Qui conduit ?</p>
-      <h2 data-anime="lignes">Un routier, un volant, une caméra</h2>
-      <p data-anime>Nicolas, 26 ans, est routier depuis 2024. Il part à la semaine et consacre son temps libre, le week-end, à ce qu&#39;il aime : le jeu vidéo et la création de vidéos.</p>
-      <p class="qui-chaines-titre" data-anime>Ses chaînes</p>
-      <ul class="qui-chaines" data-anime="cascade">
-        <li><a href="https://www.youtube.com/@mcolotv" target="_blank" rel="noopener"><strong>YouTube @mcolotv</strong><span>La chaîne principale</span></a></li>
-        <li><a href="https://www.youtube.com/@mcolo" target="_blank" rel="noopener"><strong>YouTube @mcolo</strong><span>La seconde chaîne</span></a></li>
-        <li><a href="https://www.instagram.com/mcolooff/" target="_blank" rel="noopener"><strong>Instagram @mcolooff</strong><span>Les coulisses</span></a></li>
-      </ul>
+<section class="verdict clair" id="verdict" data-verdict>
+  <div class="conteneur verdict-grille">
+    <figure class="verdict-scene">
+      <svg class="croquis" viewBox="0 0 640 380" role="img" aria-label="Croquis vu du dessus : le camion A roule sur la voie de droite, la voiture B sort de la bretelle d&#39;insertion et se rabat juste devant lui." data-effet="verdict"><defs><marker id="fleche-trajet" viewBox="0 0 10 10" refX="7" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0 L10 5 L0 10 z" fill="#F2F0EB"/></marker></defs>
+<rect x="0" y="0" width="640" height="380" fill="#22252a"/>
+<rect x="0" y="78" width="640" height="172" fill="#36393f"/>
+<polygon points="0,245 600,245 450,307 0,307" fill="#36393f"/>
+<line x1="0" y1="86" x2="640" y2="86" stroke="#F2F0EB" stroke-width="4"/>
+<line x1="0" y1="165" x2="640" y2="165" stroke="#F2F0EB" stroke-width="4" stroke-dasharray="40 46"/>
+<line x1="0" y1="247" x2="560" y2="247" stroke="#F2F0EB" stroke-width="6" stroke-dasharray="18 14"/>
+<line x1="560" y1="247" x2="640" y2="247" stroke="#F2F0EB" stroke-width="4"/>
+<polyline points="0,303 450,303 600,249" fill="none" stroke="#F2F0EB" stroke-width="4"/>
+<g transform="translate(70 338)"><polygon points="-20,-16 20,-16 0,18" fill="#F2F0EB" stroke="#FF3B30" stroke-width="5" stroke-linejoin="round"/></g>
+<path d="M 210 275 L 330 275 C 392 275 404 205 476 205" fill="none" stroke="#F2F0EB" stroke-width="3" stroke-dasharray="7 9" stroke-linecap="round" marker-end="url(#fleche-trajet)" opacity=".75"/>
+<g data-alerte><line x1="146" y1="184" x2="222" y2="184" stroke="#121417" stroke-width="6" stroke-linecap="round"/><line x1="146" y1="226" x2="222" y2="226" stroke="#121417" stroke-width="6" stroke-linecap="round"/></g>
+<g data-camion transform="translate(220 205)"><rect x="0" y="-28" width="150" height="56" rx="5" fill="#E9E6DF"/><rect x="154" y="-28" width="40" height="56" rx="7" fill="#FFA41B"/><rect x="180" y="-22" width="9" height="44" rx="3" fill="#121417" opacity=".55"/><circle cx="75" cy="0" r="20" fill="#111316"/><text data-audit-ignorer x="75" y="10" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="28" font-weight="500" fill="#F2F0EB">A</text></g>
+<g data-voiture transform="translate(424 205)"><rect x="0" y="-20" width="80" height="40" rx="10" fill="#FF3B30"/><rect x="50" y="-16" width="14" height="32" rx="4" fill="#121417" opacity=".45"/><circle cx="28" cy="0" r="19" fill="#111316"/><text data-audit-ignorer x="28" y="10" text-anchor="middle" font-family="JetBrains Mono, monospace" font-size="28" font-weight="500" fill="#F2F0EB">B</text></g>
+<g data-alerte transform="translate(414 146)"><circle r="20" fill="#FFA41B"/><text data-audit-ignorer y="10" text-anchor="middle" font-family="Big Shoulders Display, Arial Narrow, sans-serif" font-size="30" font-weight="800" fill="#111316">!</text></g></svg>
+      <figcaption class="verdict-legende mono">Croquis de la situation · A : le camion · B : la voiture</figcaption>
+    </figure>
+    <div class="verdict-texte">
+      <p class="surtitre" data-anime>Le verdict du bitume</p>
+      <h2 data-anime="lignes">Qui est en tort ?</h2>
+      <p class="verdict-situation" data-anime>Le camion roule sur la voie de droite de l&#39;autoroute. La voiture arrive par la bretelle d&#39;insertion, ne ralentit pas et se rabat juste devant lui. Le camion doit freiner fort.</p>
+      <div class="verdict-choix" role="group" aria-label="Votre verdict">
+        <button type="button" class="reponse" data-reponse="camion" style="--part:0.09"><span class="reponse-barre" aria-hidden="true"></span><span class="reponse-lettre">A</span><span>Le camion</span><span class="reponse-part">9 % des votes</span></button><button type="button" class="reponse" data-reponse="voiture" data-juste style="--part:0.74"><span class="reponse-barre" aria-hidden="true"></span><span class="reponse-lettre">B</span><span>La voiture</span><span class="reponse-part">74 % des votes</span></button><button type="button" class="reponse" data-reponse="deux" style="--part:0.17"><span class="reponse-barre" aria-hidden="true"></span><span class="reponse-lettre">A+B</span><span>Les deux</span><span class="reponse-part">17 % des votes</span></button>
+      </div>
+      <p class="visuellement-cache" role="status" data-verdict-annonce></p>
+      <div class="verdict-resultat">
+        <p class="verdict-titre" data-verdict-titre data-juste="Bonne réponse." data-faux="Pas tout à fait.">Bonne réponse.</p>
+        <p data-verdict-explication>Sur une bretelle d&#39;insertion, c&#39;est à celui qui arrive de céder le passage aux véhicules qui circulent déjà sur l&#39;autoroute (article R421-3 du Code de la route). Le camion peut faciliter l&#39;insertion quand il le peut, mais il a la priorité.</p>
+        <p class="verdict-note mono">Votes simulés : dans la vraie version, ce sont ceux de la communauté.</p>
+        <p class="verdict-liens"><a class="lien-fleche" href="/videos?v=kk7VMr-iAWg" data-libelle="Vidéos" data-lecteur="kk7VMr-iAWg">Les refus de priorité dans DASHCAM 3</a><a href="/cafe-bitume#histoire" class="lien-fleche" data-libelle="Café Bitume">Proposer une situation</a></p>
+      </div>
     </div>
   </div>
 </section>
@@ -313,7 +429,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
 </figure>
   <div class="conteneur cafe-contenu">
     <p class="cafe-enseigne" data-effet="neon"><img src="/assets/images/cafe-enseigne-600.webp" srcset="/assets/images/cafe-enseigne-600.webp 600w, /assets/images/cafe-enseigne-1200.webp 1200w" sizes="(max-width: 760px) 60vw, 300px" alt="Café Bitume" width="300" height="300" loading="lazy"></p>
-    <h2 data-anime="lignes">Vos histoires de route, racontées en vidéo</h2>
+    <h2 class="titre-1" data-anime="mots">Vos histoires de route, racontées en vidéo</h2>
     <p data-anime>Une situation drôle, absurde, dangereuse, touchante, incompréhensible ou sujette à débat ? Raconte-la au Café Bitume : elle sera peut-être racontée en vidéo.</p>
     <p class="cafe-roles-titre" data-anime>Tu étais…</p>
     <ul class="jetons" data-anime="cascade">
@@ -323,139 +439,42 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     <p class="cafe-phrase" data-anime="mots">Parce que chaque route a une histoire.</p>
   </div>
 </section>
-<section class="cabine" id="cabine">
-  <div class="conteneur cabine-tete">
-    <p class="surtitre" data-anime>Kit PL</p>
-    <h2 data-anime="lignes">Dans la cabine</h2>
-    <p data-anime>Mes indispensables sur la route. Il n&#39;y a aucun partenariat.</p>
-  </div>
-  <ul class="conteneur cabine-objets" data-effet="tableau-de-bord">
-    <li class="objet" style="--i:0">
-      <span class="objet-flotte"><figure class="media objet-media" style="--cadrage:50% 50%">
-  <picture>
-    <img src="/assets/images/kit/dashcam-640.webp" srcset="/assets/images/kit/dashcam-320.webp 320w, /assets/images/kit/dashcam-640.webp 640w" sizes="(max-width: 760px) 40vw, 180px" alt="" width="640" height="520" loading="lazy" decoding="async">
-  </picture>
-</figure></span>
-      <span class="objet-nom">Dashcam avant et arrière</span>
-    </li><li class="objet" style="--i:1">
-      <span class="objet-flotte"><figure class="media objet-media" style="--cadrage:50% 50%">
-  <picture>
-    <img src="/assets/images/kit/gyrophare-640.webp" srcset="/assets/images/kit/gyrophare-320.webp 320w, /assets/images/kit/gyrophare-640.webp 640w" sizes="(max-width: 760px) 40vw, 180px" alt="" width="640" height="494" loading="lazy" decoding="async">
-  </picture>
-</figure></span>
-      <span class="objet-nom">Gyrophare orange</span>
-    </li><li class="objet" style="--i:2">
-      <span class="objet-flotte"><figure class="media objet-media" style="--cadrage:50% 50%">
-  <picture>
-    <img src="/assets/images/kit/frontale-640.webp" srcset="/assets/images/kit/frontale-320.webp 320w, /assets/images/kit/frontale-640.webp 640w" sizes="(max-width: 760px) 40vw, 180px" alt="" width="640" height="611" loading="lazy" decoding="async">
-  </picture>
-</figure></span>
-      <span class="objet-nom">Lampe frontale LED</span>
-    </li><li class="objet" style="--i:3">
-      <span class="objet-flotte"><figure class="media objet-media" style="--cadrage:50% 50%">
-  <picture>
-    <img src="/assets/images/kit/cafetiere-640.webp" srcset="/assets/images/kit/cafetiere-320.webp 320w, /assets/images/kit/cafetiere-640.webp 640w" sizes="(max-width: 760px) 40vw, 180px" alt="" width="640" height="684" loading="lazy" decoding="async">
-  </picture>
-</figure></span>
-      <span class="objet-nom">Machine à café à dosettes</span>
-    </li><li class="objet" style="--i:4">
-      <span class="objet-flotte"><figure class="media objet-media" style="--cadrage:50% 50%">
-  <picture>
-    <img src="/assets/images/kit/ventilateur-640.webp" srcset="/assets/images/kit/ventilateur-320.webp 320w, /assets/images/kit/ventilateur-640.webp 640w" sizes="(max-width: 760px) 40vw, 180px" alt="" width="640" height="689" loading="lazy" decoding="async">
-  </picture>
-</figure></span>
-      <span class="objet-nom">Ventilateur à pince</span>
-    </li><li class="objet" style="--i:5">
-      <span class="objet-flotte"><figure class="media objet-media" style="--cadrage:50% 50%">
-  <picture>
-    <img src="/assets/images/kit/station-640.webp" srcset="/assets/images/kit/station-320.webp 320w, /assets/images/kit/station-640.webp 640w" sizes="(max-width: 760px) 40vw, 180px" alt="" width="640" height="662" loading="lazy" decoding="async">
-  </picture>
-</figure></span>
-      <span class="objet-nom">Station d&#39;énergie portable</span>
-    </li><li class="objet" style="--i:6">
-      <span class="objet-flotte"><figure class="media objet-media" style="--cadrage:50% 50%">
-  <picture>
-    <img src="/assets/images/kit/aspirateur-640.webp" srcset="/assets/images/kit/aspirateur-320.webp 320w, /assets/images/kit/aspirateur-640.webp 640w" sizes="(max-width: 760px) 40vw, 180px" alt="" width="640" height="627" loading="lazy" decoding="async">
-  </picture>
-</figure></span>
-      <span class="objet-nom">Aspirateur à main</span>
-    </li><li class="objet" style="--i:7">
-      <span class="objet-flotte"><figure class="media objet-media" style="--cadrage:50% 50%">
-  <picture>
-    <img src="/assets/images/kit/jerrican-640.webp" srcset="/assets/images/kit/jerrican-320.webp 320w, /assets/images/kit/jerrican-640.webp 640w" sizes="(max-width: 760px) 40vw, 180px" alt="" width="640" height="750" loading="lazy" decoding="async">
-  </picture>
-</figure></span>
-      <span class="objet-nom">Jerrican à robinet</span>
-    </li><li class="objet" style="--i:8">
-      <span class="objet-flotte"><figure class="media objet-media" style="--cadrage:50% 50%">
-  <picture>
-    <img src="/assets/images/kit/sweat-640.webp" srcset="/assets/images/kit/sweat-320.webp 320w, /assets/images/kit/sweat-640.webp 640w" sizes="(max-width: 760px) 40vw, 180px" alt="" width="640" height="791" loading="lazy" decoding="async">
-  </picture>
-</figure></span>
-      <span class="objet-nom">Sweat haute visibilité</span>
-    </li>
-  </ul>
-</section>
-<section class="ets clair" id="ets2">
-  <div class="ets-scene" data-fx="plein-ecran" data-fx-depart="inset(18% 22% 18% 22% round 18px)">
-    <div data-collant>
-      <figure class="media ets-media" data-fx-cible style="--cadrage:55% 70%">
-  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/ets/skins-alignes-mobile-640.webp 640w, /assets/images/ets/skins-alignes-mobile-1080.webp 1080w" sizes="100vw">
-    <img src="/assets/images/ets/skins-alignes-1280.webp" srcset="/assets/images/ets/skins-alignes-640.webp 640w, /assets/images/ets/skins-alignes-1280.webp 1280w, /assets/images/ets/skins-alignes-1920.webp 1920w" sizes="100vw" alt="Camions aux skins de MrKalash62 alignés devant un entrepôt, dans Euro Truck Simulator 2" width="1280" height="720" loading="lazy" decoding="async">
+<section class="ets clair univers-jeu" id="ets2">
+  <div class="conteneur">
+    <div class="ets-image">
+      <figure class="media ets-media" data-fx="zoom" data-fx-force="12" style="--cadrage:55% 70%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/ets/skins-alignes-mobile-640.webp 640w, /assets/images/ets/skins-alignes-mobile-1080.webp 1080w" sizes="(max-width: 1340px) 96vw, 1280px">
+    <img src="/assets/images/ets/skins-alignes-1280.webp" srcset="/assets/images/ets/skins-alignes-640.webp 640w, /assets/images/ets/skins-alignes-1280.webp 1280w, /assets/images/ets/skins-alignes-1920.webp 1920w" sizes="(max-width: 1340px) 96vw, 1280px" alt="Camions aux skins de MrKalash62 alignés devant un entrepôt, dans Euro Truck Simulator 2" width="1280" height="720" loading="lazy" decoding="async">
   </picture>
 </figure>
-      <p class="ets-mots" aria-hidden="true" data-audit-ignorer><span data-fx-ecarte="g">La route</span><span data-fx-ecarte="d">continue</span></p>
-      <p class="ets-legende" data-fx-apres>Les skins de MrKalash62, en jeu.</p>
+      <p class="ets-badge"><img src="/assets/images/ets/logo-250.webp" srcset="/assets/images/ets/logo-250.webp 250w, /assets/images/ets/logo-500.webp 500w" sizes="130px" alt="Euro Truck Simulator 2" width="130" height="71" loading="lazy"></p>
     </div>
-  </div>
-  <div class="conteneur ets-bas">
-    <div class="ets-texte">
-      <p class="surtitre" data-anime>Le week-end</p>
-      <h2 data-anime="lignes">Euro Truck Simulator 2</h2>
-      <p data-anime>Les skins de MrKalash62, notre skinneur préféré, les DLC au meilleur prix chez Eneba, les cartes Grand Utopia et les mods de L7CFox.</p>
-      <p data-anime><a href="/euro-truck-simulator-2" class="bouton" data-libelle="ETS2">Le coin ETS2</a></p>
-    </div>
-    <ul class="ets-liens" data-anime="cascade">
-      <li><a href="/euro-truck-simulator-2#skins" class="ets-lien" data-libelle="ETS2"><span class="mono">01</span>Skins</a></li>
-      <li><a href="/euro-truck-simulator-2#dlc" class="ets-lien" data-libelle="ETS2"><span class="mono">02</span>DLC au meilleur prix</a></li>
-      <li><a href="/euro-truck-simulator-2#cartes" class="ets-lien" data-libelle="ETS2"><span class="mono">03</span>Grand Utopia Maps</a></li>
-      <li><a href="/euro-truck-simulator-2#mods" class="ets-lien" data-libelle="ETS2"><span class="mono">04</span>Mods de L7CFox</a></li>
-    </ul>
-  </div>
-</section>
-<section class="communaute" id="communaute">
-  <div class="mots-geants" data-fx="mots-geants" aria-hidden="true" data-ruban data-visuel data-audit-ignorer>
-    <p data-fx-rangee>Dashcam · Vlog · Moto · Café Bitume · ETS2 · Dashcam · Vlog · Moto · Café Bitume · ETS2 ·</p>
-    <p data-fx-rangee data-sens="-1" class="contour">Routier · Bitume · Cabine · Route · Routier · Bitume · Cabine · Route ·</p>
-  </div>
-  <div class="conteneur communaute-grille">
-    <div>
-      <h2 data-anime="lignes">La communauté</h2>
-      <p data-anime>Les vidéos sortent sur YouTube, les coulisses sur Instagram, et les histoires de route arrivent au Café Bitume.</p>
-      <ul class="reseaux-cartes" data-anime="cascade">
-        <li><a href="https://www.youtube.com/@mcolotv" target="_blank" rel="noopener" class="reseau"><span class="mono">YouTube</span><strong>@mcolotv</strong></a></li>
-        <li><a href="https://www.youtube.com/@mcolo" target="_blank" rel="noopener" class="reseau"><span class="mono">YouTube</span><strong>@mcolo</strong></a></li>
-        <li><a href="https://www.instagram.com/mcolooff/" target="_blank" rel="noopener" class="reseau"><span class="mono">Instagram</span><strong>@mcolooff</strong></a></li>
+    <div class="ets-bas">
+      <div class="ets-texte">
+        <p class="surtitre" data-anime>Le week-end</p>
+        <h2 data-anime="lettres">Euro Truck Simulator 2</h2>
+        <p data-anime>Les skins de MrKalash62, notre skinneur préféré, les DLC au meilleur prix chez Eneba, les cartes Grand Utopia et les mods de L7CFox.</p>
+        <p data-anime><a href="/euro-truck-simulator-2" class="bouton" data-libelle="ETS2">Le coin ETS2</a></p>
+      </div>
+      <ul class="ets-liens" data-anime="cascade">
+        <li><a href="/euro-truck-simulator-2#skins" class="ets-lien" data-libelle="ETS2"><span class="mono">01</span>Skins</a></li>
+        <li><a href="/euro-truck-simulator-2#dlc" class="ets-lien" data-libelle="ETS2"><span class="mono">02</span>DLC au meilleur prix</a></li>
+        <li><a href="/euro-truck-simulator-2#cartes" class="ets-lien" data-libelle="ETS2"><span class="mono">03</span>Grand Utopia Maps</a></li>
+        <li><a href="/euro-truck-simulator-2#mods" class="ets-lien" data-libelle="ETS2"><span class="mono">04</span>Mods de L7CFox</a></li>
       </ul>
     </div>
-    <article class="giveaway" data-anime>
-      <figure class="media giveaway-media" style="--cadrage:50% 50%">
-  <picture>
-    <img src="/assets/images/videos/giveaway-1280.webp" srcset="/assets/images/videos/giveaway-480.webp 480w, /assets/images/videos/giveaway-960.webp 960w, /assets/images/videos/giveaway-1280.webp 1280w" sizes="(max-width: 760px) 100vw, 34vw" alt="Miniature de la vidéo du dernier giveaway" width="1280" height="720" loading="lazy" decoding="async">
-  </picture>
-</figure>
-      <h3><span class="mono">Giveaway</span></h3>
-      <p>Aucun giveaway en ce moment. Au dernier, le gagnant a reçu un code pour son portefeuille Steam.</p>
-      <p class="giveaway-code">Code gagné ? Dans Steam : Jeux, puis « Activer un code de porte-monnaie Steam », et colle ton code (format ABCD-1234-EFGH).</p>
-      <p><a href="https://www.youtube.com/watch?v=zNwJdfzXMDs" target="_blank" rel="noopener" class="lien-fleche">Voir la vidéo du dernier giveaway</a></p>
-    </article>
   </div>
 </section>
-<section class="partenaires clair" id="partenaires">
+<section class="partenaires" id="partenaires">
   <div class="conteneur">
     <p class="surtitre" data-anime>Partenaires</p>
-    <h2 data-anime="lignes">Ils roulent avec MColoTV</h2>
+    <h2 class="titre-3" data-anime="mots">Les partenaires de la chaîne</h2>
     <ul class="partenaires-grille" data-anime="cascade">
+      <li class="partenaire partenaire--devenir">
+        <h3>Vous souhaitez devenir partenaire ?</h3>
+        <p>Pour toute opportunité, écrivez à collaboration@mcolotv.fr ou passez par le formulaire.</p>
+        <a href="/contact?sujet=partenariat#ecrire" class="bouton" data-libelle="Contact">Proposer un partenariat</a>
+      </li>
       <li class="partenaire partenaire--eneba">
         <span class="partenaire-logo"><img src="/assets/images/partenaires/eneba-300.webp" alt="Eneba" width="300" height="93" loading="lazy"></span>
         <p>Partenaire officiel de la chaîne : les jeux et les DLC au meilleur prix.</p>
@@ -465,11 +484,6 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
         <span class="partenaire-logo"><img src="/assets/images/partenaires/grand-utopia-300.webp" alt="Grand Utopia" width="300" height="290" loading="lazy"></span>
         <p>Les cartes Grand Utopia pour Euro Truck Simulator 2.</p>
         <a href="https://grandutopia.fr/projets" target="_blank" rel="noopener" class="lien-fleche">Voir les projets</a>
-      </li>
-      <li class="partenaire partenaire--devenir">
-        <h3>Vous souhaitez devenir partenaire ?</h3>
-        <p>Pour toute opportunité, écrivez à collaboration@mcolotv.fr ou passez par le formulaire.</p>
-        <a href="/contact?sujet=partenariat#ecrire" class="bouton" data-libelle="Contact">Proposer un partenariat</a>
       </li>
     </ul>
   </div>
@@ -501,7 +515,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
       <img class="lecteur-image" data-lecteur-image src="/assets/images/videos/dashcam-25-1280.webp" alt="" width="1280" height="720" loading="lazy">
       <button type="button" class="lecteur-lancer" data-lecteur-lancer><span class="icone-lecture" aria-hidden="true"></span>Lancer la vidéo</button>
     </div>
-    <p class="lecteur-pied"><span class="lecteur-note">La vidéo se charge depuis YouTube quand vous lancez la lecture.</span><a class="lien-fleche" data-lecteur-youtube href="https://www.youtube.com/@mcolotv" target="_blank" rel="noopener">Voir sur YouTube</a></p>
+    <p class="lecteur-pied"><span class="lecteur-note">La vidéo se lit depuis YouTube.</span><a class="lien-fleche" data-lecteur-youtube href="https://www.youtube.com/@mcolotv" target="_blank" rel="noopener">Voir sur YouTube</a></p>
   </div>
 </div>
 <script type="application/json" id="donnees-videos">[{"id":"c3GfmHT946M","image":"dashcam-25","numero":"DASHCAM 25","titre":"L'automne et ses dangers (+ République Tchèque)","duree":"20:03"},{"id":"JGa-fuqgIc0","image":"nouvelle-dashcam","numero":"Matériel","titre":"Ma nouvelle dashcam (Vantrue N4 Pro S)","duree":"07:05"},{"id":"mysFC-FHMzo","image":"dashcam-24","numero":"DASHCAM 24","titre":"Police (600 € d'amendes)","duree":"16:13"},{"id":"regaVC9gRSA","image":"dashcam-23","numero":"DASHCAM 23","titre":"Chasse aux mouches et chauffards","duree":"18:50"},{"id":"w-2psrlqKQw","image":"dashcam-22","numero":"DASHCAM 22","titre":"La chaleur sur la route et ses ravages","duree":"28:59"},{"id":"BOLKyAV_XbM","image":"multivlog","numero":"MultiVlog","titre":"Les beaux jours reviennent ! (Dashcam 21, GoPro POV, moto)","duree":"47:21"},{"id":"WB0VP2kjTZE","image":"dashcam-20","numero":"DASHCAM 20","titre":"N4 vol de fret, A4 pas de miracle","duree":"13:57"},{"id":"5WFDQEoMM98","image":"dashcam-19","numero":"DASHCAM 19","titre":"Et paf !","duree":"12:04"},{"id":"m0_OiJhPdBQ","image":"dashcam-18","numero":"DASHCAM 18","titre":"Solidarité sur la route (et égoïsme forcément)","duree":"13:33"},{"id":"mu0S7phGRxY","image":"dashcam-17","numero":"DASHCAM 17","titre":"Accidents, courtoisie, bienveillance… (et patience)","duree":"14:09"},{"id":"lj7YQG1yCTM","image":"dashcam-16","numero":"DASHCAM 16","titre":"Glissades !","duree":"10:27"},{"id":"IxfzxA5nGXQ","image":"dashcam-15","numero":"DASHCAM 15","titre":"Premières neiges","duree":"14:09"},{"id":"AVz97LEC6Aw","image":"dashcam-14","numero":"DASHCAM 14","titre":"Klaxons en folie","duree":""},{"id":"smh1oW-1idc","image":"dashcam-13","numero":"DASHCAM 13","titre":"Partage de la route, ChatGPT et Allemagne","duree":""},{"id":"4BSpF7vDYN4","image":"dashcam-12","numero":"DASHCAM 12","titre":"En mode nocturne, petites rues, truckspotters","duree":""},{"id":"qlliYgXMxYA","image":"dashcam-11","numero":"DASHCAM 11","titre":"La canicule sur la route","duree":""},{"id":"wvMsORfxm5U","image":"dashcam-10","numero":"DASHCAM 10","titre":"Je te demande pardon ?!","duree":""},{"id":"3L4xBBKYovw","image":"dashcam-9","numero":"DASHCAM 9","titre":"Mais t'es pas net ?!","duree":""},{"id":"7rAkB5wNkFw","image":"dashcam-8","numero":"DASHCAM 8","titre":"En mode touriste","duree":""},{"id":"mJRYe6ghPww","image":"dashcam-7","numero":"DASHCAM 7","titre":"Le partage de la route","duree":""},{"id":"P9GrZVUO4yQ","image":"dashcam-6","numero":"DASHCAM 6","titre":"Noël en camion","duree":""},{"id":"UkLk_hXxQVs","image":"dashcam-5","numero":"DASHCAM 5","titre":"Mode aigri","duree":""},{"id":"4upfkOb4M3U","image":"dashcam-4","numero":"DASHCAM 4","titre":"Ah non ça passe pas","duree":""},{"id":"kk7VMr-iAWg","image":"dashcam-3","numero":"DASHCAM 3","titre":"Surprises, refus de priorité, les classiques en camion","duree":""}]</script>
@@ -515,7 +529,7 @@ setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('
     </div>
     <nav aria-label="Sommaire">
       <p class="pied-titre">Sommaire</p>
-      <ul><li><a href="/" data-libelle="Accueil" aria-current="page">Accueil</a></li><li><a href="/videos" data-libelle="Vidéos">Vidéos</a></li><li><a href="/cafe-bitume" data-libelle="Café Bitume">Café Bitume</a></li><li><a href="/euro-truck-simulator-2" data-libelle="ETS2">ETS2</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+      <ul><li><a href="/" data-libelle="Accueil" aria-current="page">Accueil</a></li><li><a href="/videos" data-libelle="Vidéos">Vidéos</a></li><li><a href="/cafe-bitume" data-libelle="Café Bitume">Café Bitume</a></li><li><a href="/euro-truck-simulator-2" data-libelle="ETS2">ETS2</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li><li><a href="/contact?sujet=partenariat#ecrire" data-libelle="Contact">Collaborer</a></li></ul>
     </nav>
     <div>
       <p class="pied-titre">Réseaux</p>
