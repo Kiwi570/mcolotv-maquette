@@ -1,0 +1,22 @@
+{
+  "nom": "MColoTV",
+  "adresse": "https://mcolotv-maquette.vercel.app",
+  "siteActuel": "www.mcolotv.fr",
+  "version": 1,
+  "langues": ["fr"],
+  "navigation": ["accueil", "videos", "cafe-bitume", "euro-truck-simulator-2", "contact"],
+  "couleurs": { "fond": "#111316", "texte": "#F2F0EB", "voile": "#16181C", "ouverture": "#0C0E10", "menu": "#16181C", "theme": "#111316" },
+  "formeVoile": "essuie-glace",
+  "contact": { "email": "contact@mcolotv.fr", "emailCollab": "collaboration@mcolotv.fr" },
+  "reseaux": {
+    "youtube": "https://www.youtube.com/@mcolotv",
+    "youtubeMcolo": "https://www.youtube.com/@mcolo",
+    "instagram": "https://www.instagram.com/mcolooff/",
+    "eneba": "https://www.eneba.com/fr/?af_id=mcolo&utm_medium=infl&utm_source=mcolo",
+    "grandUtopia": "https://grandutopia.fr/projets",
+    "modsL7cfox": "https://sites.google.com/view/l7cfox/mods-euro-truck-simulator-2"
+  },
+  "polices": ["/assets/fonts/big-shoulders-800.woff2", "/assets/fonts/barlow-400.woff2"],
+  "imagePartage": "grok/accueil-ouverture-1280.webp",
+  "curseur": false
+}

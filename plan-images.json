@@ -1,0 +1,778 @@
+[
+ {
+  "source": "recu/logo-clair.png",
+  "nom": "logo",
+  "role": "logo",
+  "largeurs": [
+   240,
+   480
+  ],
+  "alt": "MColoTV"
+ },
+ {
+  "source": "recu/dashcam-25-automne-dangers.jpg",
+  "nom": "videos/dashcam-25",
+  "role": "vignette",
+  "ratio": "16:9",
+  "largeurs": [
+   480,
+   960,
+   1280
+  ],
+  "beaute": 4,
+  "alt": "Miniature de la vidéo"
+ },
+ {
+  "source": "recu/nouvelle-dashcam-vantrue-n4.jpg",
+  "nom": "videos/nouvelle-dashcam",
+  "role": "vignette",
+  "ratio": "16:9",
+  "largeurs": [
+   480,
+   960,
+   1280
+  ],
+  "beaute": 3,
+  "alt": "Miniature de la vidéo"
+ },
+ {
+  "source": "recu/dashcam-24-police-600.jpg",
+  "nom": "videos/dashcam-24",
+  "role": "vignette",
+  "ratio": "16:9",
+  "largeurs": [
+   480,
+   960,
+   1280
+  ],
+  "beaute": 3,
+  "alt": "Miniature de la vidéo"
+ },
+ {
+  "source": "recu/dashcam-23-chasse-mouches.jpg",
+  "nom": "videos/dashcam-23",
+  "role": "vignette",
+  "ratio": "16:9",
+  "largeurs": [
+   480,
+   960,
+   1280
+  ],
+  "beaute": 3,
+  "alt": "Miniature de la vidéo"
+ },
+ {
+  "source": "recu/dashcam-22-chaleur-route.jpg",
+  "nom": "videos/dashcam-22",
+  "role": "vignette",
+  "ratio": "16:9",
+  "largeurs": [
+   480,
+   960,
+   1280
+  ],
+  "beaute": 3,
+  "alt": "Miniature de la vidéo"
+ },
+ {
+  "source": "recu/beaux-jours-reviennent-multivlog.jpg",
+  "nom": "videos/multivlog",
+  "role": "vignette",
+  "ratio": "16:9",
+  "largeurs": [
+   480,
+   960,
+   1280
+  ],
+  "beaute": 3,
+  "alt": "Miniature de la vidéo"
+ },
+ {
+  "source": "recu/dashcam-20-n4-vol.jpg",
+  "nom": "videos/dashcam-20",
+  "role": "vignette",
+  "ratio": "16:9",
+  "largeurs": [
+   480,
+   960,
+   1280
+  ],
+  "beaute": 3,
+  "alt": "Miniature de la vidéo"
+ },
+ {
+  "source": "recu/dashcam-19-paf.jpg",
+  "nom": "videos/dashcam-19",
+  "role": "vignette",
+  "ratio": "16:9",
+  "largeurs": [
+   480,
+   960,
+   1280
+  ],
+  "beaute": 3,
+  "alt": "Miniature de la vidéo"
+ },
+ {
+  "source": "recu/dashcam-18-solidarite-route.jpg",
+  "nom": "videos/dashcam-18",
+  "role": "vignette",
+  "ratio": "16:9",
+  "largeurs": [
+   480,
+   960,
+   1280
+  ],
+  "beaute": 3,
+  "alt": "Miniature de la vidéo"
+ },
+ {
+  "source": "recu/dashcam-17-accidents-courtoisie.jpg",
+  "nom": "videos/dashcam-17",
+  "role": "vignette",
+  "ratio": "16:9",
+  "largeurs": [
+   480,
+   960,
+   1280
+  ],
+  "beaute": 3,
+  "alt": "Miniature de la vidéo"
+ },
+ {
+  "source": "recu/dashcam-16-glissades.jpg",
+  "nom": "videos/dashcam-16",
+  "role": "vignette",
+  "ratio": "16:9",
+  "largeurs": [
+   480,
+   960,
+   1280
+  ],
+  "beaute": 3,
+  "alt": "Miniature de la vidéo"
+ },
+ {
+  "source": "recu/dashcam-15-premieres-neiges.jpg",
+  "nom": "videos/dashcam-15",
+  "role": "vignette",
+  "ratio": "16:9",
+  "largeurs": [
+   480,
+   960,
+   1280
+  ],
+  "beaute": 3,
+  "alt": "Miniature de la vidéo"
+ },
+ {
+  "source": "recu/dashcam-14-klaxons-folie.jpg",
+  "nom": "videos/dashcam-14",
+  "role": "vignette",
+  "ratio": "16:9",
+  "largeurs": [
+   480,
+   960,
+   1280
+  ],
+  "beaute": 3,
+  "alt": "Miniature de la vidéo"
+ },
+ {
+  "source": "recu/dashcam-13-partage-route.jpg",
+  "nom": "videos/dashcam-13",
+  "role": "vignette",
+  "ratio": "16:9",
+  "largeurs": [
+   480,
+   960,
+   1280
+  ],
+  "beaute": 3,
+  "alt": "Miniature de la vidéo"
+ },
+ {
+  "source": "recu/dashcam-12-mode-nocturne.jpg",
+  "nom": "videos/dashcam-12",
+  "role": "vignette",
+  "ratio": "16:9",
+  "largeurs": [
+   480,
+   960,
+   1280
+  ],
+  "beaute": 3,
+  "alt": "Miniature de la vidéo"
+ },
+ {
+  "source": "recu/dashcam-11-canicule-route.jpg",
+  "nom": "videos/dashcam-11",
+  "role": "vignette",
+  "ratio": "16:9",
+  "largeurs": [
+   480,
+   960,
+   1280
+  ],
+  "beaute": 3,
+  "alt": "Miniature de la vidéo"
+ },
+ {
+  "source": "recu/dashcam-10-je-te.jpg",
+  "nom": "videos/dashcam-10",
+  "role": "vignette",
+  "ratio": "16:9",
+  "largeurs": [
+   480,
+   960,
+   1280
+  ],
+  "beaute": 3,
+  "alt": "Miniature de la vidéo"
+ },
+ {
+  "source": "recu/dashcam-9-mais-t.jpg",
+  "nom": "videos/dashcam-9",
+  "role": "vignette",
+  "ratio": "16:9",
+  "largeurs": [
+   480,
+   960,
+   1280
+  ],
+  "beaute": 3,
+  "alt": "Miniature de la vidéo"
+ },
+ {
+  "source": "recu/dashcam-8-mode-touriste.jpg",
+  "nom": "videos/dashcam-8",
+  "role": "vignette",
+  "ratio": "16:9",
+  "largeurs": [
+   480,
+   960,
+   1280
+  ],
+  "beaute": 3,
+  "alt": "Miniature de la vidéo"
+ },
+ {
+  "source": "recu/dashcam-7-partage-route.jpg",
+  "nom": "videos/dashcam-7",
+  "role": "vignette",
+  "ratio": "16:9",
+  "largeurs": [
+   480,
+   960,
+   1280
+  ],
+  "beaute": 3,
+  "alt": "Miniature de la vidéo"
+ },
+ {
+  "source": "recu/dashcam-6-noel-camion.jpg",
+  "nom": "videos/dashcam-6",
+  "role": "vignette",
+  "ratio": "16:9",
+  "largeurs": [
+   480,
+   960,
+   1280
+  ],
+  "beaute": 3,
+  "alt": "Miniature de la vidéo"
+ },
+ {
+  "source": "recu/dashcam-5-mode-aigri.jpg",
+  "nom": "videos/dashcam-5",
+  "role": "vignette",
+  "ratio": "16:9",
+  "largeurs": [
+   480,
+   960,
+   1280
+  ],
+  "beaute": 3,
+  "alt": "Miniature de la vidéo"
+ },
+ {
+  "source": "recu/dashcam-4-ah-non-4.jpg",
+  "nom": "videos/dashcam-4",
+  "role": "vignette",
+  "ratio": "16:9",
+  "largeurs": [
+   480,
+   960,
+   1280
+  ],
+  "beaute": 3,
+  "alt": "Miniature de la vidéo"
+ },
+ {
+  "source": "recu/dashcam-3-surprises-refus.jpg",
+  "nom": "videos/dashcam-3",
+  "role": "vignette",
+  "ratio": "16:9",
+  "largeurs": [
+   480,
+   960,
+   1280
+  ],
+  "beaute": 3,
+  "alt": "Miniature de la vidéo"
+ },
+ {
+  "source": "recu/maxresdefault.jpg",
+  "nom": "videos/giveaway",
+  "role": "vignette",
+  "ratio": "16:9",
+  "largeurs": [
+   480,
+   960,
+   1280
+  ],
+  "beaute": 3,
+  "alt": "Miniature de la vidéo"
+ },
+ {
+  "source": "recu/kit-pl-mcolotv-10.png",
+  "nom": "nicolas",
+  "role": "detoure",
+  "largeurs": [
+   400,
+   800
+  ],
+  "beaute": 4,
+  "alt": "Nicolas, le routier derrière MColoTV"
+ },
+ {
+  "source": "recu/cafe-bitume-mcolotv.png",
+  "nom": "cafe-enseigne",
+  "role": "detoure",
+  "largeurs": [
+   600,
+   1200
+  ],
+  "beaute": 4,
+  "alt": "Enseigne néon Café Bitume"
+ },
+ {
+  "source": "recu/dashcam-4-ah-non.webp",
+  "nom": "mcolo-signature",
+  "role": "detoure",
+  "largeurs": [
+   600,
+   1200
+  ],
+  "beaute": 4,
+  "alt": "Signature néon MColo"
+ },
+ {
+  "source": "recu/kit-pl-mcolotv.png",
+  "nom": "kit/frontale",
+  "role": "detoure",
+  "largeurs": [
+   320,
+   640
+  ],
+  "beaute": 3,
+  "alt": "Lampe frontale LED"
+ },
+ {
+  "source": "recu/kit-pl-mcolotv-2.png",
+  "nom": "kit/aspirateur",
+  "role": "detoure",
+  "largeurs": [
+   320,
+   640
+  ],
+  "beaute": 3,
+  "alt": "Aspirateur à main sans fil"
+ },
+ {
+  "source": "recu/kit-pl-mcolotv-3.png",
+  "nom": "kit/ventilateur",
+  "role": "detoure",
+  "largeurs": [
+   320,
+   640
+  ],
+  "beaute": 3,
+  "alt": "Ventilateur à pince USB"
+ },
+ {
+  "source": "recu/kit-pl-mcolotv-4.png",
+  "nom": "kit/jerrican",
+  "role": "detoure",
+  "largeurs": [
+   320,
+   640
+  ],
+  "beaute": 3,
+  "alt": "Jerrican à robinet"
+ },
+ {
+  "source": "recu/kit-pl-mcolotv-5.png",
+  "nom": "kit/dashcam",
+  "role": "detoure",
+  "largeurs": [
+   320,
+   640
+  ],
+  "beaute": 4,
+  "alt": "Dashcam avant et arrière"
+ },
+ {
+  "source": "recu/kit-pl-mcolotv-6.png",
+  "nom": "kit/gyrophare",
+  "role": "detoure",
+  "largeurs": [
+   320,
+   640
+  ],
+  "beaute": 4,
+  "alt": "Gyrophare orange"
+ },
+ {
+  "source": "recu/kit-pl-mcolotv-7.png",
+  "nom": "kit/cafetiere",
+  "role": "detoure",
+  "largeurs": [
+   320,
+   640
+  ],
+  "beaute": 3,
+  "alt": "Machine à café à dosettes"
+ },
+ {
+  "source": "recu/kit-pl-mcolotv-9.png",
+  "nom": "kit/station",
+  "role": "detoure",
+  "largeurs": [
+   320,
+   640
+  ],
+  "beaute": 3,
+  "alt": "Station d'énergie portable"
+ },
+ {
+  "source": "recu/kit-pl-mcolotv-11.png",
+  "nom": "kit/sweat",
+  "role": "detoure",
+  "largeurs": [
+   320,
+   640
+  ],
+  "beaute": 3,
+  "alt": "Sweat haute visibilité"
+ },
+ {
+  "source": "recu/lancement-site-mcolotv-fr.jpg",
+  "nom": "avatar",
+  "role": "galerie",
+  "ratio": "1:1",
+  "largeurs": [
+   450,
+   900
+  ],
+  "beaute": 4,
+  "alt": "Portrait illustré de MColo, ambiance néon"
+ },
+ {
+  "source": "recu/cafe-bitume-mcolotv-2.png",
+  "nom": "cafe-route-neon",
+  "role": "vignette",
+  "ratio": "16:9",
+  "largeurs": [
+   960,
+   1600
+  ],
+  "mobile": "4:5",
+  "beaute": 3,
+  "alt": "Route de nuit aux reflets roses"
+ },
+ {
+  "source": "recu/skinneur-prefere-vous-propose-3.png",
+  "nom": "ets/skins-alignes",
+  "role": "ouverture",
+  "ratio": "16:9",
+  "largeurs": [
+   640,
+   1280,
+   1920
+  ],
+  "mobile": "4:5",
+  "cadrage": [
+   58,
+   72
+  ],
+  "beaute": 4,
+  "alt": "Camions aux skins de MrKalash62 alignés devant un entrepôt, dans Euro Truck Simulator 2"
+ },
+ {
+  "source": "recu/skinneur-prefere-vous-propose-4.webp",
+  "nom": "ets/skin-gta6",
+  "role": "vignette",
+  "ratio": "4:3",
+  "largeurs": [
+   640,
+   1200
+  ],
+  "beaute": 4,
+  "alt": "Camion au skin GTA 6 sur une route de campagne, dans Euro Truck Simulator 2"
+ },
+ {
+  "source": "recu/skinneur-prefere-vous-propose.jpg",
+  "nom": "ets/legras",
+  "role": "vignette",
+  "ratio": "4:3",
+  "largeurs": [
+   640,
+   1200
+  ],
+  "beaute": 3,
+  "alt": "Remorque Legras Industries garée devant un entrepôt"
+ },
+ {
+  "source": "recu/logo-euro-truck-simulator.png",
+  "nom": "ets/logo",
+  "role": "logo",
+  "largeurs": [
+   250,
+   500
+  ],
+  "alt": "Euro Truck Simulator 2"
+ },
+ {
+  "source": "recu/partenaires-mcolotv.png",
+  "nom": "partenaires/grand-utopia",
+  "role": "logo",
+  "largeurs": [
+   300,
+   600
+  ],
+  "alt": "Grand Utopia"
+ },
+ {
+  "source": "recu/touche-pas-gu.png",
+  "nom": "partenaires/touche-pas-gu",
+  "role": "logo",
+  "largeurs": [
+   300,
+   600
+  ],
+  "alt": "Touche pas à mon GU"
+ },
+ {
+  "source": "recu/dashcam-4-ah-non-3.png",
+  "nom": "partenaires/eneba",
+  "role": "logo",
+  "largeurs": [
+   300,
+   600
+  ],
+  "alt": "Eneba"
+ },
+ {
+  "source": "recu/version-1-18-1.jpg",
+  "nom": "actus/gu-118",
+  "role": "vignette",
+  "ratio": "16:9",
+  "largeurs": [
+   480,
+   960
+  ],
+  "beaute": 3,
+  "alt": "Illustration de l'article"
+ },
+ {
+  "source": "recu/euro-truck-simulator-2.jpg",
+  "nom": "actus/ets2-156",
+  "role": "vignette",
+  "ratio": "16:9",
+  "largeurs": [
+   480,
+   960
+  ],
+  "beaute": 3,
+  "alt": "Illustration de l'article"
+ },
+ {
+  "source": "recu/euro-truck-simulator-2-2.jpg",
+  "nom": "actus/nordic",
+  "role": "vignette",
+  "ratio": "16:9",
+  "largeurs": [
+   480,
+   960
+  ],
+  "beaute": 3,
+  "alt": "Illustration de l'article"
+ },
+ {
+  "source": "recu/mods-utilises-carriere-grece.jpg",
+  "nom": "actus/grece",
+  "role": "vignette",
+  "ratio": "16:9",
+  "largeurs": [
+   480,
+   960
+  ],
+  "beaute": 3,
+  "alt": "Illustration de l'article"
+ },
+ {
+  "source": "recu/ets2-ats-annonces-playstation.jpg",
+  "nom": "actus/consoles",
+  "role": "vignette",
+  "ratio": "16:9",
+  "largeurs": [
+   480,
+   960
+  ],
+  "beaute": 3,
+  "alt": "Illustration de l'article"
+ },
+ {
+  "source": "recu/review-volant-hori-force.jpg",
+  "nom": "actus/volant-hori",
+  "role": "vignette",
+  "ratio": "16:9",
+  "largeurs": [
+   480,
+   960
+  ],
+  "beaute": 3,
+  "alt": "Illustration de l'article"
+ },
+ {
+  "source": "recu/grok/accueil-ouverture.jpg",
+  "source_mobile": "recu/grok/accueil-ouverture-mobile.jpg",
+  "nom": "grok/accueil-ouverture",
+  "role": "ouverture",
+  "ratio": "16:9",
+  "largeurs": [
+   640,
+   1280,
+   1920,
+   2560
+  ],
+  "mobile": "9:16",
+  "zone_texte": "gauche",
+  "page": "accueil",
+  "emplacement": "Ouverture de l'accueil, plein cadre (vue du pare-brise)",
+  "priorite": "Indispensable",
+  "alt": "La route de nuit vue depuis la cabine d'un poids lourd, pare-brise mouillé",
+  "consigne_scene": "View from the seat behind the wheel of a heavy truck cab at night, looking through a large rain-speckled windshield onto an empty motorway: wet asphalt reflecting warm amber lights, a dashed white lane line running toward the vanishing point, distant red tail lights only as soft out-of-focus bokeh, the very bottom edge of the frame is the dark plain dashboard.",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/videos-ouverture.jpg",
+  "nom": "grok/videos-ouverture",
+  "role": "ouverture",
+  "ratio": "4:5",
+  "largeurs": [
+   640,
+   1024,
+   1400
+  ],
+  "page": "videos",
+  "emplacement": "Ouverture de la page Vidéos (image à droite du titre)",
+  "priorite": "Indispensable",
+  "alt": "L'intérieur d'une cabine de camion au crépuscule, une dashcam fixée sous le rétroviseur",
+  "consigne_scene": "Inside a truck cab at dusk, seen from the passenger seat: the empty seat behind the wheel in worn black vinyl, a large plain steering wheel with no badge, a small plain dashcam mounted below the rear-view mirror with a tiny red light, a brushed steel thermos on the dashboard, soft pink evening light over an empty motorway through the windshield, nobody in the cab.",
+  "beaute": 5
+ },
+ {
+  "source": "recu/grok/accueil-cafe.jpg",
+  "nom": "grok/accueil-cafe",
+  "role": "section-fond",
+  "ratio": "16:9",
+  "largeurs": [
+   640,
+   1280,
+   1920
+  ],
+  "mobile": "4:5",
+  "zone_texte": "gauche",
+  "page": "accueil",
+  "emplacement": "Accueil, section Café Bitume (grande image)",
+  "priorite": "Indispensable",
+  "alt": "Un café fumant sur le comptoir d'un relais routier à l'aube",
+  "consigne_scene": "A small roadside truck-stop café counter at dusk: a steaming white paper cup of coffee on a worn zinc counter, rain on the big window behind, blurred shapes of parked plain unmarked trucks outside under orange sodium lights, nobody in the frame.",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/accueil-appel.jpg",
+  "nom": "grok/accueil-appel",
+  "role": "section-fond",
+  "ratio": "16:9",
+  "largeurs": [
+   640,
+   1280,
+   1920,
+   2560
+  ],
+  "mobile": "9:16",
+  "zone_texte": "haut",
+  "page": "accueil",
+  "emplacement": "Accueil, appel final plein cadre",
+  "priorite": "Conseillée",
+  "alt": "Traînées de phares sur un échangeur d'autoroute à l'heure bleue",
+  "consigne_scene": "Long exposure of a wide motorway interchange at blue hour seen from a bridge, amber and red light trails curving into the distance, wet asphalt, no vehicles visible, a thin band of light on the horizon.",
+  "beaute": 5
+ },
+ {
+  "source": "recu/grok/cafe-ouverture.jpg",
+  "nom": "grok/cafe-ouverture",
+  "role": "ouverture",
+  "ratio": "4:5",
+  "largeurs": [
+   640,
+   1024,
+   1400
+  ],
+  "page": "cafe-bitume",
+  "emplacement": "Ouverture de la page Café Bitume (image à droite du titre)",
+  "priorite": "Indispensable",
+  "alt": "Un gobelet de café posé sur le tableau de bord d'un camion au lever du jour",
+  "consigne_scene": "Close-up of a plain white paper cup of coffee resting on the dashboard of a truck cab at dusk, a thin wisp of steam, light condensation on the windshield, the empty road ahead softly blurred in warm low evening sun, plain unbranded dashboard with no text.",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/contact-ouverture.jpg",
+  "nom": "grok/contact-ouverture",
+  "role": "ouverture",
+  "ratio": "4:5",
+  "largeurs": [
+   640,
+   1024,
+   1400
+  ],
+  "page": "contact",
+  "emplacement": "Ouverture de la page Contact (image à droite du titre)",
+  "priorite": "Indispensable",
+  "alt": "Le micro d'une radio CB suspendu au tableau de bord d'une cabine, la nuit",
+  "consigne_scene": "A CB radio handset hanging on its black coiled cable from the dashboard of a truck cab at night, soft amber glow from the dashboard, rain drops on the dark side window behind, a plain unbranded radio with no text and no numbers.",
+  "beaute": 4
+ },
+ {
+  "source": "recu/grok/page-404.jpg",
+  "nom": "grok/page-404",
+  "role": "section-fond",
+  "ratio": "16:9",
+  "largeurs": [
+   640,
+   1280,
+   1920
+  ],
+  "mobile": "4:5",
+  "zone_texte": "gauche",
+  "page": "404",
+  "emplacement": "Page 404, en tête de page",
+  "priorite": "Conseillée",
+  "alt": "Une petite route de campagne qui s'arrête net dans un champ, un plot orange au milieu",
+  "consigne_scene": "A quiet country road at dusk that simply ends in a grassy field, a single orange traffic cone standing alone in the middle of the asphalt, soft mist, a gentle touch of humour, nobody.",
+  "beaute": 5
+ }
+]

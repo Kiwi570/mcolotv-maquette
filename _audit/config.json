@@ -1,0 +1,6 @@
+{
+  "siteActuel": "www.mcolotv.fr",
+  "pagesTypes": ["/", "/videos", "/cafe-bitume", "/euro-truck-simulator-2", "/contact"],
+  "effets": ["essuie-glace", "pluie", "dashcam", "convoi", "phares", "ligne-blanche", "portrait", "neon", "tableau-de-bord", "viseur", "ruban-miniatures", "vapeur", "ticket", "gps", "cb"],
+  "grille": { "dispenses": {} }
+}

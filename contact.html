@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Contact et partenaires : MColoTV</title>
+<meta name="description" content="Écrire à MColo, proposer un partenariat ou une collaboration.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://mcolotv-maquette.vercel.app/contact">
+<style>:root{--fond:#111316;--texte:#F2F0EB;--voile-fond:#16181C;--ouverture-fond:#0C0E10;--menu-fond:#16181C}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/big-shoulders-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#111316">
+<link rel="icon" href="/assets/images/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MColoTV">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Contact et partenaires : MColoTV">
+<meta property="og:description" content="Écrire à MColo, proposer un partenariat ou une collaboration.">
+<meta property="og:url" content="https://mcolotv-maquette.vercel.app/contact">
+<meta property="og:image" content="https://mcolotv-maquette.vercel.app/assets/partage/contact-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Contacter MColoTV">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"MColoTV","alternateName":"MColo","url":"https://mcolotv-maquette.vercel.app/","email":"contact@mcolotv.fr","description":"Les vidéos de MColo, routier à la semaine et vidéaste le week-end : dashcam, vlogs poids lourd, moto et Euro Truck Simulator 2.","sameAs":["https://www.youtube.com/@mcolotv","https://www.youtube.com/@mcolo","https://www.instagram.com/mcolooff/"]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="essuie-glace" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-240.webp" alt="" width="140" height="40"><span data-voile-libelle>Contact</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true" data-gouttiere="#0C0E10">
+  <canvas class="ouverture-pluie" data-effet="pluie-intro"></canvas>
+  <img class="ouverture-logo" src="/assets/images/logo-480.webp" alt="" width="280" height="81" data-ouverture-objet>
+  <p class="ouverture-ligne">Chaque route a une histoire</p>
+</div>
+<div class="balai" aria-hidden="true" data-effet="essuie-glace"><span></span></div>
+<div class="ligne-blanche" aria-hidden="true" data-effet="ligne-blanche" data-audit-ignorer><span class="ligne-blanche-tirets"></span><span class="ligne-blanche-camion"></span></div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" data-libelle="Accueil" aria-label="MColoTV, accueil">
+      <img src="/assets/images/logo-240.webp" srcset="/assets/images/logo-240.webp 240w, /assets/images/logo-480.webp 480w" sizes="140px" alt="" width="140" height="40">
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/videos" data-libelle="Vidéos">Vidéos</a></li><li><a href="/cafe-bitume" data-libelle="Café Bitume">Café Bitume</a></li><li><a href="/euro-truck-simulator-2" data-libelle="ETS2">ETS2</a></li><li><a href="/contact" data-libelle="Contact" aria-current="page">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton bouton--rec" href="https://www.youtube.com/@mcolotv?sub_confirmation=1" target="_blank" rel="noopener"><span class="rec-point" aria-hidden="true"></span>S&#39;abonner</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/videos" class="menu-lien" data-libelle="Vidéos">Vidéos</a></li><li style="--i:2"><a href="/cafe-bitume" class="menu-lien" data-libelle="Café Bitume">Café Bitume</a></li><li style="--i:3"><a href="/euro-truck-simulator-2" class="menu-lien" data-libelle="ETS2">ETS2</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact" aria-current="page">Contact</a></li></ul>
+  <p class="menu-actions"><a class="bouton" href="https://www.youtube.com/@mcolotv?sub_confirmation=1" target="_blank" rel="noopener">S&#39;abonner à MColoTV</a></p>
+  <p class="menu-reseaux"><a href="https://www.youtube.com/@mcolotv" target="_blank" rel="noopener">YouTube @mcolotv</a> <a href="https://www.instagram.com/mcolooff/" target="_blank" rel="noopener">Instagram @mcolooff</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="page-ouverture ouverture-contact" id="debut">
+  <div class="conteneur ouverture-contact-grille">
+    <div class="ouverture-texte">
+      <p class="surtitre" data-anime="gsap"><span class="rec-point" aria-hidden="true"></span>Contact</p>
+      <h1 class="titre-page" data-anime="gsap"><span class="hero-ligne-masque"><span class="hero-ligne">Une idée, une histoire</span></span><span class="hero-ligne-masque"><span class="hero-ligne accent">ou un partenariat ?</span></span></h1>
+      <p class="ouverture-actions" data-anime="gsap"><a class="bouton" href="#ecrire" data-action-principale>Écrire à MColo</a><span class="mono" data-info-cle>Réponse par e-mail</span></p>
+      <dl class="adresses masque-ecran-tres-bas masque-petit" data-anime="gsap">
+        <div><dt class="mono">Pour tout</dt><dd><span class="selection">contact@mcolotv.fr</span> <button type="button" class="copier" data-copier="contact@mcolotv.fr" data-copie="Adresse copiée">Copier l&#39;adresse</button></dd></div>
+        <div><dt class="mono">Pour toute opportunité</dt><dd><span class="selection">collaboration@mcolotv.fr</span> <button type="button" class="copier" data-copier="collaboration@mcolotv.fr" data-copie="Adresse copiée">Copier l&#39;adresse</button></dd></div>
+      </dl>
+    </div>
+    <div class="ouverture-contact-visuel" data-iris-centre data-effet="cb">
+      <figure class="media ouverture-contact-media" data-grok style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/grok/contact-ouverture-1400.webp" srcset="/assets/images/grok/contact-ouverture-640.webp 640w, /assets/images/grok/contact-ouverture-1024.webp 1024w, /assets/images/grok/contact-ouverture-1400.webp 1400w" sizes="(max-width: 760px) 100vw, 40vw" alt="Le micro d&#39;une radio CB suspendu au tableau de bord d&#39;une cabine, la nuit" width="1400" height="1750" fetchpriority="high" loading="eager" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+      <span class="ondes" aria-hidden="true" data-audit-ignorer><i></i><i></i><i></i></span>
+    </div>
+  </div>
+</section>
+<section class="ecrire clair" id="ecrire">
+  <div class="conteneur ecrire-grille">
+    <div>
+      <h2 data-anime="lignes">Écrire à MColo</h2>
+      <form class="formulaire" data-formulaire novalidate data-anime>
+        <div class="champ"><label for="c-sujet">Sujet</label><select id="c-sujet" name="sujet"><option value="partenariat">Partenariat ou collaboration</option><option value="cafe">Café Bitume</option><option value="ets">Euro Truck Simulator 2</option><option value="autre">Autre</option></select></div>
+        <div class="champs-2">
+          <div class="champ"><label for="c-nom">Nom ou pseudo *</label><input id="c-nom" name="nom" required autocomplete="name"></div>
+          <div class="champ"><label for="c-email">E-mail *</label><input id="c-email" name="email" type="email" required autocomplete="email"></div>
+        </div>
+        <div class="champ"><label for="c-message">Message *</label><textarea id="c-message" name="message" rows="5" required></textarea></div>
+        <p class="rgpd">Vos coordonnées servent seulement à vous répondre. Vous pouvez demander leur suppression à contact@mcolotv.fr. <span class="rgpd-lien">Politique de confidentialité : à compléter</span></p>
+        <p><button type="submit" class="bouton">Envoyer</button></p>
+        <p class="message-envoi" data-message-envoi role="status" data-texte="Merci ! Ici, c&#39;est une maquette : rien n&#39;a été envoyé." hidden>Merci ! Ici, c&#39;est une maquette : rien n&#39;a été envoyé.</p>
+      </form>
+    </div>
+    <aside class="contact-cote">
+      <div class="contact-bloc" data-anime>
+        <h3>Partenaires</h3>
+        <p class="bloc-ets-logo bloc-ets-logo--sombre"><img src="/assets/images/partenaires/eneba-300.webp" alt="Eneba" width="200" height="62" loading="lazy"></p>
+        <p>Eneba, partenaire officiel de la chaîne.</p>
+        <p><a href="https://www.eneba.com/fr/?af_id=mcolo&amp;utm_medium=infl&amp;utm_source=mcolo" target="_blank" rel="noopener" class="lien-fleche">eneba.com</a></p>
+      </div>
+      <div class="contact-bloc" data-anime>
+        <h3>Sur les réseaux</h3>
+        <ul class="liste-simple">
+          <li><a href="https://www.youtube.com/@mcolotv" target="_blank" rel="noopener" class="lien-fleche">YouTube @mcolotv</a></li>
+          <li><a href="https://www.youtube.com/@mcolo" target="_blank" rel="noopener" class="lien-fleche">YouTube @mcolo</a></li>
+          <li><a href="https://www.instagram.com/mcolooff/" target="_blank" rel="noopener" class="lien-fleche">Instagram @mcolooff</a></li>
+        </ul>
+      </div>
+      <figure class="contact-avatar" data-anime="rideau"><figure class="media contact-avatar-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/avatar-900.webp" srcset="/assets/images/avatar-450.webp 450w, /assets/images/avatar-900.webp 900w" sizes="(max-width: 760px) 60vw, 20vw" alt="Portrait illustré de MColo dans une ambiance néon" width="900" height="900" loading="lazy" decoding="async">
+  </picture>
+</figure></figure>
+    </aside>
+  </div>
+</section>
+<section class="appel" id="appel">
+  <div class="conteneur appel-grille">
+    <div>
+      <h2 data-anime="lignes">Une anecdote de route ?</h2>
+      <p data-anime>Le Café Bitume est fait pour ça.</p>
+      <p data-anime><a href="/cafe-bitume" class="bouton" data-libelle="Café Bitume">Raconter mon histoire</a></p>
+    </div>
+    <p class="appel-enseigne" data-effet="neon"><img src="/assets/images/cafe-enseigne-600.webp" alt="Café Bitume" width="300" height="300" loading="lazy"></p>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied" data-masque-barre>
+  <div class="pied-route" aria-hidden="true"></div>
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-480.webp" alt="MColoTV" width="210" height="61" loading="lazy">
+      <p>Chaque route a une histoire.</p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p class="pied-titre">Sommaire</p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/videos" data-libelle="Vidéos">Vidéos</a></li><li><a href="/cafe-bitume" data-libelle="Café Bitume">Café Bitume</a></li><li><a href="/euro-truck-simulator-2" data-libelle="ETS2">ETS2</a></li><li><a href="/contact" data-libelle="Contact" aria-current="page">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p class="pied-titre">Réseaux</p>
+      <ul>
+        <li><a href="https://www.youtube.com/@mcolotv" target="_blank" rel="noopener">YouTube @mcolotv</a></li>
+        <li><a href="https://www.youtube.com/@mcolo" target="_blank" rel="noopener">YouTube @mcolo</a></li>
+        <li><a href="https://www.instagram.com/mcolooff/" target="_blank" rel="noopener">Instagram @mcolooff</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="pied-titre">Écrire</p>
+      <p class="pied-mail"><span class="selection">contact@mcolotv.fr</span><br><span class="selection">collaboration@mcolotv.fr</span></p>
+      <p><a href="#haut" data-sans-transition>Retour en haut</a></p>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales : à compléter · Politique de confidentialité : à compléter</p><p>Maquette : les formulaires et la visionneuse sont simulés, rien n&#39;est envoyé.</p><p>© MColoTV</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="/cafe-bitume" data-libelle="Café Bitume">Raconter mon histoire</a>
+  <a class="bouton" href="https://www.youtube.com/@mcolotv?sub_confirmation=1" target="_blank" rel="noopener">S&#39;abonner</a>
+</div>
+</body>
+</html>

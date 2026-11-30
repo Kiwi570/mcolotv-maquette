@@ -1,0 +1,4108 @@
+{
+  "logo": {
+    "nom": "logo",
+    "source": "recu/logo-clair.png",
+    "role": "logo",
+    "alt": "MColoTV",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "1297ada61f0c47e7",
+    "ratio": null,
+    "largeurs": [
+      240,
+      480
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "logo-240.webp",
+      "logo-480.webp"
+    ],
+    "poids": {
+      "logo-240.webp": 9996,
+      "logo-480.webp": 27376
+    },
+    "media": "c.media({ nom: 'logo', alt: \"MColoTV\", sizes: '240px' })"
+  },
+  "videos/dashcam-25": {
+    "nom": "videos/dashcam-25",
+    "source": "recu/dashcam-25-automne-dangers.jpg",
+    "role": "vignette",
+    "alt": "Miniature de la vidéo",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "081b7e3b81fa0590",
+    "ratio": "16:9",
+    "largeurs": [
+      480,
+      960,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "62% 37%",
+    "sujet": {
+      "x": 0.2,
+      "y": 1.1,
+      "l": 94.2,
+      "h": 63.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.24,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.04,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720,
+      "source": [
+        1280,
+        720
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "videos/dashcam-25-480.webp",
+      "videos/dashcam-25-960.webp",
+      "videos/dashcam-25-1280.webp"
+    ],
+    "poids": {
+      "videos/dashcam-25-480.webp": 29182,
+      "videos/dashcam-25-960.webp": 94106,
+      "videos/dashcam-25-1280.webp": 153302
+    },
+    "media": "c.media({ nom: 'videos/dashcam-25', alt: \"Miniature de la vidéo\", cadrage: '62% 37%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '16 / 9' })"
+  },
+  "videos/nouvelle-dashcam": {
+    "nom": "videos/nouvelle-dashcam",
+    "source": "recu/nouvelle-dashcam-vantrue-n4.jpg",
+    "role": "vignette",
+    "alt": "Miniature de la vidéo",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "5950519a213f5031",
+    "ratio": "16:9",
+    "largeurs": [
+      480,
+      960,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "81% 30%",
+    "sujet": {
+      "x": 61.3,
+      "y": 0,
+      "l": 38.7,
+      "h": 74.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.16,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.09,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720,
+      "source": [
+        1280,
+        720
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "videos/nouvelle-dashcam-480.webp",
+      "videos/nouvelle-dashcam-960.webp",
+      "videos/nouvelle-dashcam-1280.webp"
+    ],
+    "poids": {
+      "videos/nouvelle-dashcam-480.webp": 38286,
+      "videos/nouvelle-dashcam-960.webp": 105620,
+      "videos/nouvelle-dashcam-1280.webp": 153854
+    },
+    "media": "c.media({ nom: 'videos/nouvelle-dashcam', alt: \"Miniature de la vidéo\", cadrage: '81% 30%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '16 / 9' })"
+  },
+  "videos/dashcam-24": {
+    "nom": "videos/dashcam-24",
+    "source": "recu/dashcam-24-police-600.jpg",
+    "role": "vignette",
+    "alt": "Miniature de la vidéo",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "df817f5e12ab9e30",
+    "ratio": "16:9",
+    "largeurs": [
+      480,
+      960,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "65% 38%",
+    "sujet": {
+      "x": 20,
+      "y": 0.9,
+      "l": 79.8,
+      "h": 99.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.03,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720,
+      "source": [
+        1280,
+        720
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "videos/dashcam-24-480.webp",
+      "videos/dashcam-24-960.webp",
+      "videos/dashcam-24-1280.webp"
+    ],
+    "poids": {
+      "videos/dashcam-24-480.webp": 29226,
+      "videos/dashcam-24-960.webp": 73226,
+      "videos/dashcam-24-1280.webp": 103416
+    },
+    "media": "c.media({ nom: 'videos/dashcam-24', alt: \"Miniature de la vidéo\", cadrage: '65% 38%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '16 / 9' })"
+  },
+  "videos/dashcam-23": {
+    "nom": "videos/dashcam-23",
+    "source": "recu/dashcam-23-chasse-mouches.jpg",
+    "role": "vignette",
+    "alt": "Miniature de la vidéo",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "e2c47754db90f26a",
+    "ratio": "16:9",
+    "largeurs": [
+      480,
+      960,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "47% 45%",
+    "sujet": {
+      "x": 0,
+      "y": 1.4,
+      "l": 100,
+      "h": 82.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.05,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720,
+      "source": [
+        1280,
+        720
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "videos/dashcam-23-480.webp",
+      "videos/dashcam-23-960.webp",
+      "videos/dashcam-23-1280.webp"
+    ],
+    "poids": {
+      "videos/dashcam-23-480.webp": 32394,
+      "videos/dashcam-23-960.webp": 89938,
+      "videos/dashcam-23-1280.webp": 130592
+    },
+    "media": "c.media({ nom: 'videos/dashcam-23', alt: \"Miniature de la vidéo\", cadrage: '47% 45%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '16 / 9' })"
+  },
+  "videos/dashcam-22": {
+    "nom": "videos/dashcam-22",
+    "source": "recu/dashcam-22-chaleur-route.jpg",
+    "role": "vignette",
+    "alt": "Miniature de la vidéo",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "ab996477703b256c",
+    "ratio": "16:9",
+    "largeurs": [
+      480,
+      960,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "37% 21%",
+    "sujet": {
+      "x": 20.6,
+      "y": 0,
+      "l": 33,
+      "h": 62.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.22,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.11,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.1,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720,
+      "source": [
+        1280,
+        720
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "videos/dashcam-22-480.webp",
+      "videos/dashcam-22-960.webp",
+      "videos/dashcam-22-1280.webp"
+    ],
+    "poids": {
+      "videos/dashcam-22-480.webp": 25452,
+      "videos/dashcam-22-960.webp": 65422,
+      "videos/dashcam-22-1280.webp": 94034
+    },
+    "media": "c.media({ nom: 'videos/dashcam-22', alt: \"Miniature de la vidéo\", cadrage: '37% 21%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '16 / 9' })"
+  },
+  "videos/multivlog": {
+    "nom": "videos/multivlog",
+    "source": "recu/beaux-jours-reviennent-multivlog.jpg",
+    "role": "vignette",
+    "alt": "Miniature de la vidéo",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "c2022b542d007999",
+    "ratio": "16:9",
+    "largeurs": [
+      480,
+      960,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "82% 16%",
+    "sujet": {
+      "x": 74.8,
+      "y": 1.5,
+      "l": 14.5,
+      "h": 34.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.2,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.16,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.15,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720,
+      "source": [
+        1280,
+        720
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "videos/multivlog-480.webp",
+      "videos/multivlog-960.webp",
+      "videos/multivlog-1280.webp"
+    ],
+    "poids": {
+      "videos/multivlog-480.webp": 27306,
+      "videos/multivlog-960.webp": 76452,
+      "videos/multivlog-1280.webp": 115604
+    },
+    "media": "c.media({ nom: 'videos/multivlog', alt: \"Miniature de la vidéo\", cadrage: '82% 16%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '16 / 9' })"
+  },
+  "videos/dashcam-20": {
+    "nom": "videos/dashcam-20",
+    "source": "recu/dashcam-20-n4-vol.jpg",
+    "role": "vignette",
+    "alt": "Miniature de la vidéo",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "fd6a000f52ee9310",
+    "ratio": "16:9",
+    "largeurs": [
+      480,
+      960,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "83% 49%",
+    "sujet": {
+      "x": 70.2,
+      "y": 3.5,
+      "l": 24.6,
+      "h": 96.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.12,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.11,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.01,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720,
+      "source": [
+        1280,
+        720
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "videos/dashcam-20-480.webp",
+      "videos/dashcam-20-960.webp",
+      "videos/dashcam-20-1280.webp"
+    ],
+    "poids": {
+      "videos/dashcam-20-480.webp": 30052,
+      "videos/dashcam-20-960.webp": 81632,
+      "videos/dashcam-20-1280.webp": 116378
+    },
+    "media": "c.media({ nom: 'videos/dashcam-20', alt: \"Miniature de la vidéo\", cadrage: '83% 49%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '16 / 9' })"
+  },
+  "videos/dashcam-19": {
+    "nom": "videos/dashcam-19",
+    "source": "recu/dashcam-19-paf.jpg",
+    "role": "vignette",
+    "alt": "Miniature de la vidéo",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "c239b096c904009e",
+    "ratio": "16:9",
+    "largeurs": [
+      480,
+      960,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "45% 49%",
+    "sujet": {
+      "x": 0.1,
+      "y": 0,
+      "l": 19.4,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.15,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.13,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.04,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720,
+      "source": [
+        1280,
+        720
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "videos/dashcam-19-480.webp",
+      "videos/dashcam-19-960.webp",
+      "videos/dashcam-19-1280.webp"
+    ],
+    "poids": {
+      "videos/dashcam-19-480.webp": 30754,
+      "videos/dashcam-19-960.webp": 105144,
+      "videos/dashcam-19-1280.webp": 162822
+    },
+    "media": "c.media({ nom: 'videos/dashcam-19', alt: \"Miniature de la vidéo\", cadrage: '45% 49%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '16 / 9' })"
+  },
+  "videos/dashcam-18": {
+    "nom": "videos/dashcam-18",
+    "source": "recu/dashcam-18-solidarite-route.jpg",
+    "role": "vignette",
+    "alt": "Miniature de la vidéo",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "b45d7e51b3b9254b",
+    "ratio": "16:9",
+    "largeurs": [
+      480,
+      960,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "45% 37%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 100,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720,
+      "source": [
+        1280,
+        720
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "videos/dashcam-18-480.webp",
+      "videos/dashcam-18-960.webp",
+      "videos/dashcam-18-1280.webp"
+    ],
+    "poids": {
+      "videos/dashcam-18-480.webp": 18934,
+      "videos/dashcam-18-960.webp": 45922,
+      "videos/dashcam-18-1280.webp": 66280
+    },
+    "media": "c.media({ nom: 'videos/dashcam-18', alt: \"Miniature de la vidéo\", cadrage: '45% 37%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '16 / 9' })"
+  },
+  "videos/dashcam-17": {
+    "nom": "videos/dashcam-17",
+    "source": "recu/dashcam-17-accidents-courtoisie.jpg",
+    "role": "vignette",
+    "alt": "Miniature de la vidéo",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "dc751245d64f3328",
+    "ratio": "16:9",
+    "largeurs": [
+      480,
+      960,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "78% 9%",
+    "sujet": {
+      "x": 68.7,
+      "y": 0,
+      "l": 17.6,
+      "h": 41.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.15,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.14,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720,
+      "source": [
+        1280,
+        720
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "videos/dashcam-17-480.webp",
+      "videos/dashcam-17-960.webp",
+      "videos/dashcam-17-1280.webp"
+    ],
+    "poids": {
+      "videos/dashcam-17-480.webp": 34574,
+      "videos/dashcam-17-960.webp": 92252,
+      "videos/dashcam-17-1280.webp": 128220
+    },
+    "media": "c.media({ nom: 'videos/dashcam-17', alt: \"Miniature de la vidéo\", cadrage: '78% 9%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '16 / 9' })"
+  },
+  "videos/dashcam-16": {
+    "nom": "videos/dashcam-16",
+    "source": "recu/dashcam-16-glissades.jpg",
+    "role": "vignette",
+    "alt": "Miniature de la vidéo",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "8da2a69a00261700",
+    "ratio": "16:9",
+    "largeurs": [
+      480,
+      960,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "71% 51%",
+    "sujet": {
+      "x": 46.2,
+      "y": 25.1,
+      "l": 45.2,
+      "h": 74.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.19,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.16,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.04,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720,
+      "source": [
+        1280,
+        720
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "videos/dashcam-16-480.webp",
+      "videos/dashcam-16-960.webp",
+      "videos/dashcam-16-1280.webp"
+    ],
+    "poids": {
+      "videos/dashcam-16-480.webp": 21362,
+      "videos/dashcam-16-960.webp": 53884,
+      "videos/dashcam-16-1280.webp": 76562
+    },
+    "media": "c.media({ nom: 'videos/dashcam-16', alt: \"Miniature de la vidéo\", cadrage: '71% 51%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '16 / 9' })"
+  },
+  "videos/dashcam-15": {
+    "nom": "videos/dashcam-15",
+    "source": "recu/dashcam-15-premieres-neiges.jpg",
+    "role": "vignette",
+    "alt": "Miniature de la vidéo",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "d63c9ee941b455d2",
+    "ratio": "16:9",
+    "largeurs": [
+      480,
+      960,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "90% 14%",
+    "sujet": {
+      "x": 81.3,
+      "y": 0,
+      "l": 17.6,
+      "h": 41.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.19,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.16,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720,
+      "source": [
+        1280,
+        720
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "videos/dashcam-15-480.webp",
+      "videos/dashcam-15-960.webp",
+      "videos/dashcam-15-1280.webp"
+    ],
+    "poids": {
+      "videos/dashcam-15-480.webp": 32470,
+      "videos/dashcam-15-960.webp": 81990,
+      "videos/dashcam-15-1280.webp": 113146
+    },
+    "media": "c.media({ nom: 'videos/dashcam-15', alt: \"Miniature de la vidéo\", cadrage: '90% 14%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '16 / 9' })"
+  },
+  "videos/dashcam-14": {
+    "nom": "videos/dashcam-14",
+    "source": "recu/dashcam-14-klaxons-folie.jpg",
+    "role": "vignette",
+    "alt": "Miniature de la vidéo",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "485f65ad9678cfda",
+    "ratio": "16:9",
+    "largeurs": [
+      480,
+      960,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "34% 55%",
+    "sujet": {
+      "x": 13.1,
+      "y": 41.9,
+      "l": 45.7,
+      "h": 44.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.35,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.24,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.1,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.1,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720,
+      "source": [
+        1280,
+        720
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "videos/dashcam-14-480.webp",
+      "videos/dashcam-14-960.webp",
+      "videos/dashcam-14-1280.webp"
+    ],
+    "poids": {
+      "videos/dashcam-14-480.webp": 21260,
+      "videos/dashcam-14-960.webp": 55018,
+      "videos/dashcam-14-1280.webp": 79644
+    },
+    "media": "c.media({ nom: 'videos/dashcam-14', alt: \"Miniature de la vidéo\", cadrage: '34% 55%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '16 / 9' })"
+  },
+  "videos/dashcam-13": {
+    "nom": "videos/dashcam-13",
+    "source": "recu/dashcam-13-partage-route.jpg",
+    "role": "vignette",
+    "alt": "Miniature de la vidéo",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "0889ddba352ec8e4",
+    "ratio": "16:9",
+    "largeurs": [
+      480,
+      960,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "32% 34%",
+    "sujet": {
+      "x": 2.5,
+      "y": 8.1,
+      "l": 51.6,
+      "h": 90.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.25,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.22,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.02,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720,
+      "source": [
+        1280,
+        720
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "videos/dashcam-13-480.webp",
+      "videos/dashcam-13-960.webp",
+      "videos/dashcam-13-1280.webp"
+    ],
+    "poids": {
+      "videos/dashcam-13-480.webp": 21436,
+      "videos/dashcam-13-960.webp": 61582,
+      "videos/dashcam-13-1280.webp": 90060
+    },
+    "media": "c.media({ nom: 'videos/dashcam-13', alt: \"Miniature de la vidéo\", cadrage: '32% 34%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '16 / 9' })"
+  },
+  "videos/dashcam-12": {
+    "nom": "videos/dashcam-12",
+    "source": "recu/dashcam-12-mode-nocturne.jpg",
+    "role": "vignette",
+    "alt": "Miniature de la vidéo",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "bb35c35ca99f54fc",
+    "ratio": "16:9",
+    "largeurs": [
+      480,
+      960,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "21% 22%",
+    "sujet": {
+      "x": 10,
+      "y": 0,
+      "l": 22.9,
+      "h": 53.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.28,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.23,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.12,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.11,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720,
+      "source": [
+        1280,
+        720
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "videos/dashcam-12-480.webp",
+      "videos/dashcam-12-960.webp",
+      "videos/dashcam-12-1280.webp"
+    ],
+    "poids": {
+      "videos/dashcam-12-480.webp": 29558,
+      "videos/dashcam-12-960.webp": 97690,
+      "videos/dashcam-12-1280.webp": 149834
+    },
+    "media": "c.media({ nom: 'videos/dashcam-12', alt: \"Miniature de la vidéo\", cadrage: '21% 22%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '16 / 9' })"
+  },
+  "videos/dashcam-11": {
+    "nom": "videos/dashcam-11",
+    "source": "recu/dashcam-11-canicule-route.jpg",
+    "role": "vignette",
+    "alt": "Miniature de la vidéo",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "e7741e34691e4368",
+    "ratio": "16:9",
+    "largeurs": [
+      480,
+      960,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "53% 38%",
+    "sujet": {
+      "x": 23.5,
+      "y": 4.1,
+      "l": 51.5,
+      "h": 95.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.08,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.08,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.07,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.05,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720,
+      "source": [
+        1280,
+        720
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "videos/dashcam-11-480.webp",
+      "videos/dashcam-11-960.webp",
+      "videos/dashcam-11-1280.webp"
+    ],
+    "poids": {
+      "videos/dashcam-11-480.webp": 28146,
+      "videos/dashcam-11-960.webp": 72440,
+      "videos/dashcam-11-1280.webp": 104166
+    },
+    "media": "c.media({ nom: 'videos/dashcam-11', alt: \"Miniature de la vidéo\", cadrage: '53% 38%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '16 / 9' })"
+  },
+  "videos/dashcam-10": {
+    "nom": "videos/dashcam-10",
+    "source": "recu/dashcam-10-je-te.jpg",
+    "role": "vignette",
+    "alt": "Miniature de la vidéo",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "e828f159715d2b75",
+    "ratio": "16:9",
+    "largeurs": [
+      480,
+      960,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "78% 40%",
+    "sujet": {
+      "x": 52.6,
+      "y": 0,
+      "l": 47.4,
+      "h": 97.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.25,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.12,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.08,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720,
+      "source": [
+        1280,
+        720
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "videos/dashcam-10-480.webp",
+      "videos/dashcam-10-960.webp",
+      "videos/dashcam-10-1280.webp"
+    ],
+    "poids": {
+      "videos/dashcam-10-480.webp": 20408,
+      "videos/dashcam-10-960.webp": 51398,
+      "videos/dashcam-10-1280.webp": 71382
+    },
+    "media": "c.media({ nom: 'videos/dashcam-10', alt: \"Miniature de la vidéo\", cadrage: '78% 40%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '16 / 9' })"
+  },
+  "videos/dashcam-9": {
+    "nom": "videos/dashcam-9",
+    "source": "recu/dashcam-9-mais-t.jpg",
+    "role": "vignette",
+    "alt": "Miniature de la vidéo",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "e137f81844e67836",
+    "ratio": "16:9",
+    "largeurs": [
+      480,
+      960,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "19% 41%",
+    "sujet": {
+      "x": 1.1,
+      "y": 1.5,
+      "l": 39.6,
+      "h": 97.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.21,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.07,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.07,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720,
+      "source": [
+        1280,
+        720
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "videos/dashcam-9-480.webp",
+      "videos/dashcam-9-960.webp",
+      "videos/dashcam-9-1280.webp"
+    ],
+    "poids": {
+      "videos/dashcam-9-480.webp": 36952,
+      "videos/dashcam-9-960.webp": 118056,
+      "videos/dashcam-9-1280.webp": 180834
+    },
+    "media": "c.media({ nom: 'videos/dashcam-9', alt: \"Miniature de la vidéo\", cadrage: '19% 41%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '16 / 9' })"
+  },
+  "videos/dashcam-8": {
+    "nom": "videos/dashcam-8",
+    "source": "recu/dashcam-8-mode-touriste.jpg",
+    "role": "vignette",
+    "alt": "Miniature de la vidéo",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "c34a08827dce08cd",
+    "ratio": "16:9",
+    "largeurs": [
+      480,
+      960,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "4% 28%",
+    "sujet": {
+      "x": 0.2,
+      "y": 0,
+      "l": 50.9,
+      "h": 100
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.52,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.26,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.06,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720,
+      "source": [
+        1280,
+        720
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "videos/dashcam-8-480.webp",
+      "videos/dashcam-8-960.webp",
+      "videos/dashcam-8-1280.webp"
+    ],
+    "poids": {
+      "videos/dashcam-8-480.webp": 18110,
+      "videos/dashcam-8-960.webp": 43826,
+      "videos/dashcam-8-1280.webp": 60624
+    },
+    "media": "c.media({ nom: 'videos/dashcam-8', alt: \"Miniature de la vidéo\", cadrage: '4% 28%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '16 / 9' })"
+  },
+  "videos/dashcam-7": {
+    "nom": "videos/dashcam-7",
+    "source": "recu/dashcam-7-partage-route.jpg",
+    "role": "vignette",
+    "alt": "Miniature de la vidéo",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "b7869b9ddde03fba",
+    "ratio": "16:9",
+    "largeurs": [
+      480,
+      960,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "94% 32%",
+    "sujet": {
+      "x": 62.7,
+      "y": 0.5,
+      "l": 37.3,
+      "h": 99.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.11,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.07,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720,
+      "source": [
+        1280,
+        720
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "videos/dashcam-7-480.webp",
+      "videos/dashcam-7-960.webp",
+      "videos/dashcam-7-1280.webp"
+    ],
+    "poids": {
+      "videos/dashcam-7-480.webp": 22582,
+      "videos/dashcam-7-960.webp": 62366,
+      "videos/dashcam-7-1280.webp": 89888
+    },
+    "media": "c.media({ nom: 'videos/dashcam-7', alt: \"Miniature de la vidéo\", cadrage: '94% 32%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '16 / 9' })"
+  },
+  "videos/dashcam-6": {
+    "nom": "videos/dashcam-6",
+    "source": "recu/dashcam-6-noel-camion.jpg",
+    "role": "vignette",
+    "alt": "Miniature de la vidéo",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "8e8e357e76502ca5",
+    "ratio": "16:9",
+    "largeurs": [
+      480,
+      960,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "15% 53%",
+    "sujet": {
+      "x": 80.6,
+      "y": 29.1,
+      "l": 16.4,
+      "h": 69.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.27,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.14,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.13,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720,
+      "source": [
+        1280,
+        720
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "compression visible"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "videos/dashcam-6-480.webp",
+      "videos/dashcam-6-960.webp",
+      "videos/dashcam-6-1280.webp"
+    ],
+    "poids": {
+      "videos/dashcam-6-480.webp": 23440,
+      "videos/dashcam-6-960.webp": 57494,
+      "videos/dashcam-6-1280.webp": 81310
+    },
+    "media": "c.media({ nom: 'videos/dashcam-6', alt: \"Miniature de la vidéo\", cadrage: '15% 53%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '16 / 9' })"
+  },
+  "videos/dashcam-5": {
+    "nom": "videos/dashcam-5",
+    "source": "recu/dashcam-5-mode-aigri.jpg",
+    "role": "vignette",
+    "alt": "Miniature de la vidéo",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "e0d53e5f95edddbd",
+    "ratio": "16:9",
+    "largeurs": [
+      480,
+      960,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "56% 41%",
+    "sujet": {
+      "x": 41.7,
+      "y": 11.3,
+      "l": 29.5,
+      "h": 56.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.45,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.39,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.24,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.2,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720,
+      "source": [
+        1280,
+        720
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "compression visible"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "videos/dashcam-5-480.webp",
+      "videos/dashcam-5-960.webp",
+      "videos/dashcam-5-1280.webp"
+    ],
+    "poids": {
+      "videos/dashcam-5-480.webp": 11470,
+      "videos/dashcam-5-960.webp": 26100,
+      "videos/dashcam-5-1280.webp": 36534
+    },
+    "media": "c.media({ nom: 'videos/dashcam-5', alt: \"Miniature de la vidéo\", cadrage: '56% 41%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '16 / 9' })"
+  },
+  "videos/dashcam-4": {
+    "nom": "videos/dashcam-4",
+    "source": "recu/dashcam-4-ah-non-4.jpg",
+    "role": "vignette",
+    "alt": "Miniature de la vidéo",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "0f0e4f64d9fde446",
+    "ratio": "16:9",
+    "largeurs": [
+      480,
+      960,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "86% 23%",
+    "sujet": {
+      "x": 66.4,
+      "y": 0,
+      "l": 33.6,
+      "h": 74.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.23,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.08,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.01,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720,
+      "source": [
+        1280,
+        720
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "videos/dashcam-4-480.webp",
+      "videos/dashcam-4-960.webp",
+      "videos/dashcam-4-1280.webp"
+    ],
+    "poids": {
+      "videos/dashcam-4-480.webp": 30932,
+      "videos/dashcam-4-960.webp": 104526,
+      "videos/dashcam-4-1280.webp": 156274
+    },
+    "media": "c.media({ nom: 'videos/dashcam-4', alt: \"Miniature de la vidéo\", cadrage: '86% 23%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '16 / 9' })"
+  },
+  "videos/dashcam-3": {
+    "nom": "videos/dashcam-3",
+    "source": "recu/dashcam-3-surprises-refus.jpg",
+    "role": "vignette",
+    "alt": "Miniature de la vidéo",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "6f4a3e1eb34606ea",
+    "ratio": "16:9",
+    "largeurs": [
+      480,
+      960,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "72% 41%",
+    "sujet": {
+      "x": 47.3,
+      "y": 11.8,
+      "l": 52.7,
+      "h": 88.2
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.36,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.25,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.05,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.02,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720,
+      "source": [
+        1280,
+        720
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "videos/dashcam-3-480.webp",
+      "videos/dashcam-3-960.webp",
+      "videos/dashcam-3-1280.webp"
+    ],
+    "poids": {
+      "videos/dashcam-3-480.webp": 20466,
+      "videos/dashcam-3-960.webp": 64926,
+      "videos/dashcam-3-1280.webp": 93436
+    },
+    "media": "c.media({ nom: 'videos/dashcam-3', alt: \"Miniature de la vidéo\", cadrage: '72% 41%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '16 / 9' })"
+  },
+  "videos/giveaway": {
+    "nom": "videos/giveaway",
+    "source": "recu/maxresdefault.jpg",
+    "role": "vignette",
+    "alt": "Miniature de la vidéo",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "3a135d79d1affbf3",
+    "ratio": "16:9",
+    "largeurs": [
+      480,
+      960,
+      1280
+    ],
+    "mobile": null,
+    "cadrage": "89% 28%",
+    "sujet": {
+      "x": 67.1,
+      "y": 0,
+      "l": 32.9,
+      "h": 84.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.22,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.13,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.09,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720,
+      "source": [
+        1280,
+        720
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "videos/giveaway-480.webp",
+      "videos/giveaway-960.webp",
+      "videos/giveaway-1280.webp"
+    ],
+    "poids": {
+      "videos/giveaway-480.webp": 40388,
+      "videos/giveaway-960.webp": 125536,
+      "videos/giveaway-1280.webp": 193962
+    },
+    "media": "c.media({ nom: 'videos/giveaway', alt: \"Miniature de la vidéo\", cadrage: '89% 28%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '16 / 9' })"
+  },
+  "nicolas": {
+    "nom": "nicolas",
+    "source": "recu/kit-pl-mcolotv-10.png",
+    "role": "detoure",
+    "alt": "Nicolas, le routier derrière MColoTV",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "77187470ea9dac42",
+    "ratio": null,
+    "largeurs": [
+      400,
+      800
+    ],
+    "mobile": null,
+    "cadrage": "46% 39%",
+    "sujet": {
+      "x": 0,
+      "y": 0,
+      "l": 96.1,
+      "h": 80.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.33,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.25,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.22,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.18,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 843,
+      "height": 1080,
+      "source": [
+        843,
+        1080
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "843 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "nicolas-400.webp",
+      "nicolas-800.webp"
+    ],
+    "poids": {
+      "nicolas-400.webp": 21670,
+      "nicolas-800.webp": 56448
+    },
+    "media": "c.media({ nom: 'nicolas', alt: \"Nicolas, le routier derrière MColoTV\", cadrage: '46% 39%', sizes: '100vw' })"
+  },
+  "cafe-enseigne": {
+    "nom": "cafe-enseigne",
+    "source": "recu/cafe-bitume-mcolotv.png",
+    "role": "detoure",
+    "alt": "Enseigne néon Café Bitume",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "f522eea297fe34ed",
+    "ratio": null,
+    "largeurs": [
+      600,
+      1200
+    ],
+    "mobile": null,
+    "cadrage": "52% 54%",
+    "sujet": {
+      "x": 5.4,
+      "y": 41.6,
+      "l": 74.9,
+      "h": 36.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.82,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.71,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.62,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.52,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 2000,
+      "source": [
+        2000,
+        2000
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "cafe-enseigne-600.webp",
+      "cafe-enseigne-1200.webp"
+    ],
+    "poids": {
+      "cafe-enseigne-600.webp": 80642,
+      "cafe-enseigne-1200.webp": 203152
+    },
+    "media": "c.media({ nom: 'cafe-enseigne', alt: \"Enseigne néon Café Bitume\", cadrage: '52% 54%', sizes: '100vw' })"
+  },
+  "mcolo-signature": {
+    "nom": "mcolo-signature",
+    "source": "recu/dashcam-4-ah-non.webp",
+    "role": "detoure",
+    "alt": "Signature néon MColo",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "189adbe7f2defa21",
+    "ratio": null,
+    "largeurs": [
+      600,
+      1200
+    ],
+    "mobile": null,
+    "cadrage": "46% 50%",
+    "sujet": {
+      "x": 31.2,
+      "y": 39.2,
+      "l": 25.5,
+      "h": 25.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.94,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.92,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.83,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.83,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 2000,
+      "height": 1151,
+      "source": [
+        2000,
+        1151
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "mcolo-signature-600.webp",
+      "mcolo-signature-1200.webp"
+    ],
+    "poids": {
+      "mcolo-signature-600.webp": 24538,
+      "mcolo-signature-1200.webp": 69434
+    },
+    "media": "c.media({ nom: 'mcolo-signature', alt: \"Signature néon MColo\", cadrage: '46% 50%', sizes: '100vw' })"
+  },
+  "kit/frontale": {
+    "nom": "kit/frontale",
+    "source": "recu/kit-pl-mcolotv.png",
+    "role": "detoure",
+    "alt": "Lampe frontale LED",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "33bc892dcf1db05d",
+    "ratio": null,
+    "largeurs": [
+      320,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "47% 37%",
+    "sujet": {
+      "x": 0,
+      "y": 0.8,
+      "l": 93.8,
+      "h": 75.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.22,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.06,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.05,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1500,
+      "height": 1431,
+      "source": [
+        1500,
+        1431
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "kit/frontale-320.webp",
+      "kit/frontale-640.webp"
+    ],
+    "poids": {
+      "kit/frontale-320.webp": 25810,
+      "kit/frontale-640.webp": 73070
+    },
+    "media": "c.media({ nom: 'kit/frontale', alt: \"Lampe frontale LED\", cadrage: '47% 37%', sizes: '100vw' })"
+  },
+  "kit/aspirateur": {
+    "nom": "kit/aspirateur",
+    "source": "recu/kit-pl-mcolotv-2.png",
+    "role": "detoure",
+    "alt": "Aspirateur à main sans fil",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "32f19f1ee32d19dc",
+    "ratio": null,
+    "largeurs": [
+      320,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "47% 49%",
+    "sujet": {
+      "x": 8.4,
+      "y": 35.1,
+      "l": 67.4,
+      "h": 57.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.56,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.54,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.46,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.31,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1466,
+      "height": 1437,
+      "source": [
+        1466,
+        1437
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "kit/aspirateur-320.webp",
+      "kit/aspirateur-640.webp"
+    ],
+    "poids": {
+      "kit/aspirateur-320.webp": 27774,
+      "kit/aspirateur-640.webp": 72050
+    },
+    "media": "c.media({ nom: 'kit/aspirateur', alt: \"Aspirateur à main sans fil\", cadrage: '47% 49%', sizes: '100vw' })"
+  },
+  "kit/ventilateur": {
+    "nom": "kit/ventilateur",
+    "source": "recu/kit-pl-mcolotv-3.png",
+    "role": "detoure",
+    "alt": "Ventilateur à pince USB",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "76e10a248dec54ee",
+    "ratio": null,
+    "largeurs": [
+      320,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "51% 45%",
+    "sujet": {
+      "x": 22.2,
+      "y": 1.5,
+      "l": 73.4,
+      "h": 97.5
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.05,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.01,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1360,
+      "height": 1465,
+      "source": [
+        1360,
+        1465
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "kit/ventilateur-320.webp",
+      "kit/ventilateur-640.webp"
+    ],
+    "poids": {
+      "kit/ventilateur-320.webp": 26648,
+      "kit/ventilateur-640.webp": 66092
+    },
+    "media": "c.media({ nom: 'kit/ventilateur', alt: \"Ventilateur à pince USB\", cadrage: '51% 45%', sizes: '100vw' })"
+  },
+  "kit/jerrican": {
+    "nom": "kit/jerrican",
+    "source": "recu/kit-pl-mcolotv-4.png",
+    "role": "detoure",
+    "alt": "Jerrican à robinet",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "c969a1a391a11a2e",
+    "ratio": null,
+    "largeurs": [
+      320,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "80% 44%",
+    "sujet": {
+      "x": 69.1,
+      "y": 23.5,
+      "l": 22.1,
+      "h": 54.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.93,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.68,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.66,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.39,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 1500,
+      "source": [
+        1280,
+        1500
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "kit/jerrican-320.webp",
+      "kit/jerrican-640.webp"
+    ],
+    "poids": {
+      "kit/jerrican-320.webp": 13234,
+      "kit/jerrican-640.webp": 31850
+    },
+    "media": "c.media({ nom: 'kit/jerrican', alt: \"Jerrican à robinet\", cadrage: '80% 44%', sizes: '100vw' })"
+  },
+  "kit/dashcam": {
+    "nom": "kit/dashcam",
+    "source": "recu/kit-pl-mcolotv-5.png",
+    "role": "detoure",
+    "alt": "Dashcam avant et arrière",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "c30b814c08126a8a",
+    "ratio": null,
+    "largeurs": [
+      320,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "43% 44%",
+    "sujet": {
+      "x": 11.8,
+      "y": 14.7,
+      "l": 73.5,
+      "h": 64.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.12,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.11,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.05,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.04,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1500,
+      "height": 1219,
+      "source": [
+        1500,
+        1219
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "kit/dashcam-320.webp",
+      "kit/dashcam-640.webp"
+    ],
+    "poids": {
+      "kit/dashcam-320.webp": 17462,
+      "kit/dashcam-640.webp": 40808
+    },
+    "media": "c.media({ nom: 'kit/dashcam', alt: \"Dashcam avant et arrière\", cadrage: '43% 44%', sizes: '100vw' })"
+  },
+  "kit/gyrophare": {
+    "nom": "kit/gyrophare",
+    "source": "recu/kit-pl-mcolotv-6.png",
+    "role": "detoure",
+    "alt": "Gyrophare orange",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "e87f722ae88f719f",
+    "ratio": null,
+    "largeurs": [
+      320,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "52% 34%",
+    "sujet": {
+      "x": 33.8,
+      "y": 4.4,
+      "l": 35.3,
+      "h": 70.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.4,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.37,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.33,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.26,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1500,
+      "height": 1157,
+      "source": [
+        1500,
+        1157
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "kit/gyrophare-320.webp",
+      "kit/gyrophare-640.webp"
+    ],
+    "poids": {
+      "kit/gyrophare-320.webp": 13222,
+      "kit/gyrophare-640.webp": 31922
+    },
+    "media": "c.media({ nom: 'kit/gyrophare', alt: \"Gyrophare orange\", cadrage: '52% 34%', sizes: '100vw' })"
+  },
+  "kit/cafetiere": {
+    "nom": "kit/cafetiere",
+    "source": "recu/kit-pl-mcolotv-7.png",
+    "role": "detoure",
+    "alt": "Machine à café à dosettes",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "124493669812d8ee",
+    "ratio": null,
+    "largeurs": [
+      320,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "47% 49%",
+    "sujet": {
+      "x": 9.8,
+      "y": 0.3,
+      "l": 80.4,
+      "h": 98.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.31,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.3,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.23,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.16,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1102,
+      "height": 1178,
+      "source": [
+        1102,
+        1178
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "1102 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "kit/cafetiere-320.webp",
+      "kit/cafetiere-640.webp"
+    ],
+    "poids": {
+      "kit/cafetiere-320.webp": 11876,
+      "kit/cafetiere-640.webp": 27522
+    },
+    "media": "c.media({ nom: 'kit/cafetiere', alt: \"Machine à café à dosettes\", cadrage: '47% 49%', sizes: '100vw' })"
+  },
+  "kit/station": {
+    "nom": "kit/station",
+    "source": "recu/kit-pl-mcolotv-9.png",
+    "role": "detoure",
+    "alt": "Station d'énergie portable",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "f13f5e708dc74922",
+    "ratio": null,
+    "largeurs": [
+      320,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "36% 47%",
+    "sujet": {
+      "x": 13.2,
+      "y": 22.1,
+      "l": 69.1,
+      "h": 50
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.44,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.18,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.16,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.11,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 939,
+      "height": 971,
+      "source": [
+        939,
+        971
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "939 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "kit/station-320.webp",
+      "kit/station-640.webp"
+    ],
+    "poids": {
+      "kit/station-320.webp": 11308,
+      "kit/station-640.webp": 28008
+    },
+    "media": "c.media({ nom: 'kit/station', alt: \"Station d'énergie portable\", cadrage: '36% 47%', sizes: '100vw' })"
+  },
+  "kit/sweat": {
+    "nom": "kit/sweat",
+    "source": "recu/kit-pl-mcolotv-11.png",
+    "role": "detoure",
+    "alt": "Sweat haute visibilité",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "3e49b220894eac4e",
+    "ratio": null,
+    "largeurs": [
+      320,
+      640
+    ],
+    "mobile": null,
+    "cadrage": "51% 24%",
+    "sujet": {
+      "x": 36.8,
+      "y": 4.4,
+      "l": 29.4,
+      "h": 44.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.38,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.36,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.35,
+        "ton": "clair"
+      },
+      {
+        "cote": "haut",
+        "score": 0.25,
+        "ton": "clair"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 679,
+      "height": 839,
+      "source": [
+        679,
+        839
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "679 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "kit/sweat-320.webp",
+      "kit/sweat-640.webp"
+    ],
+    "poids": {
+      "kit/sweat-320.webp": 20532,
+      "kit/sweat-640.webp": 47098
+    },
+    "media": "c.media({ nom: 'kit/sweat', alt: \"Sweat haute visibilité\", cadrage: '51% 24%', sizes: '100vw' })"
+  },
+  "avatar": {
+    "nom": "avatar",
+    "source": "recu/lancement-site-mcolotv-fr.jpg",
+    "role": "galerie",
+    "alt": "Portrait illustré de MColo, ambiance néon",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "beac4cf38fe31b15",
+    "ratio": "1:1",
+    "largeurs": [
+      450,
+      900
+    ],
+    "mobile": null,
+    "cadrage": "39% 60%",
+    "sujet": {
+      "x": 0,
+      "y": 1,
+      "l": 100,
+      "h": 99
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.2,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.12,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 900,
+      "height": 900,
+      "source": [
+        900,
+        900
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "900 px de large"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "avatar-450.webp",
+      "avatar-900.webp"
+    ],
+    "poids": {
+      "avatar-450.webp": 18936,
+      "avatar-900.webp": 41392
+    },
+    "media": "c.media({ nom: 'avatar', alt: \"Portrait illustré de MColo, ambiance néon\", cadrage: '39% 60%', sizes: '(max-width: 760px) 100vw, 50vw', ratio: '1 / 1' })"
+  },
+  "cafe-route-neon": {
+    "nom": "cafe-route-neon",
+    "source": "recu/cafe-bitume-mcolotv-2.png",
+    "role": "vignette",
+    "alt": "Route de nuit aux reflets roses",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "ac20efbdf0952104",
+    "ratio": "16:9",
+    "largeurs": [
+      960,
+      1600
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "71% 51%"
+    },
+    "cadrage": "87% 51%",
+    "sujet": {
+      "x": 79.4,
+      "y": 29.4,
+      "l": 16.2,
+      "h": 44.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.83,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.69,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.61,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.39,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1672,
+      "height": 941,
+      "source": [
+        1672,
+        941
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "cafe-route-neon-960.webp",
+      "cafe-route-neon-1600.webp",
+      "cafe-route-neon-mobile-640.webp",
+      "cafe-route-neon-mobile-1080.webp"
+    ],
+    "poids": {
+      "cafe-route-neon-960.webp": 37656,
+      "cafe-route-neon-1600.webp": 84172,
+      "cafe-route-neon-mobile-640.webp": 38108,
+      "cafe-route-neon-mobile-1080.webp": 71206
+    },
+    "media": "c.media({ nom: 'cafe-route-neon', alt: \"Route de nuit aux reflets roses\", cadrage: '87% 51%', cadrageMobile: '71% 51%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '16 / 9' })"
+  },
+  "ets/skins-alignes": {
+    "nom": "ets/skins-alignes",
+    "source": "recu/skinneur-prefere-vous-propose-3.png",
+    "role": "ouverture",
+    "alt": "Camions aux skins de MrKalash62 alignés devant un entrepôt, dans Euro Truck Simulator 2",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "80aade795545793b",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 72%"
+    },
+    "cadrage": "58% 72%",
+    "sujet": {
+      "x": 0,
+      "y": 48.7,
+      "l": 89.1,
+      "h": 49.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.34,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.1,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.07,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1920,
+      "height": 1080,
+      "source": [
+        1920,
+        1080
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "ets/skins-alignes-640.webp",
+      "ets/skins-alignes-1280.webp",
+      "ets/skins-alignes-1920.webp",
+      "ets/skins-alignes-mobile-640.webp",
+      "ets/skins-alignes-mobile-1080.webp"
+    ],
+    "poids": {
+      "ets/skins-alignes-640.webp": 48918,
+      "ets/skins-alignes-1280.webp": 173972,
+      "ets/skins-alignes-1920.webp": 288814,
+      "ets/skins-alignes-mobile-640.webp": 94502,
+      "ets/skins-alignes-mobile-1080.webp": 197554
+    },
+    "media": "c.media({ nom: 'ets/skins-alignes', alt: \"Camions aux skins de MrKalash62 alignés devant un entrepôt, dans Euro Truck Simulator 2\", cadrage: '58% 72%', cadrageMobile: '50% 72%', sizes: '100vw', priorite: true })"
+  },
+  "ets/skin-gta6": {
+    "nom": "ets/skin-gta6",
+    "source": "recu/skinneur-prefere-vous-propose-4.webp",
+    "role": "vignette",
+    "alt": "Camion au skin GTA 6 sur une route de campagne, dans Euro Truck Simulator 2",
+    "grok": false,
+    "mention": null,
+    "beaute": 4,
+    "empreinte": "cfaedff3e80ea3ad",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      1200
+    ],
+    "mobile": null,
+    "cadrage": "50% 46%",
+    "sujet": {
+      "x": 4.9,
+      "y": 17.7,
+      "l": 76.8,
+      "h": 75.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.18,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.17,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.14,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.08,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 191,
+      "top": 0,
+      "width": 1141,
+      "height": 856,
+      "source": [
+        1522,
+        856
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,05 fois (source de 1141 px après recadrage)"
+    ],
+    "fichiers": [
+      "ets/skin-gta6-640.webp",
+      "ets/skin-gta6-1200.webp"
+    ],
+    "poids": {
+      "ets/skin-gta6-640.webp": 96552,
+      "ets/skin-gta6-1200.webp": 291630
+    },
+    "media": "c.media({ nom: 'ets/skin-gta6', alt: \"Camion au skin GTA 6 sur une route de campagne, dans Euro Truck Simulator 2\", cadrage: '50% 46%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "ets/legras": {
+    "nom": "ets/legras",
+    "source": "recu/skinneur-prefere-vous-propose.jpg",
+    "role": "vignette",
+    "alt": "Remorque Legras Industries garée devant un entrepôt",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "55971d15dd9b0ccc",
+    "ratio": "4:3",
+    "largeurs": [
+      640,
+      1200
+    ],
+    "mobile": null,
+    "cadrage": "50% 62%",
+    "sujet": {
+      "x": 6.3,
+      "y": 21.5,
+      "l": 69.9,
+      "h": 68.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "droite",
+        "score": 0.26,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.17,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.15,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.07,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 130,
+      "top": 0,
+      "width": 1500,
+      "height": 1125,
+      "source": [
+        2000,
+        1125
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "ets/legras-640.webp",
+      "ets/legras-1200.webp"
+    ],
+    "poids": {
+      "ets/legras-640.webp": 56236,
+      "ets/legras-1200.webp": 167244
+    },
+    "media": "c.media({ nom: 'ets/legras', alt: \"Remorque Legras Industries garée devant un entrepôt\", cadrage: '50% 62%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '4 / 3' })"
+  },
+  "ets/logo": {
+    "nom": "ets/logo",
+    "source": "recu/logo-euro-truck-simulator.png",
+    "role": "logo",
+    "alt": "Euro Truck Simulator 2",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "c021201ffb0fd673",
+    "ratio": null,
+    "largeurs": [
+      250,
+      500
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "ets/logo-250.webp",
+      "ets/logo-500.webp"
+    ],
+    "poids": {
+      "ets/logo-250.webp": 13536,
+      "ets/logo-500.webp": 34800
+    },
+    "media": "c.media({ nom: 'ets/logo', alt: \"Euro Truck Simulator 2\", sizes: '240px' })"
+  },
+  "partenaires/grand-utopia": {
+    "nom": "partenaires/grand-utopia",
+    "source": "recu/partenaires-mcolotv.png",
+    "role": "logo",
+    "alt": "Grand Utopia",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "a703b8c5812a5821",
+    "ratio": null,
+    "largeurs": [
+      300,
+      600
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "partenaires/grand-utopia-300.webp",
+      "partenaires/grand-utopia-600.webp"
+    ],
+    "poids": {
+      "partenaires/grand-utopia-300.webp": 14384,
+      "partenaires/grand-utopia-600.webp": 30056
+    },
+    "media": "c.media({ nom: 'partenaires/grand-utopia', alt: \"Grand Utopia\", sizes: '240px' })"
+  },
+  "partenaires/touche-pas-gu": {
+    "nom": "partenaires/touche-pas-gu",
+    "source": "recu/touche-pas-gu.png",
+    "role": "logo",
+    "alt": "Touche pas à mon GU",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "6149014cf6a86d57",
+    "ratio": null,
+    "largeurs": [
+      300,
+      600
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "partenaires/touche-pas-gu-300.webp",
+      "partenaires/touche-pas-gu-600.webp"
+    ],
+    "poids": {
+      "partenaires/touche-pas-gu-300.webp": 26500,
+      "partenaires/touche-pas-gu-600.webp": 64892
+    },
+    "media": "c.media({ nom: 'partenaires/touche-pas-gu', alt: \"Touche pas à mon GU\", sizes: '240px' })"
+  },
+  "partenaires/eneba": {
+    "nom": "partenaires/eneba",
+    "source": "recu/dashcam-4-ah-non-3.png",
+    "role": "logo",
+    "alt": "Eneba",
+    "grok": false,
+    "mention": null,
+    "beaute": null,
+    "empreinte": "5cbce11850474f41",
+    "ratio": null,
+    "largeurs": [
+      300,
+      600
+    ],
+    "mobile": null,
+    "cadrage": null,
+    "sujet": null,
+    "zones_calmes": null,
+    "zone_texte": null,
+    "recadrage": null,
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "partenaires/eneba-300.webp",
+      "partenaires/eneba-600.webp"
+    ],
+    "poids": {
+      "partenaires/eneba-300.webp": 6668,
+      "partenaires/eneba-600.webp": 13530
+    },
+    "media": "c.media({ nom: 'partenaires/eneba', alt: \"Eneba\", sizes: '240px' })"
+  },
+  "actus/gu-118": {
+    "nom": "actus/gu-118",
+    "source": "recu/version-1-18-1.jpg",
+    "role": "vignette",
+    "alt": "Illustration de l'article",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "9ed88b8ee981b60b",
+    "ratio": "16:9",
+    "largeurs": [
+      480,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "67% 91%",
+    "sujet": {
+      "x": 63.8,
+      "y": 83.6,
+      "l": 7,
+      "h": 16.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.49,
+        "ton": "clair"
+      },
+      {
+        "cote": "bas",
+        "score": 0.21,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.2,
+        "ton": "clair"
+      },
+      {
+        "cote": "droite",
+        "score": 0.19,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1920,
+      "height": 1080,
+      "source": [
+        1920,
+        1080
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "actus/gu-118-480.webp",
+      "actus/gu-118-960.webp"
+    ],
+    "poids": {
+      "actus/gu-118-480.webp": 31138,
+      "actus/gu-118-960.webp": 103568
+    },
+    "media": "c.media({ nom: 'actus/gu-118', alt: \"Illustration de l'article\", cadrage: '67% 91%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '16 / 9' })"
+  },
+  "actus/ets2-156": {
+    "nom": "actus/ets2-156",
+    "source": "recu/euro-truck-simulator-2.jpg",
+    "role": "vignette",
+    "alt": "Illustration de l'article",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "875f644bdb3aca8b",
+    "ratio": "16:9",
+    "largeurs": [
+      480,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "46% 47%",
+    "sujet": {
+      "x": 9.3,
+      "y": 18.2,
+      "l": 82.2,
+      "h": 65.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.19,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.06,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.03,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.02,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1920,
+      "height": 1080,
+      "source": [
+        1920,
+        1080
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "actus/ets2-156-480.webp",
+      "actus/ets2-156-960.webp"
+    ],
+    "poids": {
+      "actus/ets2-156-480.webp": 17948,
+      "actus/ets2-156-960.webp": 51976
+    },
+    "media": "c.media({ nom: 'actus/ets2-156', alt: \"Illustration de l'article\", cadrage: '46% 47%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '16 / 9' })"
+  },
+  "actus/nordic": {
+    "nom": "actus/nordic",
+    "source": "recu/euro-truck-simulator-2-2.jpg",
+    "role": "vignette",
+    "alt": "Illustration de l'article",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "c92556f85230b098",
+    "ratio": "16:9",
+    "largeurs": [
+      480,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "57% 59%",
+    "sujet": {
+      "x": 50.7,
+      "y": 46.7,
+      "l": 11.9,
+      "h": 27.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.53,
+        "ton": "clair"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.38,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.31,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.2,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1920,
+      "height": 1080,
+      "source": [
+        1920,
+        1080
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "actus/nordic-480.webp",
+      "actus/nordic-960.webp"
+    ],
+    "poids": {
+      "actus/nordic-480.webp": 26104,
+      "actus/nordic-960.webp": 81438
+    },
+    "media": "c.media({ nom: 'actus/nordic', alt: \"Illustration de l'article\", cadrage: '57% 59%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '16 / 9' })"
+  },
+  "actus/grece": {
+    "nom": "actus/grece",
+    "source": "recu/mods-utilises-carriere-grece.jpg",
+    "role": "vignette",
+    "alt": "Illustration de l'article",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "6014013ca917cfe4",
+    "ratio": "16:9",
+    "largeurs": [
+      480,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "79% 32%",
+    "sujet": {
+      "x": 43,
+      "y": 0,
+      "l": 57,
+      "h": 87.9
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.2,
+        "ton": "moyen"
+      },
+      {
+        "cote": "bas",
+        "score": 0.07,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.01,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1920,
+      "height": 1080,
+      "source": [
+        1920,
+        1080
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "actus/grece-480.webp",
+      "actus/grece-960.webp"
+    ],
+    "poids": {
+      "actus/grece-480.webp": 31934,
+      "actus/grece-960.webp": 90308
+    },
+    "media": "c.media({ nom: 'actus/grece', alt: \"Illustration de l'article\", cadrage: '79% 32%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '16 / 9' })"
+  },
+  "actus/consoles": {
+    "nom": "actus/consoles",
+    "source": "recu/ets2-ats-annonces-playstation.jpg",
+    "role": "vignette",
+    "alt": "Illustration de l'article",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "2de5c3b10c6f5171",
+    "ratio": "16:9",
+    "largeurs": [
+      480,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "43% 46%",
+    "sujet": {
+      "x": 7.4,
+      "y": 35.3,
+      "l": 75,
+      "h": 22.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.87,
+        "ton": "moyen"
+      },
+      {
+        "cote": "haut",
+        "score": 0.74,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.53,
+        "ton": "moyen"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.52,
+        "ton": "moyen"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1920,
+      "height": 1080,
+      "source": [
+        1920,
+        1080
+      ]
+    },
+    "faible": true,
+    "raisons_faible": [
+      "compression visible"
+    ],
+    "avertissements": [],
+    "fichiers": [
+      "actus/consoles-480.webp",
+      "actus/consoles-960.webp"
+    ],
+    "poids": {
+      "actus/consoles-480.webp": 11662,
+      "actus/consoles-960.webp": 30164
+    },
+    "media": "c.media({ nom: 'actus/consoles', alt: \"Illustration de l'article\", cadrage: '43% 46%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '16 / 9' })"
+  },
+  "actus/volant-hori": {
+    "nom": "actus/volant-hori",
+    "source": "recu/review-volant-hori-force.jpg",
+    "role": "vignette",
+    "alt": "Illustration de l'article",
+    "grok": false,
+    "mention": null,
+    "beaute": 3,
+    "empreinte": "d7477386339f2868",
+    "ratio": "16:9",
+    "largeurs": [
+      480,
+      960
+    ],
+    "mobile": null,
+    "cadrage": "60% 28%",
+    "sujet": {
+      "x": 40.7,
+      "y": 3.3,
+      "l": 39.1,
+      "h": 85.1
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.21,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.11,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.09,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.05,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1280,
+      "height": 720,
+      "source": [
+        1280,
+        720
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [],
+    "fichiers": [
+      "actus/volant-hori-480.webp",
+      "actus/volant-hori-960.webp"
+    ],
+    "poids": {
+      "actus/volant-hori-480.webp": 27974,
+      "actus/volant-hori-960.webp": 73248
+    },
+    "media": "c.media({ nom: 'actus/volant-hori', alt: \"Illustration de l'article\", cadrage: '60% 28%', sizes: '(max-width: 760px) 50vw, 25vw', ratio: '16 / 9' })"
+  },
+  "grok/accueil-ouverture": {
+    "nom": "grok/accueil-ouverture",
+    "source": "recu/grok/accueil-ouverture.jpg",
+    "role": "ouverture",
+    "alt": "La route de nuit vue depuis la cabine d'un poids lourd, pare-brise mouillé",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "b913949098ebe41b",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "63% 55%"
+    },
+    "cadrage": "70% 46%",
+    "sujet": {
+      "x": 56.3,
+      "y": 22.2,
+      "l": 34.4,
+      "h": 44.4
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.85,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.81,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.8,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.59,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,43 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/accueil-ouverture-640.webp",
+      "grok/accueil-ouverture-1280.webp",
+      "grok/accueil-ouverture-1920.webp",
+      "grok/accueil-ouverture-2560.webp",
+      "grok/accueil-ouverture-mobile-640.webp",
+      "grok/accueil-ouverture-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/accueil-ouverture-640.webp": 14492,
+      "grok/accueil-ouverture-1280.webp": 70208,
+      "grok/accueil-ouverture-1920.webp": 133336,
+      "grok/accueil-ouverture-2560.webp": 196810,
+      "grok/accueil-ouverture-mobile-640.webp": 53886,
+      "grok/accueil-ouverture-mobile-1080.webp": 127908
+    },
+    "media": "c.media({ nom: 'grok/accueil-ouverture', alt: \"La route de nuit vue depuis la cabine d'un poids lourd, pare-brise mouillé\", cadrage: '70% 46%', cadrageMobile: '63% 55%', sizes: '100vw', priorite: true })"
+  },
+  "grok/videos-ouverture": {
+    "nom": "grok/videos-ouverture",
+    "source": "recu/grok/videos-ouverture.jpg",
+    "role": "ouverture",
+    "alt": "L'intérieur d'une cabine de camion au crépuscule, une dashcam fixée sous le rétroviseur",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "290a30afdc7c7ca2",
+    "ratio": "4:5",
+    "largeurs": [
+      640,
+      1024,
+      1400
+    ],
+    "mobile": null,
+    "cadrage": "41% 29%",
+    "sujet": {
+      "x": 0,
+      "y": 15,
+      "l": 81.8,
+      "h": 37.6
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.89,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.57,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.42,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.27,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,06 fois (source de 1320 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/videos-ouverture-640.webp",
+      "grok/videos-ouverture-1024.webp",
+      "grok/videos-ouverture-1400.webp"
+    ],
+    "poids": {
+      "grok/videos-ouverture-640.webp": 28598,
+      "grok/videos-ouverture-1024.webp": 69934,
+      "grok/videos-ouverture-1400.webp": 108828
+    },
+    "media": "c.media({ nom: 'grok/videos-ouverture', alt: \"L'intérieur d'une cabine de camion au crépuscule, une dashcam fixée sous le rétroviseur\", cadrage: '41% 29%', sizes: '100vw', priorite: true })"
+  },
+  "grok/accueil-cafe": {
+    "nom": "grok/accueil-cafe",
+    "source": "recu/grok/accueil-cafe.jpg",
+    "role": "section-fond",
+    "alt": "Un café fumant sur le comptoir d'un relais routier à l'aube",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "8c590b7b7a5ca8a7",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 47%"
+    },
+    "cadrage": "68% 47%",
+    "sujet": {
+      "x": 50,
+      "y": 5.6,
+      "l": 40.6,
+      "h": 77.8
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.92,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.63,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.48,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.25,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/accueil-cafe-640.webp",
+      "grok/accueil-cafe-1280.webp",
+      "grok/accueil-cafe-1920.webp",
+      "grok/accueil-cafe-mobile-640.webp",
+      "grok/accueil-cafe-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/accueil-cafe-640.webp": 17360,
+      "grok/accueil-cafe-1280.webp": 56164,
+      "grok/accueil-cafe-1920.webp": 95228,
+      "grok/accueil-cafe-mobile-640.webp": 47800,
+      "grok/accueil-cafe-mobile-1080.webp": 92016
+    },
+    "media": "c.media({ nom: 'grok/accueil-cafe', alt: \"Un café fumant sur le comptoir d'un relais routier à l'aube\", cadrage: '68% 47%', cadrageMobile: '50% 47%', sizes: '100vw' })"
+  },
+  "grok/accueil-appel": {
+    "nom": "grok/accueil-appel",
+    "source": "recu/grok/accueil-appel.jpg",
+    "role": "section-fond",
+    "alt": "Traînées de phares sur un échangeur d'autoroute à l'heure bleue",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "cd735b0d815ed258",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920,
+      2560
+    ],
+    "mobile": {
+      "ratio": "9:16",
+      "largeurs": [
+        640
+      ],
+      "cadrage": "50% 58%"
+    },
+    "cadrage": "50% 58%",
+    "sujet": {
+      "x": 12.5,
+      "y": 33.3,
+      "l": 62.5,
+      "h": 50
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.86,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.61,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.57,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.55,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "haut",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "version téléphone sans 1080 px (source trop petite)",
+      "agrandie 1,43 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/accueil-appel-640.webp",
+      "grok/accueil-appel-1280.webp",
+      "grok/accueil-appel-1920.webp",
+      "grok/accueil-appel-2560.webp",
+      "grok/accueil-appel-mobile-640.webp"
+    ],
+    "poids": {
+      "grok/accueil-appel-640.webp": 18648,
+      "grok/accueil-appel-1280.webp": 71248,
+      "grok/accueil-appel-1920.webp": 138330,
+      "grok/accueil-appel-2560.webp": 201396,
+      "grok/accueil-appel-mobile-640.webp": 50970
+    },
+    "media": "c.media({ nom: 'grok/accueil-appel', alt: \"Traînées de phares sur un échangeur d'autoroute à l'heure bleue\", cadrage: '50% 58%', cadrageMobile: '50% 58%', sizes: '100vw' })"
+  },
+  "grok/cafe-ouverture": {
+    "nom": "grok/cafe-ouverture",
+    "source": "recu/grok/cafe-ouverture.jpg",
+    "role": "ouverture",
+    "alt": "Un gobelet de café posé sur le tableau de bord d'un camion au lever du jour",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "44d209caf8b8b872",
+    "ratio": "4:5",
+    "largeurs": [
+      640,
+      1024,
+      1400
+    ],
+    "mobile": null,
+    "cadrage": "70% 42%",
+    "sujet": {
+      "x": 22.7,
+      "y": 7.6,
+      "l": 72.7,
+      "h": 86.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "gauche",
+        "score": 0.6,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.6,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.53,
+        "ton": "moyen"
+      },
+      {
+        "cote": "droite",
+        "score": 0.35,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,06 fois (source de 1320 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/cafe-ouverture-640.webp",
+      "grok/cafe-ouverture-1024.webp",
+      "grok/cafe-ouverture-1400.webp"
+    ],
+    "poids": {
+      "grok/cafe-ouverture-640.webp": 27716,
+      "grok/cafe-ouverture-1024.webp": 61676,
+      "grok/cafe-ouverture-1400.webp": 94870
+    },
+    "media": "c.media({ nom: 'grok/cafe-ouverture', alt: \"Un gobelet de café posé sur le tableau de bord d'un camion au lever du jour\", cadrage: '70% 42%', sizes: '100vw', priorite: true })"
+  },
+  "grok/contact-ouverture": {
+    "nom": "grok/contact-ouverture",
+    "source": "recu/grok/contact-ouverture.jpg",
+    "role": "ouverture",
+    "alt": "Le micro d'une radio CB suspendu au tableau de bord d'une cabine, la nuit",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 4,
+    "empreinte": "d8ed0889f4d4a758",
+    "ratio": "4:5",
+    "largeurs": [
+      640,
+      1024,
+      1400
+    ],
+    "mobile": null,
+    "cadrage": "55% 56%",
+    "sujet": {
+      "x": 13.6,
+      "y": 36.3,
+      "l": 81.8,
+      "h": 33.7
+    },
+    "zones_calmes": [
+      {
+        "cote": "haut",
+        "score": 0.86,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.64,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.56,
+        "ton": "sombre"
+      },
+      {
+        "cote": "bas",
+        "score": 0.55,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": null,
+    "recadrage": {
+      "left": 0,
+      "top": 330,
+      "width": 1320,
+      "height": 1650,
+      "source": [
+        1320,
+        1980
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,06 fois (source de 1320 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/contact-ouverture-640.webp",
+      "grok/contact-ouverture-1024.webp",
+      "grok/contact-ouverture-1400.webp"
+    ],
+    "poids": {
+      "grok/contact-ouverture-640.webp": 65456,
+      "grok/contact-ouverture-1024.webp": 138602,
+      "grok/contact-ouverture-1400.webp": 201904
+    },
+    "media": "c.media({ nom: 'grok/contact-ouverture', alt: \"Le micro d'une radio CB suspendu au tableau de bord d'une cabine, la nuit\", cadrage: '55% 56%', sizes: '100vw', priorite: true })"
+  },
+  "grok/page-404": {
+    "nom": "grok/page-404",
+    "source": "recu/grok/page-404.jpg",
+    "role": "section-fond",
+    "alt": "Une petite route de campagne qui s'arrête net dans un champ, un plot orange au milieu",
+    "grok": true,
+    "mention": "Illustration générée",
+    "beaute": 5,
+    "empreinte": "a65c8fd4ad867c57",
+    "ratio": "16:9",
+    "largeurs": [
+      640,
+      1280,
+      1920
+    ],
+    "mobile": {
+      "ratio": "4:5",
+      "largeurs": [
+        640,
+        1080
+      ],
+      "cadrage": "50% 21%"
+    },
+    "cadrage": "40% 21%",
+    "sujet": {
+      "x": 9.4,
+      "y": 0,
+      "l": 81.3,
+      "h": 83.3
+    },
+    "zones_calmes": [
+      {
+        "cote": "bas",
+        "score": 0.57,
+        "ton": "sombre"
+      },
+      {
+        "cote": "droite",
+        "score": 0.48,
+        "ton": "sombre"
+      },
+      {
+        "cote": "gauche",
+        "score": 0.37,
+        "ton": "sombre"
+      },
+      {
+        "cote": "haut",
+        "score": 0.35,
+        "ton": "sombre"
+      }
+    ],
+    "zone_texte": "gauche",
+    "recadrage": {
+      "left": 0,
+      "top": 0,
+      "width": 1792,
+      "height": 1008,
+      "source": [
+        1792,
+        1008
+      ]
+    },
+    "faible": false,
+    "raisons_faible": [],
+    "avertissements": [
+      "agrandie 1,07 fois (source de 1792 px après recadrage)"
+    ],
+    "fichiers": [
+      "grok/page-404-640.webp",
+      "grok/page-404-1280.webp",
+      "grok/page-404-1920.webp",
+      "grok/page-404-mobile-640.webp",
+      "grok/page-404-mobile-1080.webp"
+    ],
+    "poids": {
+      "grok/page-404-640.webp": 33238,
+      "grok/page-404-1280.webp": 116066,
+      "grok/page-404-1920.webp": 193634,
+      "grok/page-404-mobile-640.webp": 64050,
+      "grok/page-404-mobile-1080.webp": 119528
+    },
+    "media": "c.media({ nom: 'grok/page-404', alt: \"Une petite route de campagne qui s'arrête net dans un champ, un plot orange au milieu\", cadrage: '40% 21%', cadrageMobile: '50% 21%', sizes: '100vw' })"
+  }
+}

@@ -1,0 +1,248 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Café Bitume : raconte ton histoire de route</title>
+<meta name="description" content="Envoie ton anecdote de route à MColo : drôle, absurde, dangereuse ou touchante, elle sera peut-être racontée en vidéo.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://mcolotv-maquette.vercel.app/cafe-bitume">
+<style>:root{--fond:#111316;--texte:#F2F0EB;--voile-fond:#16181C;--ouverture-fond:#0C0E10;--menu-fond:#16181C}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/big-shoulders-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#111316">
+<link rel="icon" href="/assets/images/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MColoTV">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Café Bitume : raconte ton histoire de route">
+<meta property="og:description" content="Envoie ton anecdote de route à MColo : drôle, absurde, dangereuse ou touchante, elle sera peut-être racontée en vidéo.">
+<meta property="og:url" content="https://mcolotv-maquette.vercel.app/cafe-bitume">
+<meta property="og:image" content="https://mcolotv-maquette.vercel.app/assets/partage/cafe-bitume-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Café Bitume : les histoires de route de la communauté MColoTV">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"MColoTV","alternateName":"MColo","url":"https://mcolotv-maquette.vercel.app/","email":"contact@mcolotv.fr","description":"Les vidéos de MColo, routier à la semaine et vidéaste le week-end : dashcam, vlogs poids lourd, moto et Euro Truck Simulator 2.","sameAs":["https://www.youtube.com/@mcolotv","https://www.youtube.com/@mcolo","https://www.instagram.com/mcolooff/"]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="essuie-glace" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-240.webp" alt="" width="140" height="40"><span data-voile-libelle>Café Bitume</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true" data-gouttiere="#0C0E10">
+  <canvas class="ouverture-pluie" data-effet="pluie-intro"></canvas>
+  <img class="ouverture-logo" src="/assets/images/logo-480.webp" alt="" width="280" height="81" data-ouverture-objet>
+  <p class="ouverture-ligne">Chaque route a une histoire</p>
+</div>
+<div class="balai" aria-hidden="true" data-effet="essuie-glace"><span></span></div>
+<div class="ligne-blanche" aria-hidden="true" data-effet="ligne-blanche" data-audit-ignorer><span class="ligne-blanche-tirets"></span><span class="ligne-blanche-camion"></span></div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" data-libelle="Accueil" aria-label="MColoTV, accueil">
+      <img src="/assets/images/logo-240.webp" srcset="/assets/images/logo-240.webp 240w, /assets/images/logo-480.webp 480w" sizes="140px" alt="" width="140" height="40">
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/videos" data-libelle="Vidéos">Vidéos</a></li><li><a href="/cafe-bitume" data-libelle="Café Bitume" aria-current="page">Café Bitume</a></li><li><a href="/euro-truck-simulator-2" data-libelle="ETS2">ETS2</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton bouton--rec" href="https://www.youtube.com/@mcolotv?sub_confirmation=1" target="_blank" rel="noopener"><span class="rec-point" aria-hidden="true"></span>S&#39;abonner</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/videos" class="menu-lien" data-libelle="Vidéos">Vidéos</a></li><li style="--i:2"><a href="/cafe-bitume" class="menu-lien" data-libelle="Café Bitume" aria-current="page">Café Bitume</a></li><li style="--i:3"><a href="/euro-truck-simulator-2" class="menu-lien" data-libelle="ETS2">ETS2</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p class="menu-actions"><a class="bouton" href="https://www.youtube.com/@mcolotv?sub_confirmation=1" target="_blank" rel="noopener">S&#39;abonner à MColoTV</a></p>
+  <p class="menu-reseaux"><a href="https://www.youtube.com/@mcolotv" target="_blank" rel="noopener">YouTube @mcolotv</a> <a href="https://www.instagram.com/mcolooff/" target="_blank" rel="noopener">Instagram @mcolooff</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="page-ouverture ouverture-cafe" id="debut">
+  <div class="conteneur ouverture-cafe-grille">
+    <div class="ouverture-texte">
+      <p class="ouverture-enseigne" data-anime="gsap"><img src="/assets/images/cafe-enseigne-600.webp" alt="Café Bitume" width="150" height="150"></p>
+      <h1 class="titre-page" data-anime="gsap"><span class="hero-ligne-masque"><span class="hero-ligne">Raconte ton</span></span><span class="hero-ligne-masque"><span class="hero-ligne accent">histoire de route</span></span></h1>
+      <p class="masque-ecran-bas masque-petit" data-anime="gsap">Une situation drôle, absurde, dangereuse, touchante, incompréhensible ou sujette à débat ? Raconte-la : les histoires de la communauté sont racontées en vidéo.</p>
+      <p class="ouverture-actions" data-anime="gsap"><a class="bouton" href="#histoire" data-action-principale>Commencer mon histoire</a></p>
+      <p class="mono ouverture-info" data-info-cle data-anime="gsap">Pseudo ou anonymat, au choix · photos et vidéos acceptées</p>
+    </div>
+    <div class="ouverture-cafe-visuel" data-iris-centre data-effet="vapeur">
+      <figure class="media ouverture-cafe-media" data-grok style="--cadrage:50% 55%">
+  <picture>
+    <img src="/assets/images/grok/cafe-ouverture-1400.webp" srcset="/assets/images/grok/cafe-ouverture-640.webp 640w, /assets/images/grok/cafe-ouverture-1024.webp 1024w, /assets/images/grok/cafe-ouverture-1400.webp 1400w" sizes="(max-width: 760px) 100vw, 40vw" alt="Un gobelet de café posé sur le tableau de bord d&#39;un camion" width="1400" height="1750" fetchpriority="high" loading="eager" decoding="async">
+  </picture><figcaption class="mention-ia">Illustration générée</figcaption>
+</figure>
+      <span class="vapeur" aria-hidden="true" data-audit-ignorer><i></i><i></i><i></i></span>
+    </div>
+  </div>
+</section>
+<section class="histoire clair" id="histoire">
+  <div class="conteneur histoire-grille">
+    <div class="histoire-form">
+      <h2 data-anime="lignes">Ton histoire, en quatre étapes</h2>
+      <p class="histoire-intro" data-anime>1. L&#39;histoire · 2. Où, quand, qui · 3. Images et pseudo · 4. Pourquoi. Les champs marqués d&#39;une étoile sont obligatoires.</p>
+      <ol class="etapes-progres" aria-hidden="true" data-etapes-progres><li class="actif"></li><li></li><li></li><li></li></ol>
+      <form class="formulaire" data-histoire novalidate data-anime>
+        <fieldset class="etape" data-etape="1">
+          <legend><span class="mono">Étape 1 sur 4</span> L&#39;histoire</legend>
+          <div class="champ"><label for="h-titre">Titre de l&#39;histoire *</label><input id="h-titre" name="titre" required data-ticket="titre" aria-describedby="h-titre-aide h-titre-err"><p class="aide" id="h-titre-aide">Par exemple : « Le camping-car à contresens »</p><p class="erreur" id="h-titre-err" data-erreur="Donne un titre à ton histoire." aria-live="polite"></p></div>
+          <div class="champ"><label for="h-recit">Ce qui s&#39;est passé *</label><textarea id="h-recit" name="recit" rows="6" required aria-describedby="h-recit-aide h-recit-err"></textarea><p class="aide" id="h-recit-aide">Raconte comme au comptoir : le début, le moment clé, la fin.</p><p class="erreur" id="h-recit-err" data-erreur="Raconte ce qui s&#39;est passé." aria-live="polite"></p></div>
+        </fieldset>
+        <fieldset class="etape" data-etape="2">
+          <legend><span class="mono">Étape 2 sur 4</span> Où, quand, qui</legend>
+          <div class="champs-2">
+            <div class="champ"><label for="h-lieu">Lieu</label><input id="h-lieu" name="lieu" placeholder="Route, ville, pays" data-ticket="lieu"></div>
+            <div class="champ"><label for="h-date">Date</label><input id="h-date" name="date" type="date" data-ticket="date"></div>
+          </div>
+          <fieldset class="choix"><legend>Tu étais…</legend>
+            <div class="jetons"><label class="jeton jeton--choix"><input type="radio" name="role" value="routier" data-ticket="role" data-libelle-choix="Routier"><span>Routier</span></label><label class="jeton jeton--choix"><input type="radio" name="role" value="automobiliste" data-ticket="role" data-libelle-choix="Automobiliste"><span>Automobiliste</span></label><label class="jeton jeton--choix"><input type="radio" name="role" value="motard" data-ticket="role" data-libelle-choix="Motard"><span>Motard</span></label><label class="jeton jeton--choix"><input type="radio" name="role" value="cycliste" data-ticket="role" data-libelle-choix="Cycliste"><span>Cycliste</span></label><label class="jeton jeton--choix"><input type="radio" name="role" value="pieton" data-ticket="role" data-libelle-choix="Piéton"><span>Piéton</span></label><label class="jeton jeton--choix"><input type="radio" name="role" value="passager" data-ticket="role" data-libelle-choix="Passager"><span>Passager</span></label><label class="jeton jeton--choix"><input type="radio" name="role" value="temoin" data-ticket="role" data-libelle-choix="Témoin"><span>Témoin</span></label><label class="jeton jeton--choix"><input type="radio" name="role" value="autre" data-ticket="role" data-libelle-choix="Autre"><span>Autre</span></label></div>
+          </fieldset>
+        </fieldset>
+        <fieldset class="etape" data-etape="3">
+          <legend><span class="mono">Étape 3 sur 4</span> Images et pseudo</legend>
+          <div class="champ"><label for="h-fichiers">Images ou vidéos</label><input id="h-fichiers" name="fichiers" type="file" accept="image/*,video/*" multiple aria-describedby="h-fichiers-aide"><p class="aide" id="h-fichiers-aide">Ajoute des fichiers, ou colle un lien de partage (Google Drive par exemple) ci-dessous.</p></div>
+          <div class="champ"><label for="h-lien">Lien vers tes images ou vidéos</label><input id="h-lien" name="lien" type="url" placeholder="https://"></div>
+          <div class="champs-2">
+            <div class="champ"><label for="h-pseudo">Pseudo</label><input id="h-pseudo" name="pseudo" data-ticket="pseudo" autocomplete="nickname"></div>
+            <div class="champ"><label for="h-email">E-mail (pour te prévenir si ton histoire est retenue)</label><input id="h-email" name="email" type="email" autocomplete="email" aria-describedby="h-email-err"><p class="erreur" id="h-email-err" data-erreur="Cette adresse e-mail ne semble pas valide." aria-live="polite"></p></div>
+          </div>
+          <label class="case"><input type="checkbox" name="anonyme" data-ticket="anonyme"><span>Je préfère rester anonyme</span></label>
+        </fieldset>
+        <fieldset class="etape" data-etape="4">
+          <legend><span class="mono">Étape 4 sur 4</span> Pourquoi tu la racontes</legend>
+          <fieldset class="choix"><legend>Tu veux surtout…</legend>
+            <div class="jetons"><label class="jeton jeton--choix"><input type="checkbox" name="motivation" value="rire" data-ticket="pour" data-libelle-choix="Faire rire"><span>Faire rire</span></label><label class="jeton jeton--choix"><input type="checkbox" name="motivation" value="temoigner" data-ticket="pour" data-libelle-choix="Témoigner"><span>Témoigner</span></label><label class="jeton jeton--choix"><input type="checkbox" name="motivation" value="avis" data-ticket="pour" data-libelle-choix="Avoir l&#39;avis de la communauté"><span>Avoir l&#39;avis de la communauté</span></label><label class="jeton jeton--choix"><input type="checkbox" name="motivation" value="sensibiliser" data-ticket="pour" data-libelle-choix="Sensibiliser"><span>Sensibiliser</span></label><label class="jeton jeton--choix"><input type="checkbox" name="motivation" value="autre" data-ticket="pour" data-libelle-choix="Autre chose"><span>Autre chose</span></label></div>
+          </fieldset>
+          <p class="rgpd">Tes réponses servent seulement à préparer les vidéos du Café Bitume. Tu peux demander leur suppression à contact@mcolotv.fr. <span class="rgpd-lien">Politique de confidentialité : à compléter</span></p>
+        </fieldset>
+        <div class="etapes-boutons">
+          <button type="button" class="bouton bouton--contour" data-etape-precedente hidden>Retour</button>
+          <button type="button" class="bouton" data-etape-suivante>Étape suivante</button>
+          <button type="submit" class="bouton" data-etape-envoyer hidden>Envoyer mon histoire</button>
+        </div>
+        <p class="message-envoi" data-message-envoi role="status" hidden>Merci ! Dans la vraie version, ton histoire part chez MColo. Ici, c&#39;est une maquette : rien n&#39;a été envoyé.</p>
+      </form>
+    </div>
+    <aside class="ticket" aria-label="Ticket du Café Bitume" data-effet="ticket">
+      <div class="ticket-papier">
+        <p class="ticket-tete"><img src="/assets/images/cafe-enseigne-600.webp" alt="" width="84" height="84" loading="lazy"><span class="mono">Ticket du Café Bitume</span></p>
+        <p class="ticket-vide" data-ticket-vide>Ton histoire s&#39;écrit ici, au fil des étapes.</p>
+        <dl class="ticket-lignes mono">
+          <div data-ligne="titre" hidden><dt>Histoire</dt><dd></dd></div>
+          <div data-ligne="lieu" hidden><dt>Lieu</dt><dd></dd></div>
+          <div data-ligne="date" hidden><dt>Date</dt><dd></dd></div>
+          <div data-ligne="role" hidden><dt>Rôle</dt><dd></dd></div>
+          <div data-ligne="pseudo" hidden><dt>Signé</dt><dd data-anonyme="Anonyme"></dd></div>
+          <div data-ligne="pour" hidden><dt>Pour</dt><dd></dd></div>
+        </dl>
+        <p class="ticket-pied mono" aria-hidden="true">· · · · · · · · · · · · · · · ·</p>
+      </div>
+    </aside>
+  </div>
+</section>
+<section class="appel" id="appel">
+  <div class="conteneur appel-grille">
+    <div>
+      <h2 data-anime="lignes">En attendant, une vidéo ?</h2>
+      <p data-anime>Les épisodes DASHCAM sont pleins d&#39;histoires de route.</p>
+      <p data-anime><a href="/videos" class="bouton" data-libelle="Vidéos">Voir les vidéos</a></p>
+    </div>
+    <ul class="appel-miniatures" data-anime="cascade"><li><figure class="media appel-miniature" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/videos/dashcam-24-1280.webp" srcset="/assets/images/videos/dashcam-24-480.webp 480w, /assets/images/videos/dashcam-24-960.webp 960w, /assets/images/videos/dashcam-24-1280.webp 1280w" sizes="(max-width: 760px) 30vw, 14vw" alt="" width="1280" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure></li><li><figure class="media appel-miniature" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/videos/dashcam-23-1280.webp" srcset="/assets/images/videos/dashcam-23-480.webp 480w, /assets/images/videos/dashcam-23-960.webp 960w, /assets/images/videos/dashcam-23-1280.webp 1280w" sizes="(max-width: 760px) 30vw, 14vw" alt="" width="1280" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure></li><li><figure class="media appel-miniature" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/videos/dashcam-22-1280.webp" srcset="/assets/images/videos/dashcam-22-480.webp 480w, /assets/images/videos/dashcam-22-960.webp 960w, /assets/images/videos/dashcam-22-1280.webp 1280w" sizes="(max-width: 760px) 30vw, 14vw" alt="" width="1280" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure></li></ul>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied" data-masque-barre>
+  <div class="pied-route" aria-hidden="true"></div>
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-480.webp" alt="MColoTV" width="210" height="61" loading="lazy">
+      <p>Chaque route a une histoire.</p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p class="pied-titre">Sommaire</p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/videos" data-libelle="Vidéos">Vidéos</a></li><li><a href="/cafe-bitume" data-libelle="Café Bitume" aria-current="page">Café Bitume</a></li><li><a href="/euro-truck-simulator-2" data-libelle="ETS2">ETS2</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p class="pied-titre">Réseaux</p>
+      <ul>
+        <li><a href="https://www.youtube.com/@mcolotv" target="_blank" rel="noopener">YouTube @mcolotv</a></li>
+        <li><a href="https://www.youtube.com/@mcolo" target="_blank" rel="noopener">YouTube @mcolo</a></li>
+        <li><a href="https://www.instagram.com/mcolooff/" target="_blank" rel="noopener">Instagram @mcolooff</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="pied-titre">Écrire</p>
+      <p class="pied-mail"><span class="selection">contact@mcolotv.fr</span><br><span class="selection">collaboration@mcolotv.fr</span></p>
+      <p><a href="#haut" data-sans-transition>Retour en haut</a></p>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales : à compléter · Politique de confidentialité : à compléter</p><p>Maquette : les formulaires et la visionneuse sont simulés, rien n&#39;est envoyé.</p><p>© MColoTV</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="/cafe-bitume" data-libelle="Café Bitume">Raconter mon histoire</a>
+  <a class="bouton" href="https://www.youtube.com/@mcolotv?sub_confirmation=1" target="_blank" rel="noopener">S&#39;abonner</a>
+</div>
+</body>
+</html>

@@ -1,0 +1,322 @@
+{
+  "commun": {
+    "navigation": "Navigation principale",
+    "menu": "Menu",
+    "fermer": "Fermer",
+    "sommaire": "Sommaire",
+    "retourHaut": "Retour en haut",
+    "evitement": "Aller au contenu",
+    "mentionIa": "Illustration générée",
+    "pause": "Pause",
+    "lecture": "Lecture",
+    "introLigne": "Chaque route a une histoire",
+    "sabonner": "S'abonner",
+    "sabonnerLong": "S'abonner à MColoTV",
+    "raconter": "Raconter mon histoire",
+    "nouvelOnglet": "(nouvel onglet)",
+    "logoAccueil": "MColoTV, accueil",
+    "reseaux": "Réseaux",
+    "ecrire": "Écrire",
+    "copier": "Copier l'adresse",
+    "copie": "Adresse copiée",
+    "mentions": "Mentions légales : à compléter",
+    "confidentialite": "Politique de confidentialité : à compléter",
+    "maquette": "Maquette : les formulaires et la visionneuse sont simulés, rien n'est envoyé.",
+    "progression": "Progression de la lecture",
+    "lecteurTitre": "Lecteur vidéo",
+    "lecteurFermer": "Fermer le lecteur",
+    "lecteurYoutube": "Voir sur YouTube",
+    "lecteurLancer": "Lancer la vidéo",
+    "lecteurNote": "La vidéo se charge depuis YouTube quand vous lancez la lecture.",
+    "duree": "Durée",
+    "regarder": "Regarder"
+  },
+  "pages": {
+    "accueil": {
+      "titre": "MColoTV : chaque route a une histoire",
+      "description": "Les vidéos de MColo, routier à la semaine et vidéaste le week-end : série DASHCAM, vlogs poids lourd, moto, Café Bitume et Euro Truck Simulator 2.",
+      "nav": "Accueil",
+      "partageAlt": "MColoTV : la route de nuit vue depuis la cabine, et le titre Chaque route a une histoire",
+      "accroche": "Chaque route a une histoire"
+    },
+    "videos": {
+      "titre": "Toutes les vidéos : MColoTV",
+      "description": "La série DASHCAM, les vlogs et le matériel de MColo, de la plus récente à la plus ancienne, à filtrer et à regarder.",
+      "nav": "Vidéos",
+      "partageAlt": "Les vidéos de MColoTV",
+      "accroche": "Toutes les vidéos"
+    },
+    "cafe-bitume": {
+      "titre": "Café Bitume : raconte ton histoire de route",
+      "description": "Envoie ton anecdote de route à MColo : drôle, absurde, dangereuse ou touchante, elle sera peut-être racontée en vidéo.",
+      "nav": "Café Bitume",
+      "partageAlt": "Café Bitume : les histoires de route de la communauté MColoTV",
+      "accroche": "Raconte ton histoire de route"
+    },
+    "euro-truck-simulator-2": {
+      "titre": "Euro Truck Simulator 2 : skins, DLC, cartes et mods · MColoTV",
+      "description": "Les skins de MrKalash62, les DLC au meilleur prix chez Eneba, les cartes Grand Utopia, les mods de L7CFox et les actus ETS2.",
+      "nav": "ETS2",
+      "partageAlt": "Le coin Euro Truck Simulator 2 de MColoTV",
+      "accroche": "Le coin Euro Truck Simulator 2"
+    },
+    "contact": {
+      "titre": "Contact et partenaires : MColoTV",
+      "description": "Écrire à MColo, proposer un partenariat ou une collaboration.",
+      "nav": "Contact",
+      "partageAlt": "Contacter MColoTV",
+      "accroche": "Contact et partenaires"
+    },
+    "404": {
+      "titre": "Route barrée : MColoTV",
+      "description": "Cette page n'existe pas ou plus.",
+      "nav": "Route barrée",
+      "partageAlt": "Page introuvable",
+      "accroche": "Route barrée"
+    }
+  },
+  "accueil": {
+    "hero": {
+      "sur": "Routier à la semaine, vidéaste le week-end",
+      "titre1": "Chaque route",
+      "titre2": "a une histoire",
+      "texte": "Je m'appelle Nicolas, j'ai 26 ans et je suis routier depuis 2024. La semaine je roule, le week-end je monte les vidéos : dashcam, vlogs, moto et Euro Truck Simulator 2.",
+      "action": "Regarder DASHCAM 25",
+      "secondaire": "Toutes les vidéos",
+      "info": "Dernière vidéo · DASHCAM 25 · 20:03",
+      "alt": "La route de nuit vue depuis la cabine d'un poids lourd, pare-brise mouillé"
+    },
+    "derniere": {
+      "sur": "Dernière sortie",
+      "titre": "L'automne et ses dangers",
+      "texte": "Vingt minutes de route d'automne filmées depuis la cabine, avec un passage en République Tchèque.",
+      "youtube": "Voir sur YouTube",
+      "lancer": "Lancer DASHCAM 25"
+    },
+    "liste": {
+      "titre": "Les épisodes précédents",
+      "texte": "La série DASHCAM raconte ce qui se passe vraiment sur la route : chauffards, solidarité, police, neige et canicule.",
+      "tout": "Toutes les vidéos",
+      "region": "Épisodes précédents, à faire défiler"
+    },
+    "qui": {
+      "sur": "Qui conduit ?",
+      "titre": "Un routier, un volant, une caméra",
+      "texte": "Nicolas, 26 ans, est routier depuis 2024. Il part à la semaine et consacre son temps libre, le week-end, à ce qu'il aime : le jeu vidéo et la création de vidéos.",
+      "chaines": "Ses chaînes",
+      "mcolotv": "La chaîne principale",
+      "mcolo": "La seconde chaîne",
+      "instagram": "Les coulisses",
+      "altAvatar": "Portrait illustré de MColo dans une ambiance néon"
+    },
+    "cafe": {
+      "titre": "Vos histoires de route, racontées en vidéo",
+      "texte": "Une situation drôle, absurde, dangereuse, touchante, incompréhensible ou sujette à débat ? Raconte-la au Café Bitume : elle sera peut-être racontée en vidéo.",
+      "phrase": "Parce que chaque route a une histoire.",
+      "roles": "Tu étais…",
+      "info": "Pseudo ou anonymat, au choix",
+      "alt": "Un café fumant sur le comptoir d'un relais routier"
+    },
+    "cabine": {
+      "sur": "Kit PL",
+      "titre": "Dans la cabine",
+      "texte": "Mes indispensables sur la route. Il n'y a aucun partenariat."
+    },
+    "ets": {
+      "sur": "Le week-end",
+      "mot1": "La route",
+      "mot2": "continue",
+      "titre": "Euro Truck Simulator 2",
+      "texte": "Les skins de MrKalash62, notre skinneur préféré, les DLC au meilleur prix chez Eneba, les cartes Grand Utopia et les mods de L7CFox.",
+      "legende": "Les skins de MrKalash62, en jeu.",
+      "skins": "Skins",
+      "dlc": "DLC au meilleur prix",
+      "cartes": "Grand Utopia Maps",
+      "mods": "Mods de L7CFox",
+      "action": "Le coin ETS2"
+    },
+    "communaute": {
+      "titre": "La communauté",
+      "texte": "Les vidéos sortent sur YouTube, les coulisses sur Instagram, et les histoires de route arrivent au Café Bitume.",
+      "giveaway": "Giveaway",
+      "giveawayTexte": "Aucun giveaway en ce moment. Au dernier, le gagnant a reçu un code pour son portefeuille Steam.",
+      "giveawayCode": "Code gagné ? Dans Steam : Jeux, puis « Activer un code de porte-monnaie Steam », et colle ton code (format ABCD-1234-EFGH).",
+      "giveawayVideo": "Voir la vidéo du dernier giveaway"
+    },
+    "partenaires": {
+      "sur": "Partenaires",
+      "titre": "Ils roulent avec MColoTV",
+      "eneba": "Partenaire officiel de la chaîne : les jeux et les DLC au meilleur prix.",
+      "enebaLien": "Aller sur Eneba",
+      "gu": "Les cartes Grand Utopia pour Euro Truck Simulator 2.",
+      "guLien": "Voir les projets",
+      "devenir": "Vous souhaitez devenir partenaire ?",
+      "devenirTexte": "Pour toute opportunité, écrivez à collaboration@mcolotv.fr ou passez par le formulaire.",
+      "devenirLien": "Proposer un partenariat"
+    },
+    "fin": {
+      "titre1": "On se retrouve",
+      "titre2": "sur la route ?",
+      "texte": "Un nouvel épisode de DASHCAM, un vlog, une histoire de la communauté : tout arrive d'abord sur YouTube.",
+      "alt": "Traînées de phares sur un échangeur d'autoroute à l'heure bleue"
+    }
+  },
+  "videos": {
+    "sur": "La vidéothèque",
+    "titre": "Toutes les vidéos",
+    "texte": "La série DASHCAM, les vlogs et le matériel, de la plus récente à la plus ancienne. Touchez une miniature pour la regarder ici.",
+    "info": "Dernière : DASHCAM 25 · 20:03",
+    "compte": "{n} vidéos",
+    "alt": "L'intérieur d'une cabine de camion au crépuscule, une dashcam fixée sous le rétroviseur",
+    "chercher": "Chercher une vidéo",
+    "chercherAide": "Un mot du titre : neige, police, moto…",
+    "filtres": "Filtrer par série",
+    "tout": "Tout",
+    "dashcam": "Dashcam",
+    "vlog": "Vlog et moto",
+    "materiel": "Matériel",
+    "aucune": "Aucune vidéo ne correspond. Essayez un autre mot.",
+    "resultats": "{n} vidéo(s) affichée(s)",
+    "fin": {
+      "titre": "Une histoire à raconter ?",
+      "texte": "Les meilleures anecdotes de la communauté finissent en vidéo. Envoie la tienne au Café Bitume.",
+      "action": "Raconter mon histoire"
+    }
+  },
+  "cafe": {
+    "sur": "Café Bitume",
+    "titre1": "Raconte ton",
+    "titre2": "histoire de route",
+    "texte": "Une situation drôle, absurde, dangereuse, touchante, incompréhensible ou sujette à débat ? Raconte-la : les histoires de la communauté sont racontées en vidéo.",
+    "action": "Commencer mon histoire",
+    "info": "Pseudo ou anonymat, au choix · photos et vidéos acceptées",
+    "alt": "Un gobelet de café posé sur le tableau de bord d'un camion",
+    "formTitre": "Ton histoire, en quatre étapes",
+    "formIntro": "1. L'histoire · 2. Où, quand, qui · 3. Images et pseudo · 4. Pourquoi. Les champs marqués d'une étoile sont obligatoires.",
+    "etape": "Étape {n} sur 4",
+    "suivant": "Étape suivante",
+    "precedent": "Retour",
+    "envoyer": "Envoyer mon histoire",
+    "e1": "L'histoire",
+    "titreHistoire": "Titre de l'histoire *",
+    "titreAide": "Par exemple : « Le camping-car à contresens »",
+    "recit": "Ce qui s'est passé *",
+    "recitAide": "Raconte comme au comptoir : le début, le moment clé, la fin.",
+    "e2": "Où, quand, qui",
+    "lieu": "Lieu",
+    "lieuAide": "Route, ville, pays",
+    "date": "Date",
+    "role": "Tu étais…",
+    "e3": "Images et pseudo",
+    "fichiers": "Images ou vidéos",
+    "fichiersAide": "Ajoute des fichiers, ou colle un lien de partage (Google Drive par exemple) ci-dessous.",
+    "lienMedia": "Lien vers tes images ou vidéos",
+    "pseudo": "Pseudo",
+    "anonyme": "Je préfère rester anonyme",
+    "email": "E-mail (pour te prévenir si ton histoire est retenue)",
+    "e4": "Pourquoi tu la racontes",
+    "motivation": "Tu veux surtout…",
+    "rgpd": "Tes réponses servent seulement à préparer les vidéos du Café Bitume. Tu peux demander leur suppression à contact@mcolotv.fr.",
+    "rgpdLien": "Politique de confidentialité : à compléter",
+    "ticket": "Ticket du Café Bitume",
+    "ticketVide": "Ton histoire s'écrit ici, au fil des étapes.",
+    "ticketTitre": "Histoire",
+    "ticketLieu": "Lieu",
+    "ticketDate": "Date",
+    "ticketRole": "Rôle",
+    "ticketPseudo": "Signé",
+    "ticketPour": "Pour",
+    "ticketAnonyme": "Anonyme",
+    "merci": "Merci ! Dans la vraie version, ton histoire part chez MColo. Ici, c'est une maquette : rien n'a été envoyé.",
+    "erreurTitre": "Donne un titre à ton histoire.",
+    "erreurRecit": "Raconte ce qui s'est passé.",
+    "erreurEmail": "Cette adresse e-mail ne semble pas valide.",
+    "fin": {
+      "titre": "En attendant, une vidéo ?",
+      "texte": "Les épisodes DASHCAM sont pleins d'histoires de route.",
+      "action": "Voir les vidéos"
+    }
+  },
+  "ets": {
+    "sur": "Le coin du week-end",
+    "titre": "Euro Truck Simulator 2",
+    "texte": "Les skins de MrKalash62, les DLC au meilleur prix, les cartes Grand Utopia et les mods de L7CFox : tout ce qu'il faut pour rouler aussi le week-end.",
+    "action": "Voir les skins",
+    "info": "Skins de MrKalash62, notre skinneur préféré",
+    "alt": "Camions aux skins de MrKalash62 alignés devant un entrepôt, dans Euro Truck Simulator 2",
+    "skinsTitre": "Les skins de MrKalash62",
+    "skinsTexte": "Notre skinneur préféré : des camions et des remorques habillés avec soin.",
+    "dlcTitre": "Les DLC au meilleur prix",
+    "dlcTexte": "La liste des DLC disponibles pour Euro Truck Simulator 2, au meilleur prix chez Eneba, partenaire officiel de la chaîne.",
+    "dlcLien": "Voir les DLC sur Eneba",
+    "cartesTitre": "Grand Utopia Maps",
+    "cartesTexte": "La carte Grand Utopia et ses mises à jour : la version 1.18.1 est disponible.",
+    "cartesLien": "Voir les projets Grand Utopia",
+    "modsTitre": "Les mods de L7CFox",
+    "modsTexte": "La liste des mods utilisés, tenue par L7CFox.",
+    "modsLien": "Voir les mods de L7CFox",
+    "actusTitre": "Dernières actus ETS",
+    "actusTexte": "Mises à jour, DLC, cartes et matériel : les sujets du blog.",
+    "fin": {
+      "titre": "Le reste du temps, c'est la vraie route",
+      "texte": "La série DASHCAM, filmée depuis la cabine.",
+      "action": "Voir les vidéos"
+    }
+  },
+  "contact": {
+    "sur": "Contact",
+    "titre1": "Une idée, une histoire",
+    "titre2": "ou un partenariat ?",
+    "texte": "Pour une question, écrivez à contact@mcolotv.fr. Pour toute opportunité, c'est collaboration@mcolotv.fr.",
+    "info": "Réponse par e-mail",
+    "alt": "Le micro d'une radio CB suspendu au tableau de bord d'une cabine, la nuit",
+    "general": "Pour tout",
+    "collab": "Pour toute opportunité",
+    "formTitre": "Écrire à MColo",
+    "sujet": "Sujet",
+    "sujetPartenariat": "Partenariat ou collaboration",
+    "sujetCafe": "Café Bitume",
+    "sujetEts": "Euro Truck Simulator 2",
+    "sujetAutre": "Autre",
+    "nom": "Nom ou pseudo *",
+    "email": "E-mail *",
+    "message": "Message *",
+    "envoyer": "Envoyer",
+    "rgpd": "Vos coordonnées servent seulement à vous répondre. Vous pouvez demander leur suppression à contact@mcolotv.fr.",
+    "rgpdLien": "Politique de confidentialité : à compléter",
+    "envoye": "Merci ! Ici, c'est une maquette : rien n'a été envoyé.",
+    "partenairesTitre": "Partenaires",
+    "eneba": "Eneba, partenaire officiel de la chaîne.",
+    "reseauxTitre": "Sur les réseaux",
+    "fin": {
+      "titre": "Une anecdote de route ?",
+      "texte": "Le Café Bitume est fait pour ça.",
+      "action": "Raconter mon histoire"
+    }
+  },
+  "erreur": {
+    "sur": "Erreur 404",
+    "titre": "Route barrée",
+    "texte": "Cette page n'existe pas, ou plus. Faites demi-tour, la route principale est par là.",
+    "accueil": "Retour à l'accueil",
+    "videos": "Voir les vidéos",
+    "alt": "Une petite route de campagne qui s'arrête dans un champ, un plot orange au milieu"
+  },
+  "roles": {
+    "routier": "Routier",
+    "automobiliste": "Automobiliste",
+    "motard": "Motard",
+    "cycliste": "Cycliste",
+    "pieton": "Piéton",
+    "passager": "Passager",
+    "temoin": "Témoin",
+    "autre": "Autre"
+  },
+  "motivations": {
+    "rire": "Faire rire",
+    "temoigner": "Témoigner",
+    "avis": "Avoir l'avis de la communauté",
+    "sensibiliser": "Sensibiliser",
+    "autre": "Autre chose"
+  }
+}

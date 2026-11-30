@@ -1,0 +1,42 @@
+{
+ "skins": [
+  {
+   "image": "ets/skins-alignes",
+   "nom": "Volvo FH6 Aero Performance Edition"
+  },
+  {
+   "image": "ets/skin-gta6",
+   "nom": "Skin GTA 6"
+  },
+  {
+   "image": "ets/legras",
+   "nom": "Legras Industries Add-on"
+  }
+ ],
+ "actus": [
+  {
+   "image": "actus/gu-118",
+   "titre": "La version 1.18.1 de Grand Utopia est disponible, et c'est une masterclass !"
+  },
+  {
+   "image": "actus/ets2-156",
+   "titre": "Euro Truck Simulator 2 : sortie de la mise à jour 1.56"
+  },
+  {
+   "image": "actus/nordic",
+   "titre": "Euro Truck Simulator 2 dévoile Nordic Horizons lors de l'événement « Find Your Next Game »"
+  },
+  {
+   "image": "actus/consoles",
+   "titre": "ETS2 et ATS annoncés sur PlayStation et Xbox !?"
+  },
+  {
+   "image": "actus/grece",
+   "titre": "Mods utilisés pour la carrière Grèce (West Balkans)"
+  },
+  {
+   "image": "actus/volant-hori",
+   "titre": "Review du volant Hori Force Feedback Truck System par L7CFox"
+  }
+ ]
+}

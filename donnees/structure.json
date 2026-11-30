@@ -1,0 +1,10 @@
+{
+  "@context": "https://schema.org",
+  "@type": "Organization",
+  "name": "MColoTV",
+  "alternateName": "MColo",
+  "url": "https://mcolotv-maquette.vercel.app/",
+  "email": "contact@mcolotv.fr",
+  "description": { "fr": "Les vidéos de MColo, routier à la semaine et vidéaste le week-end : dashcam, vlogs poids lourd, moto et Euro Truck Simulator 2." },
+  "sameAs": ["https://www.youtube.com/@mcolotv", "https://www.youtube.com/@mcolo", "https://www.instagram.com/mcolooff/"]
+}

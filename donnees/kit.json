@@ -1,0 +1,11 @@
+[
+  { "image": "kit/dashcam", "nom": "Dashcam avant et arrière" },
+  { "image": "kit/gyrophare", "nom": "Gyrophare orange" },
+  { "image": "kit/frontale", "nom": "Lampe frontale LED" },
+  { "image": "kit/cafetiere", "nom": "Machine à café à dosettes" },
+  { "image": "kit/ventilateur", "nom": "Ventilateur à pince" },
+  { "image": "kit/station", "nom": "Station d'énergie portable" },
+  { "image": "kit/aspirateur", "nom": "Aspirateur à main" },
+  { "image": "kit/jerrican", "nom": "Jerrican à robinet" },
+  { "image": "kit/sweat", "nom": "Sweat haute visibilité" }
+]

@@ -1,0 +1,198 @@
+{
+  "avertissements": [],
+  "cartes": [
+    {
+      "page": "accueil",
+      "langue": "fr",
+      "fichier": "assets/partage/accueil-fr.jpg",
+      "gabarit": "droite",
+      "image": "grok/accueil-ouverture-1280.webp",
+      "poids": 57626,
+      "sujet": {
+        "x": 711,
+        "y": 140,
+        "l": 385,
+        "h": 280
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 267,
+          "l": 480,
+          "h": 129
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        },
+        {
+          "x": 600,
+          "y": 0,
+          "l": 90,
+          "h": 630
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "cafe-bitume",
+      "langue": "fr",
+      "fichier": "assets/partage/cafe-bitume-fr.jpg",
+      "gabarit": "droite",
+      "image": "grok/cafe-ouverture-1400.webp",
+      "poids": 48203,
+      "sujet": {
+        "x": 736,
+        "y": 0,
+        "l": 436,
+        "h": 630
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 267,
+          "l": 480,
+          "h": 129
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        },
+        {
+          "x": 600,
+          "y": 0,
+          "l": 90,
+          "h": 630
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "contact",
+      "langue": "fr",
+      "fichier": "assets/partage/contact-fr.jpg",
+      "gabarit": "droite",
+      "image": "grok/contact-ouverture-1400.webp",
+      "poids": 77156,
+      "sujet": {
+        "x": 682,
+        "y": 209,
+        "l": 491,
+        "h": 253
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 299,
+          "l": 480,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        },
+        {
+          "x": 600,
+          "y": 0,
+          "l": 74,
+          "h": 630
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "euro-truck-simulator-2",
+      "langue": "fr",
+      "fichier": "assets/partage/euro-truck-simulator-2-fr.jpg",
+      "gabarit": "droite",
+      "image": "ets/skins-alignes-1280.webp",
+      "poids": 101985,
+      "sujet": {
+        "x": 600,
+        "y": 307,
+        "l": 600,
+        "h": 311
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 267,
+          "l": 480,
+          "h": 129
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    },
+    {
+      "page": "videos",
+      "langue": "fr",
+      "fichier": "assets/partage/videos-fr.jpg",
+      "gabarit": "droite",
+      "image": "grok/videos-ouverture-1400.webp",
+      "poids": 48809,
+      "sujet": {
+        "x": 600,
+        "y": 72,
+        "l": 491,
+        "h": 282
+      },
+      "textes": [
+        {
+          "x": 64,
+          "y": 56,
+          "l": 280,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 299,
+          "l": 480,
+          "h": 64
+        },
+        {
+          "x": 64,
+          "y": 543,
+          "l": 480,
+          "h": 35
+        }
+      ],
+      "recouvrement": 0
+    }
+  ]
+}

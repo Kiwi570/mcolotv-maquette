@@ -1,0 +1,294 @@
+<!doctype html>
+<html lang="fr" data-v="1">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Euro Truck Simulator 2 : skins, DLC, cartes et mods · MColoTV</title>
+<meta name="description" content="Les skins de MrKalash62, les DLC au meilleur prix chez Eneba, les cartes Grand Utopia, les mods de L7CFox et les actus ETS2.">
+<meta name="robots" content="noindex, nofollow">
+<link rel="canonical" href="https://mcolotv-maquette.vercel.app/euro-truck-simulator-2">
+<style>:root{--fond:#111316;--texte:#F2F0EB;--voile-fond:#16181C;--ouverture-fond:#0C0E10;--menu-fond:#16181C}:root { --entete-h: 72px; --barres-h: 0px; } html { background: var(--fond); color: var(--texte); scrollbar-gutter: stable; } body { margin: 0; background: var(--fond); } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime] { opacity: 0; } html.js:not(.secours):not([data-arrivee="retour"]) [data-anime].vu { opacity: 1; } [data-voile] { position: fixed; inset: 0; z-index: 900; background: var(--voile-fond); transform: translateY(100%); visibility: hidden; pointer-events: none; } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) [data-voile] { transform: none; visibility: visible; } html.secours [data-voile] { visibility: hidden !important; } .ouverture-panneau { position: fixed; inset: 0; z-index: 850; display: none; place-content: center; justify-items: center; background: var(--ouverture-fond, var(--voile-fond)); color: var(--fond); text-align: center; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) .ouverture-panneau { display: grid; } html.defilement-bloque, html.defilement-bloque body, html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie), html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) body, html[data-arrivee="voile"]:not(.voile-leve):not(.secours), html[data-arrivee="voile"]:not(.voile-leve):not(.secours) body { overflow: hidden; } html.js[data-arrivee="intro"]:not(.secours):not(.intro-finie) { background-color: var(--ouverture-fond, var(--voile-fond)); } html[data-arrivee="voile"]:not(.voile-leve):not(.secours) { background-color: var(--voile-fond); }</style>
+<script>(function () {
+var d = document.documentElement, ss = null, ls = null;
+try { ss = window.sessionStorage; ls = window.localStorage; } catch (e) {}
+d.classList.add('js');
+var nav = performance.getEntriesByType ? performance.getEntriesByType('navigation')[0] : null;
+var type = nav ? nav.type : 'navigate';
+var depart = null;
+try { depart = JSON.parse(ss.getItem('socle:depart') || 'null'); ss.removeItem('socle:depart'); } catch (e) {}
+if (depart && !(Date.now() - depart.t < 15000)) depart = null;
+var mode = type === 'back_forward' ? 'retour' : type === 'reload' ? 'intro' : depart ? 'voile' : 'intro';
+d.setAttribute('data-arrivee', mode);
+if (mode === 'voile' && depart.couleur) d.style.setProperty('--voile-fond', depart.couleur);
+if (type === 'reload' && 'scrollRestoration' in history) {
+history.scrollRestoration = 'manual';
+}
+try {
+var choisie = ls && ls.getItem('socle:langue');
+var langue = (d.lang || '').slice(0, 2);
+if (choisie && choisie !== langue && type === 'navigate' && !depart) {
+var alt = document.querySelector('link[rel="alternate"][hreflang="' + choisie + '"]');
+if (alt) location.replace(new URL(alt.href).pathname + location.search + location.hash);
+}
+} catch (e) {}
+setTimeout(function () { if (!d.classList.contains('demarre')) d.classList.add('secours'); }, 2000);
+})();</script>
+<link rel="preload" href="/assets/fonts/big-shoulders-800.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/barlow-400.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/css/socle.css?v=1">
+<link rel="stylesheet" href="/assets/css/site.css?v=1">
+<link rel="modulepreload" href="/assets/js/site.js?v=1">
+<link rel="modulepreload" href="/assets/js/socle/index.js?v=1">
+<script src="/assets/vendor/gsap.min.js" defer></script>
+<script src="/assets/vendor/ScrollTrigger.min.js" defer></script>
+<script src="/assets/vendor/SplitText.min.js" defer></script>
+<script type="module" src="/assets/js/site.js?v=1"></script>
+<meta name="theme-color" content="#111316">
+<link rel="icon" href="/assets/images/favicon.png" type="image/png">
+<link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="MColoTV">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:title" content="Euro Truck Simulator 2 : skins, DLC, cartes et mods · MColoTV">
+<meta property="og:description" content="Les skins de MrKalash62, les DLC au meilleur prix chez Eneba, les cartes Grand Utopia, les mods de L7CFox et les actus ETS2.">
+<meta property="og:url" content="https://mcolotv-maquette.vercel.app/euro-truck-simulator-2">
+<meta property="og:image" content="https://mcolotv-maquette.vercel.app/assets/partage/euro-truck-simulator-2-fr.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Le coin Euro Truck Simulator 2 de MColoTV">
+<meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"Organization","name":"MColoTV","alternateName":"MColo","url":"https://mcolotv-maquette.vercel.app/","email":"contact@mcolotv.fr","description":"Les vidéos de MColo, routier à la semaine et vidéaste le week-end : dashcam, vlogs poids lourd, moto et Euro Truck Simulator 2.","sameAs":["https://www.youtube.com/@mcolotv","https://www.youtube.com/@mcolo","https://www.instagram.com/mcolooff/"]}</script>
+</head>
+<body id="haut">
+<div data-voile data-forme="essuie-glace" aria-hidden="true"><div class="voile-contenu"><img src="/assets/images/logo-240.webp" alt="" width="140" height="40"><span data-voile-libelle>ETS2</span></div></div>
+<div class="ouverture-panneau" data-ouverture aria-hidden="true" data-gouttiere="#0C0E10">
+  <canvas class="ouverture-pluie" data-effet="pluie-intro"></canvas>
+  <img class="ouverture-logo" src="/assets/images/logo-480.webp" alt="" width="280" height="81" data-ouverture-objet>
+  <p class="ouverture-ligne">Chaque route a une histoire</p>
+</div>
+<div class="balai" aria-hidden="true" data-effet="essuie-glace"><span></span></div>
+<div class="ligne-blanche" aria-hidden="true" data-effet="ligne-blanche" data-audit-ignorer><span class="ligne-blanche-tirets"></span><span class="ligne-blanche-camion"></span></div>
+<a class="evitement" href="#contenu">Aller au contenu</a>
+<header data-entete>
+  <div class="entete-rangee">
+    <a class="entete-logo" href="/" data-libelle="Accueil" aria-label="MColoTV, accueil">
+      <img src="/assets/images/logo-240.webp" srcset="/assets/images/logo-240.webp 240w, /assets/images/logo-480.webp 480w" sizes="140px" alt="" width="140" height="40">
+    </a>
+    <nav data-nav aria-label="Navigation principale">
+      <ul><li><a href="/videos" data-libelle="Vidéos">Vidéos</a></li><li><a href="/cafe-bitume" data-libelle="Café Bitume">Café Bitume</a></li><li><a href="/euro-truck-simulator-2" data-libelle="ETS2" aria-current="page">ETS2</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div class="entete-actions">
+      <a class="bouton bouton--rec" href="https://www.youtube.com/@mcolotv?sub_confirmation=1" target="_blank" rel="noopener"><span class="rec-point" aria-hidden="true"></span>S&#39;abonner</a>
+      <button type="button" data-menu-bouton aria-controls="menu" aria-expanded="false" data-libelle-ouvrir="Menu" data-libelle-fermer="Fermer"><span data-libelle-bouton>Menu</span></button>
+      <a class="menu-sansjs" href="#menu" data-menu-lien>Menu</a>
+    </div>
+  </div>
+</header>
+<script>/* Avant le premier affichage : rangées de la navigation (même règle que ajusterNav dans assets/js/socle/entete.js)
+   et hauteur réelle de l'en-tête, pour que rien ne saute quand le JavaScript du site prend la main. */
+(function () {
+  var h = document.documentElement, u = document.querySelector('[data-nav] ul'), e = document.querySelector('[data-entete]');
+  if (u) {
+    var deborde = function () { return u.scrollWidth > u.clientWidth + 1; }, c = deborde();
+    if (c && window.matchMedia('(min-width: 900px)').matches) {
+      h.classList.add('nav-deux-rangees'); c = deborde();
+      if (c) { h.classList.add('nav-deux-lignes'); var a = u.querySelector('a'); c = !a || u.getBoundingClientRect().height > a.getBoundingClientRect().height * 2.5; }
+      if (c) h.classList.remove('nav-deux-rangees', 'nav-deux-lignes');
+    }
+    if (c) h.classList.add('nav-compacte');
+  }
+  if (e) h.style.setProperty('--entete-h', Math.round(e.getBoundingClientRect().height) + 'px');
+})();</script>
+<span id="menu-ferme" aria-hidden="true"></span>
+<div id="menu" data-menu role="dialog" aria-modal="true" aria-label="Menu">
+  <p class="menu-sansjs-fermer"><a href="#menu-ferme">Fermer</a></p>
+  <ul><li style="--i:0"><a href="/" class="menu-lien" data-libelle="Accueil">Accueil</a></li><li style="--i:1"><a href="/videos" class="menu-lien" data-libelle="Vidéos">Vidéos</a></li><li style="--i:2"><a href="/cafe-bitume" class="menu-lien" data-libelle="Café Bitume">Café Bitume</a></li><li style="--i:3"><a href="/euro-truck-simulator-2" class="menu-lien" data-libelle="ETS2" aria-current="page">ETS2</a></li><li style="--i:4"><a href="/contact" class="menu-lien" data-libelle="Contact">Contact</a></li></ul>
+  <p class="menu-actions"><a class="bouton" href="https://www.youtube.com/@mcolotv?sub_confirmation=1" target="_blank" rel="noopener">S&#39;abonner à MColoTV</a></p>
+  <p class="menu-reseaux"><a href="https://www.youtube.com/@mcolotv" target="_blank" rel="noopener">YouTube @mcolotv</a> <a href="https://www.instagram.com/mcolooff/" target="_blank" rel="noopener">Instagram @mcolooff</a></p>
+</div>
+<main id="contenu" tabindex="-1">
+<section class="page-ouverture ouverture-ets" id="debut">
+  <figure class="media ouverture-ets-media" data-fx="parallaxe" data-fx-force="8" style="--cadrage:55% 70%;--cadrage-mobile:60% 70%">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/ets/skins-alignes-mobile-640.webp 640w, /assets/images/ets/skins-alignes-mobile-1080.webp 1080w" sizes="100vw">
+    <img src="/assets/images/ets/skins-alignes-1280.webp" srcset="/assets/images/ets/skins-alignes-640.webp 640w, /assets/images/ets/skins-alignes-1280.webp 1280w, /assets/images/ets/skins-alignes-1920.webp 1920w" sizes="100vw" alt="Camions aux skins de MrKalash62 alignés devant un entrepôt, dans Euro Truck Simulator 2" width="1280" height="720" fetchpriority="high" loading="eager" decoding="async">
+  </picture>
+</figure>
+  <div class="conteneur ouverture-ets-texte" data-iris-centre>
+    <p class="ouverture-ets-logo" data-anime="gsap"><img src="/assets/images/ets/logo-250.webp" srcset="/assets/images/ets/logo-250.webp 250w, /assets/images/ets/logo-500.webp 500w" sizes="170px" alt="Euro Truck Simulator 2" width="170" height="93"></p>
+    <h1 class="titre-page" data-anime="gsap"><span class="hero-ligne-masque"><span class="hero-ligne">Euro Truck Simulator 2</span></span></h1>
+    <p class="masque-ecran-bas masque-petit" data-anime="gsap">Les skins de MrKalash62, les DLC au meilleur prix, les cartes Grand Utopia et les mods de L7CFox : tout ce qu&#39;il faut pour rouler aussi le week-end.</p>
+    <p class="ouverture-actions" data-anime="gsap"><a class="bouton" href="#skins" data-action-principale>Voir les skins</a></p>
+    <p class="mono ouverture-info" data-info-cle data-anime="gsap">Skins de MrKalash62, notre skinneur préféré</p>
+  </div>
+  <div class="ets-compteur" aria-hidden="true" data-effet="gps" data-audit-ignorer><span class="gps-trace"></span></div>
+</section>
+<section class="skins clair" id="skins">
+  <div class="conteneur">
+    <div class="section-tete">
+      <h2 data-anime="lignes">Les skins de MrKalash62</h2>
+      <p data-anime>Notre skinneur préféré : des camions et des remorques habillés avec soin.</p>
+    </div>
+    <ul class="skins-grille">
+      <li class="skin" data-survol="incline" data-survol-force="5">
+        <figure class="media skin-media" data-anime="rideau" style="--cadrage:55% 70%;aspect-ratio:4 / 3">
+  <picture><source media="(max-width: 760px) and (orientation: portrait)" srcset="/assets/images/ets/skins-alignes-mobile-640.webp 640w, /assets/images/ets/skins-alignes-mobile-1080.webp 1080w" sizes="(max-width: 760px) 92vw, 30vw">
+    <img src="/assets/images/ets/skins-alignes-1280.webp" srcset="/assets/images/ets/skins-alignes-640.webp 640w, /assets/images/ets/skins-alignes-1280.webp 1280w, /assets/images/ets/skins-alignes-1920.webp 1920w" sizes="(max-width: 760px) 92vw, 30vw" alt="Volvo FH6 Aero Performance Edition" width="1280" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <h3 data-anime>Volvo FH6 Aero Performance Edition</h3>
+        <p class="mono" data-anime>MrKalash62</p>
+      </li><li class="skin" data-survol="incline" data-survol-force="5">
+        <figure class="media skin-media" data-anime="rideau" style="--cadrage:50% 60%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/ets/skin-gta6-1200.webp" srcset="/assets/images/ets/skin-gta6-640.webp 640w, /assets/images/ets/skin-gta6-1200.webp 1200w" sizes="(max-width: 760px) 92vw, 30vw" alt="Skin GTA 6" width="1200" height="900" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <h3 data-anime>Skin GTA 6</h3>
+        <p class="mono" data-anime>MrKalash62</p>
+      </li><li class="skin" data-survol="incline" data-survol-force="5">
+        <figure class="media skin-media" data-anime="rideau" style="--cadrage:50% 60%;aspect-ratio:4 / 3">
+  <picture>
+    <img src="/assets/images/ets/legras-1200.webp" srcset="/assets/images/ets/legras-640.webp 640w, /assets/images/ets/legras-1200.webp 1200w" sizes="(max-width: 760px) 92vw, 30vw" alt="Legras Industries Add-on" width="1200" height="900" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <h3 data-anime>Legras Industries Add-on</h3>
+        <p class="mono" data-anime>MrKalash62</p>
+      </li>
+    </ul>
+  </div>
+</section>
+<section class="ets-blocs" id="dlc">
+  <div class="conteneur ets-blocs-grille">
+    <article class="bloc-ets">
+      <p class="bloc-ets-logo bloc-ets-logo--sombre"><img src="/assets/images/partenaires/eneba-300.webp" alt="Eneba" width="200" height="62" loading="lazy"></p>
+      <h2 data-anime="lignes">Les DLC au meilleur prix</h2>
+      <p>La liste des DLC disponibles pour Euro Truck Simulator 2, au meilleur prix chez Eneba, partenaire officiel de la chaîne.</p>
+      <p><a href="https://www.eneba.com/fr/?af_id=mcolo&amp;utm_medium=infl&amp;utm_source=mcolo" target="_blank" rel="noopener" class="bouton">Voir les DLC sur Eneba</a></p>
+    </article>
+    <article class="bloc-ets" id="cartes">
+      <p class="bloc-ets-logo"><img src="/assets/images/partenaires/grand-utopia-300.webp" alt="Grand Utopia" width="120" height="116" loading="lazy"></p>
+      <h2 data-anime="lignes">Grand Utopia Maps</h2>
+      <p>La carte Grand Utopia et ses mises à jour : la version 1.18.1 est disponible.</p>
+      <p><a href="https://grandutopia.fr/projets" target="_blank" rel="noopener" class="bouton bouton--contour">Voir les projets Grand Utopia</a></p>
+    </article>
+    <article class="bloc-ets" id="mods">
+      <figure class="media bloc-ets-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/actus/volant-hori-960.webp" srcset="/assets/images/actus/volant-hori-480.webp 480w, /assets/images/actus/volant-hori-960.webp 960w" sizes="(max-width: 760px) 92vw, 28vw" alt="Miniature de la review du volant Hori par L7CFox" width="960" height="540" loading="lazy" decoding="async">
+  </picture>
+</figure>
+      <h2 data-anime="lignes">Les mods de L7CFox</h2>
+      <p>La liste des mods utilisés, tenue par L7CFox.</p>
+      <p><a href="https://sites.google.com/view/l7cfox/mods-euro-truck-simulator-2" target="_blank" rel="noopener" class="bouton bouton--contour">Voir les mods de L7CFox</a></p>
+    </article>
+  </div>
+</section>
+<section class="actus clair" id="actus">
+  <div class="conteneur">
+    <div class="section-tete">
+      <h2 data-anime="lignes">Dernières actus ETS</h2>
+      <p data-anime>Mises à jour, DLC, cartes et matériel : les sujets du blog.</p>
+    </div>
+    <ul class="actus-grille" data-anime="cascade">
+      <li class="actu">
+        <figure class="media actu-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/actus/gu-118-960.webp" srcset="/assets/images/actus/gu-118-480.webp 480w, /assets/images/actus/gu-118-960.webp 960w" sizes="(max-width: 760px) 92vw, 30vw" alt="" width="960" height="540" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <h3>La version 1.18.1 de Grand Utopia est disponible, et c&#39;est une masterclass !</h3>
+      </li><li class="actu">
+        <figure class="media actu-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/actus/ets2-156-960.webp" srcset="/assets/images/actus/ets2-156-480.webp 480w, /assets/images/actus/ets2-156-960.webp 960w" sizes="(max-width: 760px) 92vw, 30vw" alt="" width="960" height="540" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <h3>Euro Truck Simulator 2 : sortie de la mise à jour 1.56</h3>
+      </li><li class="actu">
+        <figure class="media actu-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/actus/nordic-960.webp" srcset="/assets/images/actus/nordic-480.webp 480w, /assets/images/actus/nordic-960.webp 960w" sizes="(max-width: 760px) 92vw, 30vw" alt="" width="960" height="540" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <h3>Euro Truck Simulator 2 dévoile Nordic Horizons lors de l&#39;événement « Find Your Next Game »</h3>
+      </li><li class="actu">
+        <figure class="media actu-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/actus/consoles-960.webp" srcset="/assets/images/actus/consoles-480.webp 480w, /assets/images/actus/consoles-960.webp 960w" sizes="(max-width: 760px) 92vw, 30vw" alt="" width="960" height="540" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <h3>ETS2 et ATS annoncés sur PlayStation et Xbox !?</h3>
+      </li><li class="actu">
+        <figure class="media actu-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/actus/grece-960.webp" srcset="/assets/images/actus/grece-480.webp 480w, /assets/images/actus/grece-960.webp 960w" sizes="(max-width: 760px) 92vw, 30vw" alt="" width="960" height="540" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <h3>Mods utilisés pour la carrière Grèce (West Balkans)</h3>
+      </li><li class="actu">
+        <figure class="media actu-media" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/actus/volant-hori-960.webp" srcset="/assets/images/actus/volant-hori-480.webp 480w, /assets/images/actus/volant-hori-960.webp 960w" sizes="(max-width: 760px) 92vw, 30vw" alt="" width="960" height="540" loading="lazy" decoding="async">
+  </picture>
+</figure>
+        <h3>Review du volant Hori Force Feedback Truck System par L7CFox</h3>
+      </li>
+    </ul>
+  </div>
+</section>
+<section class="appel" id="appel">
+  <div class="conteneur appel-grille">
+    <div>
+      <h2 data-anime="lignes">Le reste du temps, c&#39;est la vraie route</h2>
+      <p data-anime>La série DASHCAM, filmée depuis la cabine.</p>
+      <p data-anime><a href="/videos" class="bouton" data-libelle="Vidéos">Voir les vidéos</a></p>
+    </div>
+    <ul class="appel-miniatures" data-anime="cascade"><li><figure class="media appel-miniature" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/videos/multivlog-1280.webp" srcset="/assets/images/videos/multivlog-480.webp 480w, /assets/images/videos/multivlog-960.webp 960w, /assets/images/videos/multivlog-1280.webp 1280w" sizes="(max-width: 760px) 30vw, 14vw" alt="" width="1280" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure></li><li><figure class="media appel-miniature" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/videos/dashcam-20-1280.webp" srcset="/assets/images/videos/dashcam-20-480.webp 480w, /assets/images/videos/dashcam-20-960.webp 960w, /assets/images/videos/dashcam-20-1280.webp 1280w" sizes="(max-width: 760px) 30vw, 14vw" alt="" width="1280" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure></li><li><figure class="media appel-miniature" style="--cadrage:50% 50%">
+  <picture>
+    <img src="/assets/images/videos/dashcam-19-1280.webp" srcset="/assets/images/videos/dashcam-19-480.webp 480w, /assets/images/videos/dashcam-19-960.webp 960w, /assets/images/videos/dashcam-19-1280.webp 1280w" sizes="(max-width: 760px) 30vw, 14vw" alt="" width="1280" height="720" loading="lazy" decoding="async">
+  </picture>
+</figure></li></ul>
+  </div>
+</section>
+</main>
+<footer class="pied" id="pied" data-masque-barre>
+  <div class="pied-route" aria-hidden="true"></div>
+  <div class="conteneur pied-grille">
+    <div class="pied-marque">
+      <img src="/assets/images/logo-480.webp" alt="MColoTV" width="210" height="61" loading="lazy">
+      <p>Chaque route a une histoire.</p>
+    </div>
+    <nav aria-label="Sommaire">
+      <p class="pied-titre">Sommaire</p>
+      <ul><li><a href="/" data-libelle="Accueil">Accueil</a></li><li><a href="/videos" data-libelle="Vidéos">Vidéos</a></li><li><a href="/cafe-bitume" data-libelle="Café Bitume">Café Bitume</a></li><li><a href="/euro-truck-simulator-2" data-libelle="ETS2" aria-current="page">ETS2</a></li><li><a href="/contact" data-libelle="Contact">Contact</a></li></ul>
+    </nav>
+    <div>
+      <p class="pied-titre">Réseaux</p>
+      <ul>
+        <li><a href="https://www.youtube.com/@mcolotv" target="_blank" rel="noopener">YouTube @mcolotv</a></li>
+        <li><a href="https://www.youtube.com/@mcolo" target="_blank" rel="noopener">YouTube @mcolo</a></li>
+        <li><a href="https://www.instagram.com/mcolooff/" target="_blank" rel="noopener">Instagram @mcolooff</a></li>
+      </ul>
+    </div>
+    <div>
+      <p class="pied-titre">Écrire</p>
+      <p class="pied-mail"><span class="selection">contact@mcolotv.fr</span><br><span class="selection">collaboration@mcolotv.fr</span></p>
+      <p><a href="#haut" data-sans-transition>Retour en haut</a></p>
+    </div>
+  </div>
+  <div class="conteneur pied-bas"><p>Mentions légales : à compléter · Politique de confidentialité : à compléter</p><p>Maquette : les formulaires et la visionneuse sont simulés, rien n&#39;est envoyé.</p><p>© MColoTV</p></div>
+</footer>
+<div data-barre-fixe>
+  <a class="bouton bouton--contour" href="/cafe-bitume" data-libelle="Café Bitume">Raconter mon histoire</a>
+  <a class="bouton" href="https://www.youtube.com/@mcolotv?sub_confirmation=1" target="_blank" rel="noopener">S&#39;abonner</a>
+</div>
+</body>
+</html>

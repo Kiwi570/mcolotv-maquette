@@ -1,0 +1,124 @@
+{
+  "client": "MColoTV",
+  "activite": "auto-moto",
+  "direction": "Cabine de nuit",
+  "date": "2026-11-26T12:50:55.151Z",
+  "images": [
+    {
+      "nom": "accueil-ouverture",
+      "fichier": "accueil-ouverture.jpg",
+      "page": "accueil",
+      "emplacement": "Ouverture de l'accueil, plein cadre (vue du pare-brise) (ordinateur)",
+      "role": "ouverture",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [
+        "véhicules"
+      ],
+      "consigne": "View from the seat behind the wheel of a heavy truck cab at night, looking through a large rain-speckled windshield onto an empty motorway: wet asphalt reflecting warm amber lights, a dashed white lane line running toward the vanishing point, distant red tail lights only as soft out-of-focus bokeh, the very bottom edge of the frame is the dark plain dashboard. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Photorealistic, cinematic product-photography lighting, cinematic, quiet and slightly gritty mood, palette of deep asphalt black, wet charcoal grey, warm amber marker-light orange and a touch of cold white, low amber dashboard glow mixed with cold blue night light, tactile wet asphalt, rain-speckled glass, worn black vinyl and brushed steel, set in the motorways and back roads of western Europe on a damp autumn evening, low raking side light, shallow depth of field, full-frame camera look, crisp micro-texture, clean composition with generous negative space. No license plate, no badge, no logo on any part, no recognizable car or motorbike model, no racing number, no part assembled incorrectly, nothing floating or held loose by hand. No vehicles visible, only blurred light trails; or a plain unmarked vehicle with no license plate, no badge and no lettering. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "accueil-ouverture",
+      "fichier": "accueil-ouverture-mobile.jpg",
+      "page": "accueil",
+      "emplacement": "Ouverture de l'accueil, plein cadre (vue du pare-brise) (téléphone)",
+      "role": "ouverture",
+      "format": "9:16",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [
+        "véhicules"
+      ],
+      "consigne": "View from the seat behind the wheel of a heavy truck cab at night, looking through a large rain-speckled windshield onto an empty motorway: wet asphalt reflecting warm amber lights, a dashed white lane line running toward the vanishing point, distant red tail lights only as soft out-of-focus bokeh, the very bottom edge of the frame is the dark plain dashboard. Vertical composition, aspect ratio 9:16, highest resolution available, at least 1080 pixels wide, main subject well inside the central area with generous margins on every side, so the image can be cropped, main subject in the lower half, quiet uncluttered area in the upper half for a title. Photorealistic, cinematic product-photography lighting, cinematic, quiet and slightly gritty mood, palette of deep asphalt black, wet charcoal grey, warm amber marker-light orange and a touch of cold white, low amber dashboard glow mixed with cold blue night light, tactile wet asphalt, rain-speckled glass, worn black vinyl and brushed steel, set in the motorways and back roads of western Europe on a damp autumn evening, low raking side light, shallow depth of field, full-frame camera look, crisp micro-texture, clean composition with generous negative space. No license plate, no badge, no logo on any part, no recognizable car or motorbike model, no racing number, no part assembled incorrectly, nothing floating or held loose by hand. No vehicles visible, only blurred light trails; or a plain unmarked vehicle with no license plate, no badge and no lettering. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "videos-ouverture",
+      "fichier": "videos-ouverture.jpg",
+      "page": "videos",
+      "emplacement": "Ouverture de la page Vidéos (image à droite du titre)",
+      "role": "ouverture",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [
+        "véhicules"
+      ],
+      "consigne": "Inside a truck cab at dusk, seen from the passenger seat: the empty seat behind the wheel in worn black vinyl, a large plain steering wheel with no badge, a small plain dashcam mounted below the rear-view mirror with a tiny red light, a brushed steel thermos on the dashboard, soft pink evening light over an empty motorway through the windshield, nobody in the cab. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Photorealistic, cinematic product-photography lighting, cinematic, quiet and slightly gritty mood, palette of deep asphalt black, wet charcoal grey, warm amber marker-light orange and a touch of cold white, low amber dashboard glow mixed with cold blue night light, tactile wet asphalt, rain-speckled glass, worn black vinyl and brushed steel, set in the motorways and back roads of western Europe on a damp autumn evening, low raking side light, shallow depth of field, full-frame camera look, crisp micro-texture, clean composition with generous negative space. No license plate, no badge, no logo on any part, no recognizable car or motorbike model, no racing number, no part assembled incorrectly, nothing floating or held loose by hand. No vehicles visible, only blurred light trails; or a plain unmarked vehicle with no license plate, no badge and no lettering. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "accueil-cafe",
+      "fichier": "accueil-cafe.jpg",
+      "page": "accueil",
+      "emplacement": "Accueil, section Café Bitume (grande image)",
+      "role": "section-fond",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Indispensable",
+      "gabarit": "section-fond",
+      "pieges": [
+        "véhicules"
+      ],
+      "consigne": "A small roadside truck-stop café counter at dusk: a steaming white paper cup of coffee on a worn zinc counter, rain on the big window behind, blurred shapes of parked plain unmarked trucks outside under orange sodium lights, nobody in the frame. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Photorealistic, cinematic product-photography lighting, cinematic, quiet and slightly gritty mood, palette of deep asphalt black, wet charcoal grey, warm amber marker-light orange and a touch of cold white, low amber dashboard glow mixed with cold blue night light, tactile wet asphalt, rain-speckled glass, worn black vinyl and brushed steel, set in the motorways and back roads of western Europe on a damp autumn evening, low raking side light, shallow depth of field, full-frame camera look, crisp micro-texture, clean composition with generous negative space. No license plate, no badge, no logo on any part, no recognizable car or motorbike model, no racing number, no part assembled incorrectly, nothing floating or held loose by hand. No vehicles visible, only blurred light trails; or a plain unmarked vehicle with no license plate, no badge and no lettering. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "accueil-appel",
+      "fichier": "accueil-appel.jpg",
+      "page": "accueil",
+      "emplacement": "Accueil, appel final plein cadre",
+      "role": "section-fond",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "section-fond",
+      "pieges": [],
+      "consigne": "Long exposure of a wide motorway interchange at blue hour seen from a bridge, amber and red light trails curving into the distance, wet asphalt, no vehicles visible, a thin band of light on the horizon. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Photorealistic, cinematic product-photography lighting, cinematic, quiet and slightly gritty mood, palette of deep asphalt black, wet charcoal grey, warm amber marker-light orange and a touch of cold white, low amber dashboard glow mixed with cold blue night light, tactile wet asphalt, rain-speckled glass, worn black vinyl and brushed steel, set in the motorways and back roads of western Europe on a damp autumn evening, low raking side light, shallow depth of field, full-frame camera look, crisp micro-texture, clean composition with generous negative space. No license plate, no badge, no logo on any part, no recognizable car or motorbike model, no racing number, no part assembled incorrectly, nothing floating or held loose by hand. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "cafe-ouverture",
+      "fichier": "cafe-ouverture.jpg",
+      "page": "cafe-bitume",
+      "emplacement": "Ouverture de la page Café Bitume (image à droite du titre)",
+      "role": "ouverture",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [
+        "véhicules"
+      ],
+      "consigne": "Close-up of a plain white paper cup of coffee resting on the dashboard of a truck cab at dusk, a thin wisp of steam, light condensation on the windshield, the empty road ahead softly blurred in warm low evening sun, plain unbranded dashboard with no text. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Photorealistic, cinematic product-photography lighting, cinematic, quiet and slightly gritty mood, palette of deep asphalt black, wet charcoal grey, warm amber marker-light orange and a touch of cold white, low amber dashboard glow mixed with cold blue night light, tactile wet asphalt, rain-speckled glass, worn black vinyl and brushed steel, set in the motorways and back roads of western Europe on a damp autumn evening, low raking side light, shallow depth of field, full-frame camera look, crisp micro-texture, clean composition with generous negative space. No license plate, no badge, no logo on any part, no recognizable car or motorbike model, no racing number, no part assembled incorrectly, nothing floating or held loose by hand. No vehicles visible, only blurred light trails; or a plain unmarked vehicle with no license plate, no badge and no lettering. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "contact-ouverture",
+      "fichier": "contact-ouverture.jpg",
+      "page": "contact",
+      "emplacement": "Ouverture de la page Contact (image à droite du titre)",
+      "role": "ouverture",
+      "format": "4:5",
+      "grok": "784×1168",
+      "priorite": "Indispensable",
+      "gabarit": "ouverture",
+      "pieges": [
+        "véhicules"
+      ],
+      "consigne": "A CB radio handset hanging on its black coiled cable from the dashboard of a truck cab at night, soft amber glow from the dashboard, rain drops on the dark side window behind, a plain unbranded radio with no text and no numbers. Vertical composition, aspect ratio 4:5, main subject well inside the central area with generous margins on every side, so the image can be cropped, quiet uncluttered area in the upper half for a title. Photorealistic, cinematic product-photography lighting, cinematic, quiet and slightly gritty mood, palette of deep asphalt black, wet charcoal grey, warm amber marker-light orange and a touch of cold white, low amber dashboard glow mixed with cold blue night light, tactile wet asphalt, rain-speckled glass, worn black vinyl and brushed steel, set in the motorways and back roads of western Europe on a damp autumn evening, low raking side light, shallow depth of field, full-frame camera look, crisp micro-texture, clean composition with generous negative space. No license plate, no badge, no logo on any part, no recognizable car or motorbike model, no racing number, no part assembled incorrectly, nothing floating or held loose by hand. No vehicles visible, only blurred light trails; or a plain unmarked vehicle with no license plate, no badge and no lettering. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    },
+    {
+      "nom": "page-404",
+      "fichier": "page-404.jpg",
+      "page": "404",
+      "emplacement": "Page 404, en tête de page",
+      "role": "section-fond",
+      "format": "16:9",
+      "grok": "1168×784",
+      "priorite": "Conseillée",
+      "gabarit": "section-fond",
+      "pieges": [],
+      "consigne": "A quiet country road at dusk that simply ends in a grassy field, a single orange traffic cone standing alone in the middle of the asphalt, soft mist, a gentle touch of humour, nobody. Wide horizontal composition, aspect ratio 16:9, main subject well inside the central area with generous margins on every side, so the image can be cropped, generous empty space on the left third of the frame for a title. Photorealistic, cinematic product-photography lighting, cinematic, quiet and slightly gritty mood, palette of deep asphalt black, wet charcoal grey, warm amber marker-light orange and a touch of cold white, low amber dashboard glow mixed with cold blue night light, tactile wet asphalt, rain-speckled glass, worn black vinyl and brushed steel, set in the motorways and back roads of western Europe on a damp autumn evening, low raking side light, shallow depth of field, full-frame camera look, crisp micro-texture, clean composition with generous negative space. No license plate, no badge, no logo on any part, no recognizable car or motorbike model, no racing number, no part assembled incorrectly, nothing floating or held loose by hand. No text, no letters, no numbers, no logos, no brand names, no signage, no watermark, no signature, no recognizable person, no visible face, no real or famous people, not a specific real building or landmark."
+    }
+  ]
+}
